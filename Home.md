@@ -6,18 +6,20 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 
 ## Weekly Notes
 
-1. [[Week 1|week-01]]
-2. [[Week 2|week-02]]
-3. [[Week 3|week-03]]
-4. [[Week 4|week-04]]
-5. [[Week 5|week-05]]
-6. [[Week 6|week-06]]
-7. [[Week 7|week-07]]
-8. [[Week 8|week-08]]
-9. [[Week 9|week-09]]
-10. [[Week 10|week-10]]
-11. [[Week 11|week-11]]
-12. [[Week 12|week-12]]
+1. [[Week 1|week-01]] - Course Intro
+2. [[Week 2|week-02]] - Open Source Licensing, Into to Git
+3. [[Week 3|week-03]] - Git Branching, Cloning, Forking, Pull Requests
+4. [[Week 4|week-04]] - Git Merge and Branch Workflows
+5. [[Week 5|week-05]] - Git Remotes, Fetch and Pull
+6. [[Week 6|week-06]] - Git Rebase
+7. [[Week 7|week-07]] - Strategies for Reading Large Source Code
+8. [[Week 8|week-08]] - Static Analysis Tooling
+9. [[Week 9|week-09]] - Automated Testing and CI/CD
+10. [[Week 10|week-10]] - Reproducible Development Environments
+11. [[Week 11|week-11]] - Code Review
+12. [[Week 12|week-12]] - Git Bisect
+13. [[Week 13|week-13]] - Automating Releases
+14. [[Week 14|week-14]] - Course Conclusion
 
 ## Releases
 
