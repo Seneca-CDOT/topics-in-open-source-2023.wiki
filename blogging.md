@@ -44,6 +44,8 @@ Take a look at the list of Trending pages:
 * Weekly Trends - https://github.com/trending?since=weekly
 * Monthly Trends - https://github.com/trending?since=monthly
 
+You might also find this [map of GitHub](https://anvaka.github.io/map-of-github/#2/0/0) useful, which shows an [experimental visualization of 400K GitHub repos and their connections](https://github.com/anvaka/map-of-github#readme).
+
 Pick a project that interests you. (NOTE: you don't have to work on this project after this week, it's just something to get you started)
 
 ## Fork the Repo
