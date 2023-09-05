@@ -29,7 +29,6 @@ Here are some questions for you to consider this week as you do your readings.  
 * What is open source?
 * What open source do I use?
 * How do I write a good blog post?
-* What is RSS?  What is an RSS Feed?
 * What does it mean to "fork" a project?
 * What is Slack and How do I use it?
 * Who else is taking this course?  How do I work with them?
