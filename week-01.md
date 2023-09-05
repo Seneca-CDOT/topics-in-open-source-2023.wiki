@@ -8,7 +8,7 @@
 
 ## Readings
 
-* [Copyright Guide](https://www.ic.gc.ca/eic/site/cipointernet-internetopic.nsf/eng/h_wr02281.html)
+* [Copyright Guide](https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright)
 * [What is Open Source?](https://opensource.com/resources/what-open-source)
 * [The Open Source Definition](https://opensource.org/osd)
 * [Open Source at Seneca](https://opensource.com/education/14/8/600-students-educated-center-development-open-technology)
