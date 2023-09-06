@@ -117,4 +117,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Issues URLs | Merge Commit URLs |
 |---------------|-------------------------|---------------|-------------------------------|
-|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10), [11](https://github.com/example/tool-name/issues/11) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca),|
+|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10), [11](https://github.com/example/tool-name/issues/11) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca), [10b146ff](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/10b146ff54a196bfbd120322d0a7fa56b8070892)|
