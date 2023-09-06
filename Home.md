@@ -39,3 +39,5 @@ Our community is made up of these amazing people (add yourself!)
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
 | Hyunjeong Choi | [avelynhc](https://github.com/avelynhc) | https://dev.to/avelynhc |
 | Soham Thaker | [sdthaker](https://github.com/sdthaker) | https://dev.to/soham-thaker |
+| Ronald Roldan | [rabroldan](https://github.com/rabroldan) | https://dev.to/rabroldan |
+| Jonny Mahendran | [JonathanMahendran](https://github.com/JonathanMahendran) | https://dev.to/jonathanmahendran | 
