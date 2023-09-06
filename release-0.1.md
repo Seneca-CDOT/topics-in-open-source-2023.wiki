@@ -62,7 +62,7 @@ To begin, your tool must include all of the following:
 
 4. create a README.md file, and keep it updated as you write your code, documenting how to use your tool, which features you include, etc.  Your README file should tell users what your tool is for, how to use it, and give examples.  GitHub README files are written in [Markdown](https://www.markdownguide.org/), which is a format [you need to become comfortable using](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
-5. choose a programming language. You can use any language you want: pick one you know and love, or something new that you've never used before and want to learn.  If you're studying a particular language in other courses, consider picking that one so you can get more practice with it.  Or, if you want to add a new language to your resume, this is a good chance to practice.  Students in prev
+5. choose a programming language. You can use any language you want: pick one you know and love, or something new that you've never used before and want to learn.  If you're studying a particular language in other courses, consider picking that one so you can get more practice with it.  Or, if you want to add a new language to your resume, this is a good chance to practice.  Students in previous semesters have used JavaScript, TypeScript, Python, C++, Go, Rust, Ruby, etc.
 
 6. running your tool at the command-line with the `--version` or `-v` flag should print the tool's name and current version.
 
