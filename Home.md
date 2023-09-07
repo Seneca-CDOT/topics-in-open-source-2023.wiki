@@ -43,13 +43,7 @@ Our community is made up of these amazing people (add yourself!)
 | Jonny Mahendran | [JonathanMahendran](https://github.com/JonathanMahendran) | https://dev.to/jonathanmahendran | 
 |Paul Kim | [paulkim26](https://github.com/paulkim26) | https://dev.to/paulkim26 |
 | Marco Pasqua | [Pasqua101](https://github.com/Pasqua101) | https://dev.to/pasqua101 |
-
-
-
-
-
-
-
+| Omar Hussein | [omalk98](https://github.com/omalk98) | https://dev.to/omalk98/ | 
 
 
 
