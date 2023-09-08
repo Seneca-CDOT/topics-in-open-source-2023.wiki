@@ -52,3 +52,4 @@ Our community is made up of these amazing people (add yourself!)
 | Rachit Chawla | [Rachit1313](https://github.com/Rachit1313) | https://dev.to/rachit1313 |
 | Seog-Jun Hong | [seog-jun](https://github.com/seog-jun) | https://dev.to/seogjun |
 | Ian Jacobs | [ijacobs-cpa](https://github.com/ijacobs-cpa) | https://dev.to/ijacobscpa |
+| Stephen Ditta | [scditta](https://github.com/scditta) | https://dev.to/stephenditta |
