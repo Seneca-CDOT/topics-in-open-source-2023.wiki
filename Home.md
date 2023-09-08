@@ -51,3 +51,4 @@ Our community is made up of these amazing people (add yourself!)
 | Yousef Majidinejad | [yousef-majidi](https://github.com/yousef-majidi) | https://dev.to/yousefmajidi |
 | Rachit Chawla | [Rachit1313](https://github.com/Rachit1313) | https://dev.to/rachit1313 |
 | Seog-Jun Hong | [seog-jun](https://github.com/seog-jun) | https://dev.to/seogjun |
+| Ian Jacobs | [ijacobs-cpa](https://github.com/ijacobs-cpa) | https://dev.to/ijacobscpa |
