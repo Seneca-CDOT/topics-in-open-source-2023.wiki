@@ -171,4 +171,4 @@ When you have completed all the requirements above, please add your details to t
 |-------------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
 | Your Name         | https://example.com/blog/1 | https://github.com/example/til | https://generated-site.com/sample | JavaScript |
 | Soham Thaker      | https://dev.to/soham-thaker/my-first-open-source-software-33hf | https://github.com/sdthaker/Node-TILify | 
-| Hyunjeong Choi |https://dev.to/avelynhc/cli-processes-input-txt-files-generating-corresponding-html-files-4ijl| https://github.com/avelynhc/til_tracker | https://vercel.com/avelynhc/til-tracker | TypeScript | 
+| Hyunjeong Choi | https://dev.to/avelynhc/cli-processes-input-txt-files-generating-corresponding-html-files-4ijl | https://github.com/avelynhc/til_tracker | https://til-tracker.vercel.app | TypeScript | 
