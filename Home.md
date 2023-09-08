@@ -47,3 +47,4 @@ Our community is made up of these amazing people (add yourself!)
 | Ian Buenconsejo | [rook4715](https://github.com/rook4715) | https://dev.to/rook4715 |
 | Yumei Wang | [WangGithub0](https://github.com/WangGithub0) | https://dev.to/wanggithub0 |
 | Maryam Najibi | [mnajibi](https://github.com/mnajibi) | https://dev.to/mnajibi | 
+| Bhavikkumar Mistry | [bhavik001](https://github.com/bhavik001) | https://dev.to/bhmistry |
