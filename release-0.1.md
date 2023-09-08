@@ -161,7 +161,7 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 You should create your own small sample data to test your work and include it in an `examples/` folder in the repo.  Use your work on this release to write some TIL posts, sharing things you learn as you work.
 
-When you are ready to submit, generate a web site with tool post it somewhere on the web (e.g., [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), [GitHub Pages](https://pages.github.com/), [Glitch](https://glitch.com/), etc).  Include a link in your submission to the generated static site.
+When you are ready to submit, generate a web site with tool post it somewhere on the web (e.g., [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), [GitHub Pages](https://pages.github.com/), [Glitch](https://glitch.com/), etc) Only host the built, static HTML, not the server itself.  Include a link in your submission to the generated static site.
 
 ## Submission
 
