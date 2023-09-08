@@ -45,3 +45,4 @@ Our community is made up of these amazing people (add yourself!)
 | Marco Pasqua | [Pasqua101](https://github.com/Pasqua101) | https://dev.to/pasqua101 |
 | Omar Hussein | [omalk98](https://github.com/omalk98) | https://dev.to/omalk98/ | 
 | Ian Buenconsejo | [rook4715](https://github.com/rook4715) | https://dev.to/rook4715 |
+| Yumei Wang | [WangGithub0](https://github.com/WangGithub0) | https://dev.to/wanggithub0 |
