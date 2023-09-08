@@ -49,3 +49,4 @@ Our community is made up of these amazing people (add yourself!)
 | Maryam Najibi | [mnajibi](https://github.com/mnajibi) | https://dev.to/mnajibi | 
 | Bhavikkumar Mistry | [bhavik001](https://github.com/bhavik001) | https://dev.to/bhmistry |
 | Yousef Majidinejad | [yousef-majidi](https://github.com/yousef-majidi) | https://dev.to/yousefmajidi |
+| Rachit Chawla | [Rachit1313](https://github.com/Rachit1313) | https://dev.to/rachit1313 |
