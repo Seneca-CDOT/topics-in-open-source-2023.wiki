@@ -57,3 +57,4 @@ Our community is made up of these amazing people (add yourself!)
 | Vishnu Das Puthukudi | [vishnudas2003](https://github.com/vishnudas2003) | https://dev.to/vishnudas2003 |
 | Mark Marino | [marktmarino76](https://github.com/marktmarino76) | https://dev.to/marktmarino | 
 | Bryce Seefieldt | [bryce-seefieldt](https://github.com/bryce-seefieldt) | https://dev.to/bseefieldt |
+| Mingming Ma | [mingming-ma](https://github.com/mingming-ma) | https://dev.to/mingming-ma |
