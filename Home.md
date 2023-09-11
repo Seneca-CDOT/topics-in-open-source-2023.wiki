@@ -62,3 +62,4 @@ Our community is made up of these amazing people (add yourself!)
 | Katie Liu | [kliu57](https://github.com/kliu57) | https://dev.to/katiel |
 | Muzzammil Ismathhimam | [mismathh](https://github.com/mismathh) | https://dev.to/mismathh |
 | Pavel Belokon | [pbelokon](https://github.com/pbelokon) | https://dev.to/pbelokon |
+| Amirreza Helaliesfahani | [Amir-Helali](https://github.com/Amir-Helali) | https://dev.to/ahelaliesfahani |
