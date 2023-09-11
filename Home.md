@@ -61,3 +61,4 @@ Our community is made up of these amazing people (add yourself!)
 | Nicolas Amatuzio | [namatuzio](https://github.com/namatuzio) | https://dev.to/namatuzio | 
 | Katie Liu | [kliu57](https://github.com/kliu57) | https://dev.to/katiel |
 | Muzzammil Ismathhimam | [mismathh](https://github.com/mismathh) | https://dev.to/mismathh |
+| Pavel Belokon | [pbelokon](https://github.com/pbelokon) | https://dev.to/pbelokon |
