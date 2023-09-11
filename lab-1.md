@@ -115,3 +115,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |---------------|-------------------------|-------------------|-------------------|-----------------------|      
 | Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
 | Soham Thaker | https://dev.to/soham-thaker/testing-reviewing-someones-code-17jb | https://github.com/omalk98/TILvert | https://github.com/sdthaker/Node-TILify | Hyunjeong Choi |
+| Omar Hussein | https://dev.to/omalk98/filing-issues-in-open-source-28nd | https://github.com/mnajibi/tml | https://github.com/omalk98/TILvert | Soham Thaker |
