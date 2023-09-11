@@ -64,3 +64,4 @@ Our community is made up of these amazing people (add yourself!)
 | Pavel Belokon | [pbelokon](https://github.com/pbelokon) | https://dev.to/pbelokon |
 | Amirreza Helaliesfahani | [Amir-Helali](https://github.com/Amir-Helali) | https://dev.to/ahelaliesfahani |
 | Shaily Shah | [sshah135](https://github.com/sshah135) | https://dev.to/sshah135 |
+| Sufiyan Mustafa | [SufiyanMustafa395](https://github.com/SufiyanMustafa395) | https://dev.to/sufiyanmustafa395 |
