@@ -58,3 +58,4 @@ Our community is made up of these amazing people (add yourself!)
 | Mark Marino | [marktmarino76](https://github.com/marktmarino76) | https://dev.to/marktmarino | 
 | Bryce Seefieldt | [bryce-seefieldt](https://github.com/bryce-seefieldt) | https://dev.to/bseefieldt |
 | Mingming Ma | [mingming-ma](https://github.com/mingming-ma) | https://dev.to/mingming-ma |
+| Nicolas Amatuzio | [namatuzio](https://github.com/namatuzio) | https://dev.to/namatuzio | 
