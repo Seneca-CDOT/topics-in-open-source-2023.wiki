@@ -63,3 +63,4 @@ Our community is made up of these amazing people (add yourself!)
 | Muzzammil Ismathhimam | [mismathh](https://github.com/mismathh) | https://dev.to/mismathh |
 | Pavel Belokon | [pbelokon](https://github.com/pbelokon) | https://dev.to/pbelokon |
 | Amirreza Helaliesfahani | [Amir-Helali](https://github.com/Amir-Helali) | https://dev.to/ahelaliesfahani |
+| Shaily Shah | [sshah135](https://github.com/sshah135) | https://dev.to/sshah135 |
