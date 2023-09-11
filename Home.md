@@ -55,3 +55,4 @@ Our community is made up of these amazing people (add yourself!)
 | Stephen Ditta | [scditta](https://github.com/scditta) | https://dev.to/stephenditta |
 | Amnish Singh Arora | [Amnish04](https://github.com/Amnish04) | https://dev.to/amnish04 |
 | Vishnu Das Puthukudi | [vishnudas2003](https://github.com/vishnudas2003) | https://dev.to/vishnudas2003 |
+| Mark Marino | [marktmarino76](https://github.com/marktmarino76) | https://dev.to/marktmarino | 
