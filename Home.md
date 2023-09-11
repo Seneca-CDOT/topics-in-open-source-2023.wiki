@@ -60,3 +60,4 @@ Our community is made up of these amazing people (add yourself!)
 | Mingming Ma | [mingming-ma](https://github.com/mingming-ma) | https://dev.to/mingming-ma |
 | Nicolas Amatuzio | [namatuzio](https://github.com/namatuzio) | https://dev.to/namatuzio | 
 | Katie Liu | [kliu57](https://github.com/kliu57) | https://dev.to/katiel |
+| Muzzammil Ismathhimam | [mismathh](https://github.com/mismathh) | https://dev.to/mismathh |
