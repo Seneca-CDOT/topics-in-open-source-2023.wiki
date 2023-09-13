@@ -66,3 +66,4 @@ Our community is made up of these amazing people (add yourself!)
 | Shaily Shah | [sshah135](https://github.com/sshah135) | https://dev.to/sshah135 |
 | Sufiyan Mustafa | [SufiyanMustafa395](https://github.com/SufiyanMustafa395) | https://dev.to/sufiyanmustafa395 |
 | Roy J. Wignarajah| [rjwignar](https://github.com/rjwignar) | https://dev.to/rjwignar |
+| Jilesh Patel | [Jilesh980](https://github.com/Jilesh980) | https://dev.to/jilesh980 | 
