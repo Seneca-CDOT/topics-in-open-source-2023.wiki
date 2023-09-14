@@ -176,3 +176,4 @@ When you have completed all the requirements above, please add your details to t
 | Maryam Najibi      | https://dev.to/mnajibi/introducing-tml-your-text-to-html-command-line-companion-3mbh | https://github.com/mnajibi/tml | https://mnajibi.github.io/tml | Python |
 | Seog-Jun Hong      | https://dev.to/seogjun/til-tool-command-line-converter-from-txt-to-html-8mb |https://github.com/seog-jun/til-tool | https://seog-jun.github.io/til-tool | TypeScript|
 | Rachit Chawla      | https://dev.to/rachit1313/my-journey-into-open-source-creating-my-first-tool-2j72 |https://github.com/Rachit1313/txtToWeb | https://txttoweb.netlify.app/ | Python|
+| Bhavikkumar Mistry      | https://dev.to/bhmistry/introducing-txttohtml-command-line-tool-transform-your-text-files-into-html-5elc |https://github.com/bhavik001/TxtToHTML.git | https://discreet-petal-crepe.glitch.me/ | JavaScript |
