@@ -117,4 +117,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Soham Thaker | https://dev.to/soham-thaker/testing-reviewing-someones-code-17jb | https://github.com/omalk98/TILvert | https://github.com/sdthaker/Node-TILify | Hyunjeong Choi |
 | Omar Hussein | https://dev.to/omalk98/filing-issues-in-open-source-28nd | https://github.com/mnajibi/tml | https://github.com/omalk98/TILvert | Soham Thaker |
 | Hyunjeong Choi | https://dev.to/avelynhc/my-first-code-review-in-open-source-community-oo5 | https://github.com/sdthaker/Node-TILify | https://github.com/avelynhc/til_tracker | Maryam Najibi |    
-| Seog-Jun Hong | https://dev.to/seogjun/experience-a-real-open-source-environment-after-releasing-the-project-1957 | https://github.com/Rachit1313 | https://github.com/seog-jun/til-tool | Rachit Chawla |    
+| Seog-Jun Hong | https://dev.to/seogjun/experience-a-real-open-source-environment-after-releasing-the-project-1957 | https://github.com/Rachit1313/txtToWeb | https://github.com/seog-jun/til-tool | Rachit Chawla | 
+| Rachit Chawla | https://dev.to/rachit1313/a-collaborative-learning-experience-code-review-and-issue-resolution-43lm | https://github.com/seog-jun/til-tool | https://github.com/Rachit1313/txtToWeb | Seog-Jun Hong |  
