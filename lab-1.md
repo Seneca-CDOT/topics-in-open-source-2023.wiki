@@ -116,7 +116,8 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
 | Soham Thaker | https://dev.to/soham-thaker/testing-reviewing-someones-code-17jb | https://github.com/omalk98/TILvert | https://github.com/sdthaker/Node-TILify | Hyunjeong Choi |
 | Omar Hussein | https://dev.to/omalk98/filing-issues-in-open-source-28nd | https://github.com/mnajibi/tml | https://github.com/omalk98/TILvert | Soham Thaker |
-| Hyunjeong Choi | https://dev.to/avelynhc/my-first-code-review-in-open-source-community-oo5 | https://github.com/sdthaker/Node-TILify | https://github.com/avelynhc/til_tracker | Maryam Najibi |    
+| Hyunjeong Choi | https://dev.to/avelynhc/my-first-code-review-in-open-source-community-oo5 | https://github.com/sdthaker/Node-TILify | https://github.com/avelynhc/til_tracker | Maryam Najibi |  
+| Maryam Najibi | https://dev.to/mnajibi/my-experience-with-code-review-its-not-as-scary-as-it-sounds-4o5k | https://github.com/avelynhc/til_tracker | hhttps://github.com/mnajibi/tml | Omar Hussein |  
 | Seog-Jun Hong | https://dev.to/seogjun/experience-a-real-open-source-environment-after-releasing-the-project-1957 | https://github.com/Rachit1313/txtToWeb | https://github.com/seog-jun/til-tool | Rachit Chawla | 
 | Rachit Chawla | https://dev.to/rachit1313/a-collaborative-learning-experience-code-review-and-issue-resolution-43lm | https://github.com/seog-jun/til-tool | https://github.com/Rachit1313/txtToWeb | Seog-Jun Hong | 
 | Marco Pasqua | https://dev.to/pasqua101/til-how-issue-reporting-works-14j3 | https://github.com/rook4715/tiller | https://github.com/Pasqua101/txt-to-HTML-converter | Ian Buenconsejo |
