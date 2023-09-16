@@ -124,7 +124,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Yumei Wang | https://dev.to/wanggithub0/my-cool-adventures-with-open-source-2blc | https://github.com/kliu57/go-go-web | https://github.com/WangGithub0/ConvertTxtToHtml | Katie Liu |
 | Bhavikkumar Mistry | https://dev.to/bhmistry/collaborative-coding-adventures-insights-from-lab-1-1h5 | https://github.com/sshah135/Converter.git | https://github.com/bhavik001/TxtToHTML.git | Ronald Roldan |
 | Yousef Majidi | https://dev.to/yousefmajidi/learn2blog-1chc | https://github.com/rabroldan/Waypoint | https://github.com/Yousef-Majidi/Learn2Blog | Ian Buenconsejo |
-| Nicolas Amatuzio | https://dev.to/namatuzio/code-review-a-unique-way-of-debugging-13kp | https://github.com/Amnish04/til-page-builder | https://github.com/Namatuzio/tiller| Amir Helali |
+| Nicolas Amatuzio | https://dev.to/namatuzio/code-review-a-unique-way-of-debugging-13kp | https://github.com/Amnish04/til-page-builder | https://github.com/Namatuzio/tiller| Amir Helali / Amnish Singh Arora |
 | Pavel Belokon | https://dev.to/pbelokon/participating-in-open-source-5hhn | https://github.com/rjwignar/ctil | https://github.com/pbelokon/BukuRain | Roy J. Wignarajah |
 | Ian Jacobs | https://dev.to/ijacobscpa/reviewing-and-being-reviewed-first-reviews-in-open-source-j65 | https://github.com/mingming-ma/txt2html | https://github.com/ijacobs-cpa/textml | Mingming Ma |
 | Ian Buenconsejo | https://dev.to/rook4715/developing-tiller-2aja | https://github.com/Yousef-Majidi/Learn2Blog / https://github.com/Pasqua101/txt-to-HTML-converter | https://github.com/rook4715/tiller | Marco Pasqua
