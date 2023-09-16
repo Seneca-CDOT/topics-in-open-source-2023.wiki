@@ -128,4 +128,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Pavel Belokon | https://dev.to/pbelokon/participating-in-open-source-5hhn | https://github.com/rjwignar/ctil | https://github.com/pbelokon/BukuRain | Roy J. Wignarajah |
 | Ian Jacobs | https://dev.to/ijacobscpa/reviewing-and-being-reviewed-first-reviews-in-open-source-j65 | https://github.com/mingming-ma/txt2html | https://github.com/ijacobs-cpa/textml | Mingming Ma |
 | Ian Buenconsejo | https://dev.to/rook4715/developing-tiller-2aja | https://github.com/Yousef-Majidi/Learn2Blog / https://github.com/Pasqua101/txt-to-HTML-converter | https://github.com/rook4715/tiller | Marco Pasqua
-| Shaily Shah | https://dev.to/sshah135/txt-to-html-converter-4k3m | https://github.com/Jilesh980/Text-To-HTML | https://github.com/sshah135/Converter | BhavikKumar |
+| Shaily Shah | https://dev.to/sshah135/txt-to-html-converter-4k3m | https://github.com/Jilesh980/Text-To-HTML https://github.com/bhavik001/TxtToHTML | https://github.com/sshah135/Converter | Bhavikkumar |
