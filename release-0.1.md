@@ -179,3 +179,4 @@ When you have completed all the requirements above, please add your details to t
 | Bhavikkumar Mistry      | https://dev.to/bhmistry/introducing-txttohtml-command-line-tool-transform-your-text-files-into-html-5elc |https://github.com/bhavik001/TxtToHTML.git | https://discreet-petal-crepe.glitch.me/ | JavaScript |
 | Paul Kim          | https://dev.to/paulkim26/til-to-html-a-markdown-to-html-conversion-tool-coj | https://github.com/paulkim26/til-to-html | https://paulkim26.github.io/til-to-html/ | TypeScript |
 | Amnish Singh Arora          | https://dev.to/amnish04/til-the-builder-135a | https://github.com/Amnish04/til-page-builder | https://6505272991bdff5a49cc51b6--tangerine-caramel-f7c5ca.netlify.app/ | Python|
+| Marco Pasqua | https://dev.to/pasqua101/txt-to-html-conversion-tool-3j9l | https://github.com/Pasqua101/txt-to-HTML-converter | https://transcendent-tiramisu-e4917a.netlify.app/ | Python |
