@@ -126,4 +126,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|----------------------------|---------------|----------------------------------|
 | Example Name   | [Post Name](https://example.com/blog/1) | [Tool Name, PR6](https://github.com/example/tool-name/pulls/6) | [Tool Name, PR8](https://github.com/example2/another-tool-name/pulls/8) |
 | Hyunjeong Choi | [My first code contribution](https://dev.to/avelynhc/my-first-code-contribution-586b) | [TxtToHTML Command Line Tool, PR10](https://github.com/bhavik001/TxtToHTML/pull/10) | N/A |
-| Soham Thaker | [Contributing to another open source project](https://dev.to/soham-thaker/contributing-to-another-open-source-project-803) | [TILvert](https://github.com/omalk98/TILvert) | N/A
+| Soham Thaker | [Contributing to another open source project](https://dev.to/soham-thaker/contributing-to-another-open-source-project-803) | [added md link support](https://github.com/omalk98/TILvert/pull/8) | N/A
