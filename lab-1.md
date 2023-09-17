@@ -135,4 +135,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Roy J. Wignarajah | https://dev.to/rjwignar/networking-and-code-reviews-3pf | https://github.com/pbelokon/BukuRain | https://github.com/rjwignar/ctil | Pavel Belokon |
 | Mingming Ma | https://dev.to/mingming-ma/open-source-development-activities-reviewing-and-being-reviewed-of-my-tool-txt2html-5hdi | https://github.com/ijacobs-cpa/textml | https://github.com/mingming-ma/txt2html | Ian Jacobs |
 | Muzzammil Ismathhimam | https://dev.to/mismathh/reviewing-an-open-source-project-i63 | https://github.com/paulkim26/til-to-html | https://github.com/mismathh/TILerator | Paul Kim |
-Ronald Roldan | https://dev.to/rabroldan/txttohtml-review-d28 | https://github.com/rabroldan/Waypoint |https://dev.to/rabroldan/txttohtml-review-d28 | Bhavikkumar Mistry |
+Ronald Roldan | https://dev.to/rabroldan/txttohtml-review-d28 |https://dev.to/rabroldan/txttohtml-review-d28 |https://github.com/rabroldan/Waypoint | Bhavikkumar Mistry |
