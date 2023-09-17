@@ -181,3 +181,4 @@ When you have completed all the requirements above, please add your details to t
 | Amnish Singh Arora          | https://dev.to/amnish04/til-the-builder-135a | https://github.com/Amnish04/til-page-builder | https://6505272991bdff5a49cc51b6--tangerine-caramel-f7c5ca.netlify.app/ | Python|
 | Marco Pasqua | https://dev.to/pasqua101/txt-to-html-conversion-tool-3j9l | https://github.com/Pasqua101/txt-to-HTML-converter | https://transcendent-tiramisu-e4917a.netlify.app/ | Python |
 | Ian Buenconsejo | https://dev.to/rook4715/tiller-1c3o | https://github.com/rook4715/tiller | https://rook4715.github.io/ | JavaScript
+| Pavel Belokon   | https://dev.to/pbelokon/bukurain-release-001-2goh| https://github.com/pbelokon/BukuRain | https://650780f590e9f37d97c20098--stupendous-pony-122a75.netlify.app/ | JavaScript |
