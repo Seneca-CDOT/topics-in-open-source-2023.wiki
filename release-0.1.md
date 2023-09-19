@@ -190,3 +190,4 @@ When you have completed all the requirements above, please add your details to t
 | Ian Jacobs | https://dev.to/ijacobscpa/textml-2gic | https://github.com/ijacobs-cpa/textml | https://ijacobs-cpa.github.io/textml/examples/liveTest/index.html | Python | 
 | Muzzammil Ismathhimam | https://dev.to/mismathh/my-first-open-source-project-tilerator-cjk | https://github.com/mismathh/TILerator | https://mismathh.github.io/TILerator/ | JavaScript |
 | Katie Liu | https://dev.to/katiel/go-go-web-my-txt-to-html-converter-4l9o | https://github.com/kliu57/go-go-web | https://kliu57.github.io/gogoweb/ | Python
+| Amir Helali | https://dev.to/ahelaliesfahani/txt2statichtml-release-01-5b8h | https://github.com/Amir-Helali/Txt2StaticHtml | https://amir-helali.github.io/Txt2StaticHtml/ | C#
