@@ -192,4 +192,4 @@ When you have completed all the requirements above, please add your details to t
 | Katie Liu | https://dev.to/katiel/go-go-web-my-txt-to-html-converter-4l9o | https://github.com/kliu57/go-go-web | https://kliu57.github.io/gogoweb/ | Python
 | Amir Helali | https://dev.to/ahelaliesfahani/txt2statichtml-release-01-5b8h | https://github.com/Amir-Helali/Txt2StaticHtml | https://amir-helali.github.io/Txt2StaticHtml/ | C#
 | Jilesh Patel | https://dev.to/jilesh980/my-first-til-for-text-to-html-converter-1h69 | https://github.com/Jilesh980/Text-To-HTML | https://flourishing-bunny-8216f8.netlify.app/ | JavaScript
-| Ronald Roldan | N/A | https://github.com/rabroldan/Waypoint | https://rabroldan-github-io.vercel.app/ |Python
+| Ronald Roldan | https://dev.to/rabroldan/waypoint-4p5o/edit| https://github.com/rabroldan/Waypoint | https://rabroldan-github-io.vercel.app/ |Python
