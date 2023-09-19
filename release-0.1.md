@@ -193,3 +193,4 @@ When you have completed all the requirements above, please add your details to t
 | Amir Helali | https://dev.to/ahelaliesfahani/txt2statichtml-release-01-5b8h | https://github.com/Amir-Helali/Txt2StaticHtml | https://amir-helali.github.io/Txt2StaticHtml/ | C#
 | Jilesh Patel | https://dev.to/jilesh980/my-first-til-for-text-to-html-converter-1h69 | https://github.com/Jilesh980/Text-To-HTML | https://flourishing-bunny-8216f8.netlify.app/ | JavaScript
 | Ronald Roldan | https://dev.to/rabroldan/waypoint-4p5o| https://github.com/rabroldan/Waypoint | https://rabroldan-github-io.vercel.app/ |Python
+| Shaily Shah | https://dev.to/sshah135/release-10-text-to-html-converter-4og8 | https://github.com/sshah135/Converter-txtToHtml | file:///C:/Users/User/Documents/Converter-txtToHtml/til/example.html | JavaScript
