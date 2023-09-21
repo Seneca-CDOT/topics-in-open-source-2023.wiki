@@ -130,4 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Omar Hussein | [Second open-source contribution](https://dev.to/omalk98/second-open-source-contribution-17b2) | [Node-TILify, PR10](https://github.com/sdthaker/Node-TILify/pull/10) | [TILvert, PR8](https://github.com/omalk98/TILvert/pull/8) |
 | Pavel Belokon | [Writing My First Pull Request ](https://dev.to/pbelokon/writing-my-first-pull-request-2j50) | [ez-txt2html, PR5](https://github.com/bryce-seefieldt/ez-txt2html/pull/5) | Not Yet |
 | Seog-Jun Hong | [My first PR](https://dev.to/seogjun/my-first-pr-1goa) | [BukuRain, PR5](https://github.com/pbelokon/BukuRain/pull/5) | N/A |
-| Ronald Roldan | [Open Source Contribution](https://dev.to/rabroldan/open-source-contribution-30e6) |[textml , PR8](https://github.com/ijacobs-cpa/textml) | N/A
+| Ronald Roldan | [1st Open Source Pull Request](https://dev.to/rabroldan/open-source-contribution-30e6) |[textml , PR8](https://github.com/ijacobs-cpa/textml) | N/A
