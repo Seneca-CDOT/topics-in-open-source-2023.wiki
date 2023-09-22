@@ -196,3 +196,4 @@ When you have completed all the requirements above, please add your details to t
 | Shaily Shah | https://dev.to/sshah135/release-10-text-to-html-converter-4og8 | https://github.com/sshah135/Converter-txtToHtml | file:///C:/Users/User/Documents/Converter-txtToHtml/til/example.html | JavaScript  
 | Bryce Seefieldt | https://dev.to/bseefieldt/making-til-posts-ezer-479e | https://github.com/bryce-seefieldt/ez-txt2html |https://bryce-seefieldt.github.io/ez-txt2html/ | Python | 
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/simplify-text-to-html-conversion-with-text2page-58k3 | https://github.com/Vishnudas2003/Text2Page | https://vishnudas2003.github.io/Text2Page/ | Python |  
+| Yousef Majidi | https://dev.to/yousefmajidi/learn2blog-1chc | https://github.com/Yousef-Majidi/Learn2Blog | https://release01-samples.glitch.me | C# |
