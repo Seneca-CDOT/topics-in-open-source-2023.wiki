@@ -171,7 +171,7 @@ When you have completed all the requirements above, please add your details to t
 |-------------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
 | Your Name         | https://example.com/blog/1 | https://github.com/example/til | https://generated-site.com/sample | JavaScript |
 | Soham Thaker      | https://dev.to/soham-thaker/my-first-open-source-software-33hf | https://github.com/sdthaker/Node-TILify | https://sdthaker.github.io/Node-TILify/ | JavaScript |
-| Hyunjeong Choi | https://dev.to/avelynhc/cli-processes-input-txt-files-generating-corresponding-html-files-4ijl | https://github.com/avelynhc/til_tracker | https://til-tracker.netlify.app | TypeScript | 
+| Hyunjeong Choi | https://dev.to/avelynhc/cli-processes-input-txt-files-generating-corresponding-html-files-4ijl | https://github.com/avelynhc/til_tracker | https://avelynhc.github.io/til_tracker/ | TypeScript | 
 | Omar Hussein      | https://dev.to/omalk98/tilvert-my-first-open-source-project-5705 | https://github.com/omalk98/TILvert | https://omalk98.github.io/TILvert | TypeScript |
 | Maryam Najibi      | https://dev.to/mnajibi/introducing-tml-your-text-to-html-command-line-companion-3mbh | https://github.com/mnajibi/tml | https://mnajibi.github.io/tml | Python |
 | Seog-Jun Hong      | https://dev.to/seogjun/til-tool-command-line-converter-from-txt-to-html-8mb |https://github.com/seog-jun/til-tool | https://seog-jun.github.io/til-tool | TypeScript|
