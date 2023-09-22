@@ -67,3 +67,4 @@ Our community is made up of these amazing people (add yourself!)
 | Sufiyan Mustafa | [SufiyanMustafa395](https://github.com/SufiyanMustafa395) | https://dev.to/sufiyanmustafa395 |
 | Roy J. Wignarajah| [rjwignar](https://github.com/rjwignar) | https://dev.to/rjwignar |
 | Jilesh Patel | [Jilesh980](https://github.com/Jilesh980) | https://dev.to/jilesh980 | 
+| Sher Ali Khan | [alikhan1998](https://github.com/alikhan1998) | https://dev.to/alikhan1998 |
