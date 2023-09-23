@@ -149,3 +149,4 @@ When you have completed all the requirements above, please add your details to t
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/a-journey-with-markdown-support-a-contribution-to-an-open-source-5bnj | https://github.com/alikhan1998/TIL-Markdown2/pull/2 | Not yet
 | Roy J. Wignarajah | https://dev.to/rjwignar/markdown-first-contributions-and-pull-requests-5d7o | https://github.com/mingming-ma/txt2html/pull/8 | [https://github.com/rjwignar/ctil/pull/4](https://github.com/rjwignar/ctil/pull/4)
 | Bryce Seefieldt | In progress | [til-page-builder, PR7](https://github.com/Amnish04/til-page-builder/pull/7) | [ez-txt2html, PR5](https://github.com/bryce-seefieldt/ez-txt2html/pull/5)
+| Jilesh Patel | https://dev.to/jilesh980/adding-markdown-support-3d83 | https://github.com/sshah135/Converter-txtToHtml | https://github.com/Jilesh980/Text-To-HTML
