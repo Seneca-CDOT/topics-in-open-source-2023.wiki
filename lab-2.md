@@ -148,3 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | Amnish Singh Arora | https://dev.to/amnish04/contributions-are-fun-but-not-easy-5cl6 | https://github.com/avelynhc/til_tracker/pull/19 | Not yet
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/a-journey-with-markdown-support-a-contribution-to-an-open-source-5bnj | https://github.com/alikhan1998/TIL-Markdown2/pull/2 | Not yet
 | Roy J. Wignarajah | https://dev.to/rjwignar/markdown-first-contributions-and-pull-requests-5d7o | https://github.com/mingming-ma/txt2html/pull/8 | [https://github.com/rjwignar/ctil/pull/4](https://github.com/rjwignar/ctil/pull/4)
+| Bryce Seefieldt | In progress | [til-page-builder, PR7](https://github.com/Amnish04/til-page-builder/pull/7) | [ez-txt2html, PR5](https://github.com/bryce-seefieldt/ez-txt2html/pull/5)
