@@ -148,6 +148,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
 
+***
+
 #### [sdthaker](https://github.com/sdthaker) - Soham Thaker
 
 ##### Issues
