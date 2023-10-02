@@ -165,3 +165,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Issue URL     | PR URL | Merge Commit URL on upstream default branch |
 |---------------|-------------------------|---------------|--------|-----------------------|
 |Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [12](https://github.com/owner/repo/pull/12) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)  |
+|Soham Thaker   | https://dev.to/soham-thaker/contributing-to-another-repo-52cp | [13](https://github.com/mnajibi/tml/issues/13)| [12](https://github.com/mnajibi/tml/pull/14) | N/A |
