@@ -201,3 +201,28 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+#### [Namatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
+
+##### Issues
+
+* https://github.com/bhargavnova/python-helper-modules/issues/21
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. https://github.com/bhargavnova/python-helper-modules/pull/22
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. https://student.blog.com/hacktoberfest-week-one
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
