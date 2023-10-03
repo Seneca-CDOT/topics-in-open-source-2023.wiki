@@ -219,7 +219,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. https://student.blog.com/hacktoberfest-week-one
+1. https://dev.to/namatuzio/contributing-to-the-community-hacktoberfest-pr-1-2f96
 1. https://student.blog.com/hacktoberfest-week-two
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
