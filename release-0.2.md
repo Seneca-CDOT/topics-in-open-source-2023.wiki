@@ -356,3 +356,29 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+
+#### [WangGithub0](https://github.com/WangGithub0) - Yumei Wang
+
+##### Issues
+
+* https://github.com/mfranzon/mojo-is-awesome/issues/1
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. https://github.com/mfranzon/mojo-is-awesome/pull/11
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. https://dev.to/wanggithub0/my-first-pull-request-in-hacktoberfest23-34d5
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
