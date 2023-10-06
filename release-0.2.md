@@ -252,3 +252,30 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+
+#### [Yousef-Majidi](https://github.com/Yousef-Majidi) - Yousef Majidi
+
+##### Issues
+
+* [Fix parameters documentation #33](https://github.com/kurnakovv/EnumConverter/issues/33)
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. [Update parameters in documentation #35](https://github.com/kurnakovv/EnumConverter/pull/35)
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. [Good First Issue](https://dev.to/yousefmajidi/good-first-issue-3fg2)
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
+
