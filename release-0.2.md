@@ -305,7 +305,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ***
 
-#### [omalk98](https://github.com/omalk98 - Omar Hussein
+#### [omalk98](https://github.com/omalk98) - Omar Hussein
 
 ##### Issues
 
