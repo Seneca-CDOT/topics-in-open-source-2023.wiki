@@ -429,4 +429,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
 |Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
-|Soham Thaker   | https://example.com/blog/1 | [ab3f7275](https://github.com/sdthaker/Node-TILify/commit/ab3f7275153fc66094b2c39eae55da3c304ab1be)| 
+|Soham Thaker   | https://dev.to/soham-thaker/refactoring-code-git-rebase-squash-solving-merge-conflicts-and-beyond-1opb | [ab3f7275](https://github.com/sdthaker/Node-TILify/commit/ab3f7275153fc66094b2c39eae55da3c304ab1be)| 
