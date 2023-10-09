@@ -401,7 +401,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. https://dev.to/rjwignar/hacktoberfest-skyrim-community-shaders-1317-temp-slug-7108907?preview=f6558173820bbfad5e49daa14ff73fe79d7d795945848bd56dae37f745db8dd0c3d942e95307e260a0370e21a0c680e2b43de3825fa96a186d38bc76 (draft)
+1. https://dev.to/rjwignar/hacktoberfest-skyrim-community-shaders-5553
 1. https://student.blog.com/hacktoberfest-week-two
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
