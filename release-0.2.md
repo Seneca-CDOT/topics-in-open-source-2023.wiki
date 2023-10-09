@@ -310,21 +310,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/mgreiler/se-unlocked/issues/178
-* https://github.com/example2/issues/2
+* https://github.com/highlightjs/highlight.js/issues/3881
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/mgreiler/se-unlocked/pull/189
-1. https://github.com/example2/pull/2
+1. https://github.com/highlightjs/highlight.js/pull/3883
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/omalk98/hacktoberfest-pr-1-lgj
-1. https://student.blog.com/hacktoberfest-week-two
+1. https://dev.to/omalk98/hacktoberfest-pr-2-56n0
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
