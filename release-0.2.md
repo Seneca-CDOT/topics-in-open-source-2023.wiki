@@ -434,3 +434,30 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+
+
+#### [mnajibi](https://github.com/mnajibi) - Maryam Najibi
+
+##### Issues
+
+* https://github.com/unoplatform/uno/issues/13046
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. https://github.com/unoplatform/uno/pull/13945
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. https://dev.to/mnajibi/my-journey-with-removing-empty-methods-in-uno-platform-g48
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
