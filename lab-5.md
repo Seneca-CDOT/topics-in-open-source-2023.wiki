@@ -432,3 +432,4 @@ When you have completed all the requirements above, please add your details to t
 |Soham Thaker   | [Refactoring code, git rebase, squash, solving merge conflicts, and beyond](https://dev.to/soham-thaker/refactoring-code-git-rebase-squash-solving-merge-conflicts-and-beyond-1opb) | [ab3f7275](https://github.com/sdthaker/Node-TILify/commit/ab3f7275153fc66094b2c39eae55da3c304ab1be)| 
 | Omar Hussein | https://dev.to/omalk98/refactoring-my-codebase-and-squashing-commits-3m8f | [190d39a](https://github.com/omalk98/TILvert/commit/190d39a6f30f94add158e3611b0da82e4442522d) |
 |Hyunjeong Choi   | https://dev.to/avelynhc/improving-code-through-refactoring-edj | [9211c0b](https://github.com/avelynhc/til_tracker/commit/9211c0b69079552e4354451d2ad2038ef74c6c6a)| 
+|Seog-Jun Hong   | https://dev.to/seogjun/refactoring-codes-with-git-rebase-4ndh | [f80844f](https://github.com/seog-jun/til-tool/commit/f80844f2b34f378cdf27380f8a373f2921aabbbb)| 
