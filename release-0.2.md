@@ -488,3 +488,31 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+
+
+#### [rabroldan](https://github.com/rabroldan) - Ronald Roldan
+
+##### Issues
+
+* https://github.com/DagsHub/client/issues/366
+* https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4
+
+##### Pull Requests
+
+1. https://github.com/DagsHub/client/pull/371
+1. https://github.com/example2/pull/2
+1. https://github.com/example3/pull/3
+1. https://github.com/example4/pull/4
+
+##### Blog Posts
+
+1. https://dev.to/rabroldan/it-was-not-good-first-issue-3bj9
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
+
