@@ -508,7 +508,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. https://dev.to/rabroldan/it-was-not-good-first-issue-3bj9
+1. [It was not "Good First Issue"](https://dev.to/rabroldan/it-was-not-good-first-issue-3bj9)
 1. https://student.blog.com/hacktoberfest-week-two
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
