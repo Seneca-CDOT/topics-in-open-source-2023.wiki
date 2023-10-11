@@ -433,3 +433,4 @@ When you have completed all the requirements above, please add your details to t
 | Omar Hussein | https://dev.to/omalk98/refactoring-my-codebase-and-squashing-commits-3m8f | [190d39a](https://github.com/omalk98/TILvert/commit/190d39a6f30f94add158e3611b0da82e4442522d) |
 |Hyunjeong Choi   | https://dev.to/avelynhc/improving-code-through-refactoring-edj | [9211c0b](https://github.com/avelynhc/til_tracker/commit/9211c0b69079552e4354451d2ad2038ef74c6c6a)| 
 |Seog-Jun Hong   | https://dev.to/seogjun/refactoring-codes-with-git-rebase-4ndh | [f80844f](https://github.com/seog-jun/til-tool/commit/f80844f2b34f378cdf27380f8a373f2921aabbbb)| 
+|Roy J. Wignarajah   | https://dev.to/rjwignar/modifying-git-history-with-git-rebasing-and-git-amends-io8 | [dfb5a42](https://github.com/rjwignar/ctil/commit/dfb5a428e7a799ce1d4540b955188d0cac77a16e)| 
