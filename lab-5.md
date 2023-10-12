@@ -435,5 +435,4 @@ When you have completed all the requirements above, please add your details to t
 |Seog-Jun Hong   | https://dev.to/seogjun/refactoring-codes-with-git-rebase-4ndh | [f80844f](https://github.com/seog-jun/til-tool/commit/f80844f2b34f378cdf27380f8a373f2921aabbbb)| 
 |Roy J. Wignarajah   | https://dev.to/rjwignar/modifying-git-history-with-git-rebasing-and-git-amends-io8 | [dfb5a42](https://github.com/rjwignar/ctil/commit/dfb5a428e7a799ce1d4540b955188d0cac77a16e)| 
 | Ronald Roldan| [I COMMIT-ED IT ](https://dev.to/rabroldan/go-go-github-4iej) | https://github.com/rabroldan/Waypoint/commit/708363aca3516267a0caccf1b0000ac768012dc3 |
-| Nicolas Amatuzio | WIP |
-[e8146a](https://github.com/Namatuzio/tiller/commit/e8146a00a3a85ff1d6a4745e600e638047fe8db5) |
+| Nicolas Amatuzio | WIP | [e8146a](https://github.com/Namatuzio/tiller/commit/e8146a00a3a85ff1d6a4745e600e638047fe8db5) |
