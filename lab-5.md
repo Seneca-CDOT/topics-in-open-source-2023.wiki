@@ -434,3 +434,4 @@ When you have completed all the requirements above, please add your details to t
 |Hyunjeong Choi   | https://dev.to/avelynhc/improving-code-through-refactoring-edj | [9211c0b](https://github.com/avelynhc/til_tracker/commit/9211c0b69079552e4354451d2ad2038ef74c6c6a)| 
 |Seog-Jun Hong   | https://dev.to/seogjun/refactoring-codes-with-git-rebase-4ndh | [f80844f](https://github.com/seog-jun/til-tool/commit/f80844f2b34f378cdf27380f8a373f2921aabbbb)| 
 |Roy J. Wignarajah   | https://dev.to/rjwignar/modifying-git-history-with-git-rebasing-and-git-amends-io8 | [dfb5a42](https://github.com/rjwignar/ctil/commit/dfb5a428e7a799ce1d4540b955188d0cac77a16e)| 
+| Ronald Roldan| [I COMMIT-ED IT ](https://dev.to/rabroldan/go-go-github-4iej) | https://github.com/rabroldan/Waypoint/commit/708363aca3516267a0caccf1b0000ac768012dc3
