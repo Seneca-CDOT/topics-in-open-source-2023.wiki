@@ -440,3 +440,4 @@ When you have completed all the requirements above, please add your details to t
 | Yumei Wang | https://dev.to/wanggithub0/refactoring-my-code-32f3 | [e17a6fb](https://github.com/WangGithub0/ConvertTxtToHtml/commit/e17a6fbffc43809688bde2619fab588e11934ada)
 | Maryam Najibi | https://dev.to/mnajibi/the-journey-of-refactoring-enhancing-code-one-step-at-a-time-3l7e | [d9408a3](https://github.com/mnajibi/tml/commit/d9408a312ed11309cf06cb094acb4b24db12417a)
 | Marco Pasqua | https://dev.to/pasqua101/til-rebasing-and-amending-in-git-3h71 | [24345cc](https://github.com/Pasqua101/txt-to-HTML-converter/commit/24345cc98d9486e219fcc02efde5a7e8b95c9128)
+| Ali Khan | https://github.com/kliu57/ConvertTxtToHtml/pull/1 |[fca3ab0](https://github.com/kliu57/ConvertTxtToHtml/pull/1/commits/fca3ab0c3db4aa521000e67d5090aab4235d6499)
