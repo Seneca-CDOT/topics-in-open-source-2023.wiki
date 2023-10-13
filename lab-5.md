@@ -439,3 +439,4 @@ When you have completed all the requirements above, please add your details to t
 | Shaily Shah | https://dev.to/sshah135/lab-5-refactoring-the-code-4k27 | [d974cc4](https://github.com/sshah135/Converter-txtToHtml/commit/d974cc4e7fcaf33b893128de33abaeac1442acc0)
 | Yumei Wang | https://dev.to/wanggithub0/refactoring-my-code-32f3 | [e17a6fb](https://github.com/WangGithub0/ConvertTxtToHtml/commit/e17a6fbffc43809688bde2619fab588e11934ada)
 | Maryam Najibi | https://dev.to/mnajibi/the-journey-of-refactoring-enhancing-code-one-step-at-a-time-3l7e | [d9408a3](https://github.com/mnajibi/tml/commit/d9408a312ed11309cf06cb094acb4b24db12417a)
+| Marco Pasqua | https://dev.to/pasqua101/til-rebasing-and-amending-in-git-3h71 | [24345cc](https://github.com/Pasqua101/txt-to-HTML-converter/commit/24345cc98d9486e219fcc02efde5a7e8b95c9128)
