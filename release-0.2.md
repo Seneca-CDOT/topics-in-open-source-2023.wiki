@@ -519,7 +519,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-* [Added TLDR Page for Azure Kubernetes Service (AKS) Command](https://github.com/tldr-pages/tldr/pull/10964)
+* [Added TLDR Page for Azure Kubernetes Service (AKS) Command](https://github.com/tldr-pages/tldr/issues/6141)
 * https://github.com/example2/issues/2
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
