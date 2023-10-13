@@ -442,3 +442,4 @@ When you have completed all the requirements above, please add your details to t
 | Marco Pasqua | https://dev.to/pasqua101/til-rebasing-and-amending-in-git-3h71 | [24345cc](https://github.com/Pasqua101/txt-to-HTML-converter/commit/24345cc98d9486e219fcc02efde5a7e8b95c9128)
 | Ali Khan | https://github.com/kliu57/ConvertTxtToHtml/pull/1 |[fca3ab0](https://github.com/kliu57/ConvertTxtToHtml/pull/1/commits/fca3ab0c3db4aa521000e67d5090aab4235d6499)
 | Katie Liu | https://dev.to/katiel/refactoring-and-using-git-rebase-18j9 | [3994512](https://github.com/kliu57/go-go-web/commit/3994512bd19b18e6acf6444a8c637423ddd82596)
+| Rachit Chawla | [Refactoring Code: A Journey Towards Clean and Maintainable Design](https://dev.to/rachit1313/refactoring-code-a-journey-towards-clean-and-maintainable-design-59gn) | [cadb93b](https://github.com/Rachit1313/txtToWeb/commit/cadb93bc648fec68cfed305e7873992f2b93eb1d)
