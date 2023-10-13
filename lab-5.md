@@ -437,3 +437,4 @@ When you have completed all the requirements above, please add your details to t
 | Ronald Roldan| [I COMMIT-ED IT ](https://dev.to/rabroldan/go-go-github-4iej) | https://github.com/rabroldan/Waypoint/commit/708363aca3516267a0caccf1b0000ac768012dc3 |
 | Nicolas Amatuzio | https://dev.to/namatuzio/rebasing-using-git-572e | [e8146a](https://github.com/Namatuzio/tiller/commit/e8146a00a3a85ff1d6a4745e600e638047fe8db5) |
 | Shaily Shah | https://dev.to/sshah135/lab-5-refactoring-the-code-4k27 | [d974cc4](https://github.com/sshah135/Converter-txtToHtml/commit/d974cc4e7fcaf33b893128de33abaeac1442acc0)
+| Yumei Wang | https://dev.to/wanggithub0/refactoring-my-code-32f3 | [e17a6f](https://github.com/WangGithub0/ConvertTxtToHtml/commit/e17a6fbffc43809688bde2619fab588e11934ada)
