@@ -533,7 +533,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. [A better Start with "Good first isue"](https://dev.to/vishnudas2003/my-first-open-source-journey-adding-a-tldr-page-to-the-tldr-project-5kf)
+1. [A better Start with "Good first issue"](https://dev.to/vishnudas2003/my-first-open-source-journey-adding-a-tldr-page-to-the-tldr-project-5kf)
 1. https://student.blog.com/hacktoberfest-week-two
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
