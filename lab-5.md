@@ -447,3 +447,5 @@ When you have completed all the requirements above, please add your details to t
 | Pavel Belokon | [Blog](https://dev.to/pbelokon/refactoring-4nij) | [47404d1](https://github.com/pbelokon/BukuRain/commit/47404d1876a7b53ba4d4ccad2dc39845aaece082)
 | Ian Buenconsejo | [Refactoring](https://dev.to/rook4715/refactoring-17m3) | [f6b3f00](https://github.com/rook4715/tiller/commit/f6b3f00b306c8449d73c74314ecb33ed8b18d9c8#diff-930b7300b0725ae03e018a7801f2bf6192c87321c220fb9fc0e99a7a7a400496)
 | Ian Jacobs | https://dev.to/ijacobscpa/code-refactoring-and-git-rebase-20a7 | [0f7d34b](https://github.com/ijacobs-cpa/textml/commit/0f7d34bb2bf004e84493280e1b3a1269c4c81fb7)
+| Bryce Seefieldt | https://dev.to/bseefieldt/refactoring-and-rebasing-1o3k |
+[6908a0b](https://github.com/bryce-seefieldt/ez-txt2html/commit/6908a0bd6cef6cbd5d9f4017bc19bfde2755ae7c) 
