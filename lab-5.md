@@ -449,3 +449,4 @@ When you have completed all the requirements above, please add your details to t
 | Ian Jacobs | https://dev.to/ijacobscpa/code-refactoring-and-git-rebase-20a7 | [0f7d34b](https://github.com/ijacobs-cpa/textml/commit/0f7d34bb2bf004e84493280e1b3a1269c4c81fb7)
 | Bryce Seefieldt | https://dev.to/bseefieldt/refactoring-and-rebasing-1o3k | [6908a0b](https://github.com/bryce-seefieldt/ez-txt2html/commit/6908a0bd6cef6cbd5d9f4017bc19bfde2755ae7c) 
 | Mingming Ma | https://dev.to/mingming-ma/git-rebase-i3g | [9b7aa83](https://github.com/mingming-ma/txt2html/commit/9b7aa83a2ea461f2f5e9122bd4ca3c0e3e679dc5)
+| Bhavikkumar Mistry | https://dev.to/bhmistry/refactoring-enhancing-code-for-better-maintainability-48in | [0f066a3](https://github.com/bhavik001/TxtToHTML/commit/0f066a3e2872f429d2ded5fda436f6d06dfa7750)
