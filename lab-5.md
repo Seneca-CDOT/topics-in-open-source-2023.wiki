@@ -451,3 +451,4 @@ When you have completed all the requirements above, please add your details to t
 | Mingming Ma | https://dev.to/mingming-ma/git-rebase-i3g | [9b7aa83](https://github.com/mingming-ma/txt2html/commit/9b7aa83a2ea461f2f5e9122bd4ca3c0e3e679dc5)
 | Bhavikkumar Mistry | https://dev.to/bhmistry/refactoring-enhancing-code-for-better-maintainability-48in | [0f066a3](https://github.com/bhavik001/TxtToHTML/commit/0f066a3e2872f429d2ded5fda436f6d06dfa7750)
 | Paul Kim | https://dev.to/paulkim26/code-refactoring-practice-og3 | [df4dd8b](https://github.com/paulkim26/til-to-html/commit/df4dd8bd08ab11feb25b0d75ab66585f3df53da0)
+| Amnish Singh Arora | [From Chaos to Clarity: The Power of Git Rebase](https://dev.to/amnish04/from-chaos-to-clarity-the-power-of-git-rebase-15g7) | [c60bc1d](https://github.com/Amnish04/til-page-builder/commit/c60bc1dfdeb9b6418202dfaf7daf2c33e8ac12cb)
