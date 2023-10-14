@@ -444,3 +444,4 @@ When you have completed all the requirements above, please add your details to t
 | Katie Liu | https://dev.to/katiel/refactoring-and-using-git-rebase-18j9 | [3994512](https://github.com/kliu57/go-go-web/commit/3994512bd19b18e6acf6444a8c637423ddd82596)
 | Rachit Chawla | [Refactoring Code: A Journey Towards Clean and Maintainable Design](https://dev.to/rachit1313/refactoring-code-a-journey-towards-clean-and-maintainable-design-59gn) | [cadb93b](https://github.com/Rachit1313/txtToWeb/commit/cadb93bc648fec68cfed305e7873992f2b93eb1d)
 | Jilesh Patel | https://dev.to/jilesh980/refactoring-release-01-1a04 | [5ffa32a](https://github.com/Jilesh980/Text-To-HTML/commit/5ffa32a3ed7123e0e7d953f9ad18bf92e3b01384)
+| Pavel Belokon | [Blog](https://dev.to/pbelokon/refactoring-4nij) | [47404d1](https://github.com/pbelokon/BukuRain/commit/47404d1876a7b53ba4d4ccad2dc39845aaece082)
