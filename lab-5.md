@@ -453,3 +453,4 @@ When you have completed all the requirements above, please add your details to t
 | Paul Kim | https://dev.to/paulkim26/code-refactoring-practice-og3 | [df4dd8b](https://github.com/paulkim26/til-to-html/commit/df4dd8bd08ab11feb25b0d75ab66585f3df53da0)
 | Amnish Singh Arora | [From Chaos to Clarity: The Power of Git Rebase](https://dev.to/amnish04/from-chaos-to-clarity-the-power-of-git-rebase-15g7) | [c60bc1d](https://github.com/Amnish04/til-page-builder/commit/c60bc1dfdeb9b6418202dfaf7daf2c33e8ac12cb)
 | Yousef Majidi | [Git Rebase: Learn2Blog Refactor](https://dev.to/yousefmajidi/git-rebase-learn2blog-refactor-i06) | [40d6904](https://github.com/Yousef-Majidi/Learn2Blog/commit/40d6904516ceece10e0b343c37104e9a95c05c97) |
+| Vishnu Das Puthukudi | [ OSD600/LAB-5](https://dev.to/vishnudas2003/squashing-and-amending-git-commits-osd600lab-5-1opa) | [0a2823d](https://github.com/Vishnudas2003/Text2Page/commit/0a2823d1e0d4e227c276bb103ca63beaf67f86b4) |
