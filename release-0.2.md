@@ -501,21 +501,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * [Data Engine: Allow downloading all binary fields when qr.get_blob_fields is called with no args](https://github.com/DagsHub/client/issues/366)
-* https://github.com/example2/issues/2
+* [Add verification before deleting user](https://github.com/madeofpendletonwool/PinePods/pull/111)
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. [Added an enhancement - issue 366 to add a download all if no argument](https://github.com/DagsHub/client/pull/371)
-1. https://github.com/example2/pull/2
+1. [Enhancement issue 108 added a verification when deleting a user ](https://github.com/madeofpendletonwool/PinePods/pull/111)
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. [It was not "Good First Issue"](https://dev.to/rabroldan/it-was-not-good-first-issue-3bj9)
-1. https://student.blog.com/hacktoberfest-week-two
+1. [It's not quite there yet..](https://dev.to/rabroldan/its-not-quite-there-yet-2k8g)
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
