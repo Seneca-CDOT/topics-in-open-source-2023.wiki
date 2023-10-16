@@ -622,3 +622,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
+
+
+#### [Pasqua101](https://github.com/Pasqua101) - Marco Pasqua
+
+##### Issues
+1. https://github.com/theritikchoure/headx/issues/10#issuecomment-1755752767
+2. https://github.com/SarthakKeshari/calc_for_everything/issues/346 (Still waiting on this to be approved)
+
+##### Pull Requests
+1. https://github.com/theritikchoure/headx/pull/11
+
+##### Blog Posts
+1. https://dev.to/pasqua101/first-pull-request-of-hacktoberfest-1c1j
+2. 
