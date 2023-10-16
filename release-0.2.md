@@ -605,6 +605,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/movesthatmatter/movex/issues/135
 * https://github.com/avikantz/ikea-word-games/issues/37
+* https://github.com/avikantz/ikea-word-games/issues/41
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
@@ -612,6 +613,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://github.com/movesthatmatter/movex/pull/148
 1. https://github.com/avikantz/ikea-word-games/pull/40
+1. https://github.com/avikantz/ikea-word-games/pull/42
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
@@ -623,6 +625,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
 
+***
 
 #### [Pasqua101](https://github.com/Pasqua101) - Marco Pasqua
 
