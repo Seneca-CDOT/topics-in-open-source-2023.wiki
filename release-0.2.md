@@ -591,7 +591,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. https://student.blog.com/hacktoberfest-week-one
+1. https://dev.to/mingming-ma/my-prs-to-ant-design-pr1-3j8l
 1. https://student.blog.com/hacktoberfest-week-two
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
