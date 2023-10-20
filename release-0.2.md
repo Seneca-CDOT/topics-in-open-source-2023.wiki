@@ -156,7 +156,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * N/A
 * https://github.com/mgreiler/se-unlocked/issues/181
-* https://github.com/example3/issues/3
+* 2 issues were part of the 3rd Issue
+  * https://github.com/Esri/esri-leaflet-vector/issues/194
+  * https://github.com/Esri/esri-leaflet-vector/issues/158
 * 3 issues were part of the 4th Issue
   * https://github.com/Curio-org/Curio/issues/41
   * https://github.com/Curio-org/Curio/issues/42
@@ -166,7 +168,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://github.com/nkronlage/JavaScripture/pull/40
 1. https://github.com/mgreiler/se-unlocked/pull/182
-1. https://github.com/example3/pull/3
+1. 2 PRs were part of the 3rd PR
+   1. https://github.com/Esri/esri-leaflet-vector/pull/201
+   2. https://github.com/Esri/esri-leaflet-vector/pull/202
 1. 3 PRs were part of the 4th PR
    1. https://github.com/Curio-org/Curio/pull/50
    2. https://github.com/Curio-org/Curio/pull/51
