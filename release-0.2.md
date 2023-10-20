@@ -265,23 +265,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * [Fix parameters documentation #33](https://github.com/kurnakovv/EnumConverter/issues/33)
 * [Improve Episode 47 #129](https://github.com/mgreiler/se-unlocked/issues/129)
-* https://github.com/example3/issues/3
+* [`ExportedAt` property should be a DateTime value](https://github.com/SmartBear-DevRel/explore-cli/issues/8)
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. [Update parameters in documentation #35](https://github.com/kurnakovv/EnumConverter/pull/35)
-1. [Episode 47 Transcript Improvement #192](https://github.com/mgreiler/se-unlocked/pull/192)
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+2. [Episode 47 Transcript Improvement #192](https://github.com/mgreiler/se-unlocked/pull/192)
+3. [Modify `ExportedAt` to include date + time](https://github.com/SmartBear-DevRel/explore-cli/pull/12)
+4. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. [Good First Issue](https://dev.to/yousefmajidi/good-first-issue-3fg2)
-1. [Hacktoberfest: Week 2](https://dev.to/yousefmajidi/hacktoberfest-week-2-41jh)
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+2. [Hacktoberfest: Week 2](https://dev.to/yousefmajidi/hacktoberfest-week-2-41jh)
+3. [Hacking Away in Week 3 of Hacktoberfest](https://dev.to/yousefmajidi/hacking-away-in-week-3-of-hacktoberfest-o2m)
+4. https://student.blog.com/hacktoberfest-week-four
+5. https://student.blog.com/hacktoberfest-recap
 
 ***
 
