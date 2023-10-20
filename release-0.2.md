@@ -506,7 +506,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * [Data Engine: Allow downloading all binary fields when qr.get_blob_fields is called with no args](https://github.com/DagsHub/client/issues/366)
 * [Add verification before deleting user](https://github.com/madeofpendletonwool/PinePods/pull/111)
-* [libs/movex] Clean up code in MovexMasterServer file #85(https://github.com/movesthatmatter/movex/issues/85)
+* [[libs/movex] Clean up code in MovexMasterServer file](https://github.com/movesthatmatter/movex/issues/85)
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
