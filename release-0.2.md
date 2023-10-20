@@ -452,14 +452,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/unoplatform/uno/issues/13046
 * https://github.com/mgreiler/se-unlocked/issues/191
-* https://github.com/example3/issues/3
+* https://github.com/Curio-org/Curio/issues/53
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/unoplatform/uno/pull/13945
 1. https://github.com/mgreiler/se-unlocked/pull/195
-1. https://github.com/example3/pull/3
+1. https://github.com/Curio-org/Curio/pull/67
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
