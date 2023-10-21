@@ -530,21 +530,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * [Added TLDR Page for Azure Kubernetes Service (AKS) Command](https://github.com/tldr-pages/tldr/issues/6141)
-* https://github.com/example2/issues/2
+* [Adding Quotes to QuoteVerse](https://github.com/Shariar-Hasan/QuoteVerse/issues/93)
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. [Added TLDR Page for 'aks' Command (Azure Kubernetes Service)](https://github.com/tldr-pages/tldr/pull/10964)
-1. https://github.com/example2/pull/2
+1. [PULL 101](https://github.com/Shariar-Hasan/QuoteVerse/pull/101)
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. [A better Start with "Good first issue"](https://dev.to/vishnudas2003/my-first-open-source-journey-adding-a-tldr-page-to-the-tldr-project-5kf)
-1. https://student.blog.com/hacktoberfest-week-two
+1. [My Hacktoberfest Journey - Adding Quotes to QuoteVerse](https://dev.to/vishnudas2003/my-hacktoberfest-journey-adding-quotes-to-quoteverse-539a)
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
