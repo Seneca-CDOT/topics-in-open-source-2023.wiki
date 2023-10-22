@@ -242,21 +242,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/Would-You-Bot/website/issues/48
-* https://github.com/example2/issues/2
+* https://github.com/manancodes/Screenbows/issues/15
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/Would-You-Bot/website/pull/55
-1. https://github.com/example2/pull/2
+2. https://github.com/manancodes/Screenbows/pull/31
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/pbelokon/first-hacktoberfest-pr-4c0c
-1. https://student.blog.com/hacktoberfest-week-two
+2. https://dev.to/pbelokon/a-new-hacktoberfest-pr-2lc4
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
