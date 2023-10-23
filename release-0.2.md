@@ -208,7 +208,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/avelynhc/hacktoberfest-02-5e7c
 1. https://dev.to/avelynhc/hacktoberfest-03-16mb
 1. https://dev.to/avelynhc/hacktoberfest-04-4lap
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/avelynhc/hacktoberfest-final-recap-373g
 
 ***
 #### [Namatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
