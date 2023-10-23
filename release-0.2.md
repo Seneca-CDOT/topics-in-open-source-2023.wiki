@@ -182,7 +182,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/soham-thaker/hacktoberfest-pr-2-5e1e
 1. https://dev.to/sdthaker/hacktoberfest-pr-3-5a3n
 1. https://dev.to/soham-thaker/hacktoberfest-pr-4-2pbb
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/sdthaker/hacktoberfest-recap-494k
 
 ***
 
