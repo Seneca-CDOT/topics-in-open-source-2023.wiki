@@ -635,12 +635,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 1. https://github.com/theritikchoure/headx/issues/10#issuecomment-1755752767
-2. https://github.com/SarthakKeshari/calc_for_everything/issues/346 (Still waiting on this to be approved)
+2. https://github.com/SarthakKeshari/calc_for_everything/issues/346
+3. https://github.com/SarthakKeshari/calc_for_everything/issues/461 (Waiting approval)
 
 ##### Pull Requests
 1. https://github.com/theritikchoure/headx/pull/11
+2. https://github.com/SarthakKeshari/calc_for_everything/pull/369
 
 ##### Blog Posts
 1. https://dev.to/pasqua101/first-pull-request-of-hacktoberfest-1c1j
 2. https://dev.to/pasqua101/second-issue-of-hacktoberfest-17j7 
-    - (Will be used for a follow up once the issue is approved and a PR is made)
+    - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929
