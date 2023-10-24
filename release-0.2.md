@@ -398,21 +398,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/doodlum/skyrim-community-shaders/issues/87
-* https://github.com/example2/issues/2
+* https://github.com/GudBoiNero/PrimedKeys/issues/22
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/doodlum/skyrim-community-shaders/pull/119
-1. https://github.com/example2/pull/2
+1. https://github.com/GudBoiNero/PrimedKeys/pull/41
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/rjwignar/hacktoberfest-skyrim-community-shaders-5553
-1. https://student.blog.com/hacktoberfest-week-two
+1. https://dev.to/rjwignar/hacktoberfest-2-primedkeys-imgui-bugfix-3d2p
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
