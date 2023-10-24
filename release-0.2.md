@@ -322,21 +322,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/mgreiler/se-unlocked/issues/178
 * https://github.com/highlightjs/highlight.js/issues/3881
 * https://github.com/Curio-org/Curio/issues/46
-* https://github.com/example4/issues/4
+* https://github.com/validatorjs/validator.js/issues/2328
 
 ##### Pull Requests
 
 1. https://github.com/mgreiler/se-unlocked/pull/189
 1. https://github.com/highlightjs/highlight.js/pull/3883
 1. https://github.com/Curio-org/Curio/pull/70
-1. https://github.com/example4/pull/4
+1. https://github.com/validatorjs/validator.js/pull/2330
 
 ##### Blog Posts
 
 1. https://dev.to/omalk98/hacktoberfest-pr-1-lgj
 1. https://dev.to/omalk98/hacktoberfest-pr-2-56n0
 1. https://dev.to/omalk98/hacktoberfest-pr-3-4l0i
-1. https://student.blog.com/hacktoberfest-week-four
+1. https://dev.to/omalk98/hacktoberfest-pr-4-1e2f
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
