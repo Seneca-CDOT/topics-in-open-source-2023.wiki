@@ -337,7 +337,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/omalk98/hacktoberfest-pr-2-56n0
 1. https://dev.to/omalk98/hacktoberfest-pr-3-4l0i
 1. https://dev.to/omalk98/hacktoberfest-pr-4-1e2f
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/omalk98/hacktoberfest-recap-1pon
 
 ***
 
