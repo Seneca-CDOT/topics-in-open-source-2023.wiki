@@ -399,21 +399,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/doodlum/skyrim-community-shaders/issues/87
 * https://github.com/GudBoiNero/PrimedKeys/issues/22
-* https://github.com/example3/issues/3
+* https://github.com/inclinedadarsh/timeloom/issues/9
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/doodlum/skyrim-community-shaders/pull/119
 1. https://github.com/GudBoiNero/PrimedKeys/pull/41
-1. https://github.com/example3/pull/3
+1. https://github.com/inclinedadarsh/timeloom/pull/18
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/rjwignar/hacktoberfest-skyrim-community-shaders-5553
 1. https://dev.to/rjwignar/hacktoberfest-2-primedkeys-imgui-bugfix-3d2p
-1. https://student.blog.com/hacktoberfest-week-three
+1. https://dev.to/rjwignar/hacktoberfest-3-timeloom-typescript-h10
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
 
