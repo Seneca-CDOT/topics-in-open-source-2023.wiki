@@ -294,21 +294,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * [ Add a Github Actions to perform a CI #2 ](https://github.com/mcruzdev/platformoon-web/issues/2)
-* https://github.com/example2/issues/2
+* [[Feature] Adding input validations to the form](https://github.com/piyushkdas0611/Profile-Card-Generator/issues/47)
 * https://github.com/example3/issues/3
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. [ Add CI workflow for the project #5 ](https://github.com/mcruzdev/platformoon-web/pull/5)
-1. https://github.com/example2/pull/2
+1. [Add custom validation to form](https://github.com/piyushkdas0611/Profile-Card-Generator/pull/48)
 1. https://github.com/example3/pull/3
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. [Happy Hactoween 🎃](https://dev.to/amnish04/happy-hactoween-228i)
-1. https://student.blog.com/hacktoberfest-week-two
+1. [My second Hacktoberfest PR!](https://github.com/piyushkdas0611/Profile-Card-Generator/pull/48)
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
