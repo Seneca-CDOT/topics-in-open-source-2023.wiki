@@ -525,7 +525,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. [It's not quite there yet..](https://dev.to/rabroldan/its-not-quite-there-yet-2k8g)
 3. [I knew a boy who made all the wrong choices](https://dev.to/rabroldan/i-knew-a-boy-who-made-all-the-wrong-choices-107h)
 4. [The Tale of the Shadow Copy Jutsu!](https://dev.to/rabroldan/the-tale-of-the-shadow-clone-jutsui-55ha)
-4. [It's OVER 9000!!!](hhttps://dev.to/rabroldan/its-over-9000-5f2d)
+5. [It's OVER 9000!!!](https://dev.to/rabroldan/its-over-9000-5f2d)
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
