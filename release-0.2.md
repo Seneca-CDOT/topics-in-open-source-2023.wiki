@@ -526,7 +526,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 3. [I knew a boy who made all the wrong choices](https://dev.to/rabroldan/i-knew-a-boy-who-made-all-the-wrong-choices-107h)
 4. [The Tale of the Shadow Copy Jutsu!](https://dev.to/rabroldan/the-tale-of-the-shadow-clone-jutsui-55ha)
 5. [It's OVER 9000!!!](https://dev.to/rabroldan/its-over-9000-5f2d)
-1. https://student.blog.com/hacktoberfest-recap
+1. [HACKTOBERFEST 2023](https://dev.to/rabroldan/hacktoberfest-2023-3m2e)
 
 ***
 #### [Vishnudas2003](https://github.com/Vishnudas2003) - Vishnu Das Puthukudi
