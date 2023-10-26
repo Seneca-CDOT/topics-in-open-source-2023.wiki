@@ -296,21 +296,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * [ Add a Github Actions to perform a CI #2 ](https://github.com/mcruzdev/platformoon-web/issues/2)
 * [[Feature] Adding input validations to the form](https://github.com/piyushkdas0611/Profile-Card-Generator/issues/47)
 * [Skip Question button functionality #81](https://github.com/eduardconstantin/azure-fundamentals/issues/81)
-* https://github.com/example4/issues/4
+* [Viewport Scrolling bug in ChatCraft](https://github.com/tarasglek/chatcraft.org/issues/263)
+* **Bonus Issue**: [Implement in-site ratelimiter #3](https://github.com/sr229/kuru-kuru/issues/3)
 
 ##### Pull Requests
 
 1. [ Add CI workflow for the project #5 ](https://github.com/mcruzdev/platformoon-web/pull/5)
 1. [Add custom validation to form](https://github.com/piyushkdas0611/Profile-Card-Generator/pull/48)
-1. [ Features/feature skipped question #82 ](https://github.com/eduardconstantin/azure-fundamentals/pull/82)
-1. https://github.com/example4/pull/4
+1. [Add a feature to skip questions, and later come back at them](https://github.com/eduardconstantin/azure-fundamentals/pull/82)
+1. [Fix viewport scroll bug #271](https://github.com/tarasglek/chatcraft.org/pull/271)
+1. **Bonus PR**: [Rate Limit Kuru Squash #19](https://github.com/sr229/kuru-kuru/pull/19)
 
 ##### Blog Posts
 
 1. [Happy Hactoween 🎃](https://dev.to/amnish04/happy-hactoween-228i)
-1. [My second Hacktoberfest PR!](https://github.com/piyushkdas0611/Profile-Card-Generator/pull/48)
+1. [My second Hacktoberfest PR!](https://dev.to/amnish04/my-second-hacktoberfest-pr-4d1e)
 1. [Adding a real feature to a project 🧛](https://dev.to/amnish04/adding-a-real-feature-to-a-project-400h)
-1. https://student.blog.com/hacktoberfest-week-four
+1. [No backing away when hacking away 🎃🚀](https://dev.to/amnish04/no-backing-away-when-hacking-away-2h27)
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
