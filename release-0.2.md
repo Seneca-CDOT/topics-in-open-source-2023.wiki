@@ -455,21 +455,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/unoplatform/uno/issues/13046
 * https://github.com/mgreiler/se-unlocked/issues/191
 * https://github.com/Curio-org/Curio/issues/53
-* https://github.com/example4/issues/4
+* https://github.com/theinit01/portscanner/issues/10
 
 ##### Pull Requests
 
 1. https://github.com/unoplatform/uno/pull/13945
 1. https://github.com/mgreiler/se-unlocked/pull/195
 1. https://github.com/Curio-org/Curio/pull/67
-1. https://github.com/example4/pull/4
+1. https://github.com/theinit01/portscanner/pull/21
 
 ##### Blog Posts
 
 1. https://dev.to/mnajibi/my-journey-with-removing-empty-methods-in-uno-platform-g48
 1. https://dev.to/mnajibi/my-adventure-helping-to-make-a-podcast-transcript-better-3i5p
 1. https://dev.to/mnajibi/from-issue-to-experience-my-journey-contributing-to-curio-3450
-1. https://student.blog.com/hacktoberfest-week-four
+1. https://dev.to/mnajibi/making-the-python-port-scanner-more-user-friendly-1bo4
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
