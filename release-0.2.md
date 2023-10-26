@@ -470,7 +470,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/mnajibi/my-adventure-helping-to-make-a-podcast-transcript-better-3i5p
 1. https://dev.to/mnajibi/from-issue-to-experience-my-journey-contributing-to-curio-3450
 1. https://dev.to/mnajibi/making-the-python-port-scanner-more-user-friendly-1bo4
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/mnajibi/my-open-source-adventure-a-friendly-recap-473p
 
 ***
 
