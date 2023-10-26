@@ -426,21 +426,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/X-Evolve/Python_Hunt/issues/10
-* https://github.com/example2/issues/2
-* https://github.com/example3/issues/3
+* https://github.com/Leo5661/Starwar-Archive/issues/3
+* https://github.com/mgreiler/se-unlocked/issues/197
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/X-Evolve/Python_Hunt/pull/29
-1. https://github.com/example2/pull/2
-1. https://github.com/example3/pull/3
+1. https://github.com/Leo5661/Starwar-Archive/pull/13
+1. https://github.com/mgreiler/se-unlocked/pull/198
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/mismathh/first-pull-request-in-hacktoberfest23-4j8d
-1. https://student.blog.com/hacktoberfest-week-two
+1. https://dev.to/mismathh/2nd-pull-request-in-hacktoberfest23-3gmj
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
