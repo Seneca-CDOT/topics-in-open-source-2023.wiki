@@ -510,6 +510,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * [Add verification before deleting user](https://github.com/madeofpendletonwool/PinePods/pull/111)
 * [[libs/movex] Clean up code in MovexMasterServer file](https://github.com/movesthatmatter/movex/issues/85)
 * [[FeatureRequest] Rename the existing clone command to cp #130](https://github.com/axem-solutions/dem/issues/130)
+* [docs: add missing docstrings to version_scanner.py ](https://github.com/intel/cve-bin-tool/issues/3378)
 
 ##### Pull Requests
 
@@ -517,12 +518,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. [Enhancement issue 108 added a verification when deleting a user ](https://github.com/madeofpendletonwool/PinePods/pull/111)
 3. [MESSY PR1](https://github.com/movesthatmatter/movex/pull/89#event-10622417062) , [MESSY PR2](https://github.com/movesthatmatter/movex/pull/93#event-10623283810),  [CORRECT PR1](https://github.com/movesthatmatter/movex/pull/107#issuecomment-1758523944)
 4. [updated clone cmd to cp #137](https://github.com/axem-solutions/dem/pull/137)
+4. [updating docstring with formatted with black. requesting new PR for version_scanner.py ](https://github.com/intel/cve-bin-tool/pull/3429)
 ##### Blog Posts
 
 1. [It was not "Good First Issue"](https://dev.to/rabroldan/it-was-not-good-first-issue-3bj9)
 2. [It's not quite there yet..](https://dev.to/rabroldan/its-not-quite-there-yet-2k8g)
 3. [I knew a boy who made all the wrong choices](https://dev.to/rabroldan/i-knew-a-boy-who-made-all-the-wrong-choices-107h)
 4. [The Tale of the Shadow Copy Jutsu!](https://dev.to/rabroldan/the-tale-of-the-shadow-clone-jutsui-55ha)
+4. [It's OVER 9000!!!](hhttps://dev.to/rabroldan/its-over-9000-5f2d)
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
