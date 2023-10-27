@@ -285,7 +285,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. [Hacktoberfest: Week 2](https://dev.to/yousefmajidi/hacktoberfest-week-2-41jh)
 3. [Hacking Away in Week 3 of Hacktoberfest](https://dev.to/yousefmajidi/hacking-away-in-week-3-of-hacktoberfest-o2m)
 4. [Last Week of Hacktoberfest](https://dev.to/yousefmajidi/last-week-of-hacktoberfest-4538)
-5. https://student.blog.com/hacktoberfest-recap
+5. [Hacktoberfest 2023: Recap](https://dev.to/yousefmajidi/hacktoberfest-2023-recap-3egj)
 
 ***
 
