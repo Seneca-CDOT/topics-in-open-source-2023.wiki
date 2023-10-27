@@ -650,3 +650,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/pasqua101/first-pull-request-of-hacktoberfest-1c1j
 2. https://dev.to/pasqua101/second-issue-of-hacktoberfest-17j7 
     - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929
+
+***
+
+#### [bryce-seefieldt](https://github.com/bryce-seefieldt) - Bryce Seefieldt
+
+##### Issues
+
+1. https://github.com/nodejs/node/issues/50368
+
+##### Pull Requests
+
+1. https://github.com/nodejs/node/pull/50372
+
+##### Blog Posts
+
+1. https://dev.to/bseefieldt/hacktobers-very-own-491m
+
+***
