@@ -652,8 +652,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 1. https://dev.to/pasqua101/first-pull-request-of-hacktoberfest-1c1j
 2. https://dev.to/pasqua101/second-issue-of-hacktoberfest-17j7 
-    - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929
-3. (In progress of being written)
+    - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929 (Follow up post)
+3. https://dev.to/pasqua101/third-hacktoberfest-pr-3978
 
 ***
 
