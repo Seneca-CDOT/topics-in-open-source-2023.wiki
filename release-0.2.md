@@ -375,23 +375,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/mfranzon/mojo-is-awesome/issues/1
 * https://github.com/movesthatmatter/movex/issues/44
-* https://github.com/example3/issues/3
-* https://github.com/example4/issues/4
+* https://github.com/Aiven-Open/klaw-docs/issues/101
+* https://github.com/harshmangalam/qwik-x/issues/42
 
 ##### Pull Requests
 
 1. https://github.com/mfranzon/mojo-is-awesome/pull/11
-1. https://github.com/movesthatmatter/movex/pull/81
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+2. https://github.com/movesthatmatter/movex/pull/81
+3. https://github.com/Aiven-Open/klaw-docs/pull/136
+4. https://github.com/harshmangalam/qwik-x/pull/67
 
 ##### Blog Posts
 
 1. https://dev.to/wanggithub0/my-first-pull-request-in-hacktoberfest23-34d5
-1. https://dev.to/wanggithub0/my-second-hacktoberfest-pr-158a
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+2. https://dev.to/wanggithub0/my-second-hacktoberfest-pr-158a
+3. https://dev.to/wanggithub0/third-pull-request-in-hacktoberfest23-4oic
+4. https://dev.to/wanggithub0/my-forth-pull-request-in-hacktoberfest23-5gf8
+5. https://dev.to/wanggithub0/my-hacktoberfest23-journey-gp8
 
 ***
 
