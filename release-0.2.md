@@ -313,7 +313,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. [My second Hacktoberfest PR!](https://dev.to/amnish04/my-second-hacktoberfest-pr-4d1e)
 1. [Adding a real feature to a project 🧛](https://dev.to/amnish04/adding-a-real-feature-to-a-project-400h)
 1. [No backing away when hacking away 🎃🚀](https://dev.to/amnish04/no-backing-away-when-hacking-away-2h27)
-1. https://student.blog.com/hacktoberfest-recap
+1. [Hacktoberfest 2023 Recap](https://dev.to/amnish04/hacktober-2023-recap-4f6n)
 
 ***
 
