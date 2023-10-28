@@ -259,7 +259,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/pbelokon/a-new-hacktoberfest-pr-2lc4
 3. https://dev.to/pbelokon/contributting-to-a-bigger-backtoberfest-project-3295
 4. https://dev.to/pbelokon/my-last-pr-for-my-first-hacktoberfest-26o9
-5. https://student.blog.com/hacktoberfest-recap
+5. https://dev.to/pbelokon/my-first-hacktoberfest-9b1
 
 ***
 
