@@ -587,21 +587,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/ant-design/ant-design/issues/45070
 * https://github.com/ant-design/ant-design/issues/45291
-* https://github.com/example3/issues/3
+* https://github.com/mozilla-mobile/firefox-ios/issues/16864
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/ant-design/ant-design/pull/45164
 1. https://github.com/ant-design/ant-design/pull/45314
-1. https://github.com/example3/pull/3
+1. https://github.com/mozilla-mobile/firefox-ios/pull/16925
 1. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/mingming-ma/my-prs-to-ant-design-pr1-3j8l
 1. https://dev.to/mingming-ma/my-prs-to-ant-design-pr2-l6
-1. https://student.blog.com/hacktoberfest-week-three
+1. https://dev.to/mingming-ma/my-pr-to-firefox-ios-4eji
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
 
