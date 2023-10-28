@@ -244,22 +244,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/Would-You-Bot/website/issues/48
 * https://github.com/manancodes/Screenbows/issues/15
 * https://github.com/intel/cve-bin-tool/issues/3466
-* https://github.com/example4/issues/4
+* https://github.com/Santhoshmani1/Clear-Space/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/Would-You-Bot/website/pull/55
 2. https://github.com/manancodes/Screenbows/pull/31
-1. https://github.com/intel/cve-bin-tool/pull/3469
-1. https://github.com/example4/pull/4
+3. https://github.com/intel/cve-bin-tool/pull/3469
+4. https://github.com/Santhoshmani1/Clear-Space/pull/5
 
 ##### Blog Posts
 
 1. https://dev.to/pbelokon/first-hacktoberfest-pr-4c0c
 2. https://dev.to/pbelokon/a-new-hacktoberfest-pr-2lc4
-1. https://dev.to/pbelokon/contributting-to-a-bigger-backtoberfest-project-3295
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+3. https://dev.to/pbelokon/contributting-to-a-bigger-backtoberfest-project-3295
+4. https://dev.to/pbelokon/my-last-pr-for-my-first-hacktoberfest-26o9
+5. https://student.blog.com/hacktoberfest-recap
 
 ***
 
