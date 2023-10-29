@@ -119,3 +119,14 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit: [b96ef38](https://github.com/sdthaker/Node-TILify/commit/b96ef3891b8d356930259013007657b78075cc12)
 
 ***
+
+
+### Maryam Najibi
+
+1. Docusaurus GitHub Repo: https://github.com/mnajibi/Docusam
+1. Docusaurus GitHub Pages hosted Site: https://mnajibi.github.io/Docusam/
+1. Blog Post about Understanding How Docusaurus Fixes and Checks Your Links: https://dev.to/mnajibi/understanding-how-docusaurus-fixes-and-checks-your-links-a-simple-explanation-26d9
+1. Blog Post about Introducing Link Management Inspired by Docusaurus: https://dev.to/mnajibi/introducing-link-management-inspired-by-docusaurus-4poa
+1. GitHub Commit: [8dc6bcf](https://github.com/mnajibi/tml/commit/8dc6bcf4d1a93adcf4435a391c965ea12cb2d210)
+
+***
