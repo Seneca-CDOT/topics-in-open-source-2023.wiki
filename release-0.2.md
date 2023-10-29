@@ -536,21 +536,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * [Added TLDR Page for Azure Kubernetes Service (AKS) Command](https://github.com/tldr-pages/tldr/issues/6141)
 * [Adding Quotes to QuoteVerse](https://github.com/Shariar-Hasan/QuoteVerse/issues/93)
 * [Add Rate Limiting for PyFuzz](https://github.com/theinit01/PyFuzz/issues/7)
-* https://github.com/example4/issues/4
+* [Integrate Weatherbit Forecast API](https://github.com/ThanushaMandala/weatherApp/issues/20)
 
 ##### Pull Requests
 
 1. [Added TLDR Page for 'aks' Command (Azure Kubernetes Service)](https://github.com/tldr-pages/tldr/pull/10964)
 1. [PULL 101](https://github.com/Shariar-Hasan/QuoteVerse/pull/101)
 1. [PULL 13](https://github.com/theinit01/PyFuzz/pull/13)
-1. https://github.com/example4/pull/4
+1. [Add feature to get Weekly Forecast](https://github.com/ThanushaMandala/weatherApp/pull/43)
 
 ##### Blog Posts
 
 1. [A better Start with "Good first issue"](https://dev.to/vishnudas2003/my-first-open-source-journey-adding-a-tldr-page-to-the-tldr-project-5kf)
 1. [My Hacktoberfest Journey - Adding Quotes to QuoteVerse](https://dev.to/vishnudas2003/my-hacktoberfest-journey-adding-quotes-to-quoteverse-539a)
 1. [Implementing Rate Limiting in PyFuzz](https://dev.to/vishnudas2003/implementing-rate-limiting-in-pyfuzz-responsible-web-fuzzing-of9)
-1. https://student.blog.com/hacktoberfest-week-four
+1. [Enhancing the Weather App with Weekly Forecasts](https://dev.to/vishnudas2003/enhancing-the-weather-app-with-weekly-forecasts-4hh0)
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
