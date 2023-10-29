@@ -483,6 +483,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/Pranavnk15/Todo-List/issues/16
 * https://github.com/Pranavnk15/Todo-List/issues/16
 * https://github.com/corners2wall/Skyscraper/issues/4
+* Bonus Issue : https://github.com/AhsanAyaz/slides/issues/14
 
 ##### Pull Requests
 
@@ -490,6 +491,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/Pranavnk15/Todo-List/pull/24
 1. https://github.com/Pranavnk15/Todo-List/pull/27
 1. https://github.com/corners2wall/Skyscraper/pull/5
+1. Bonus PR : https://github.com/AhsanAyaz/slides/pull/15
 
 ##### Blog Posts
 
@@ -497,6 +499,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/rachit1313/my-halfway-to-hacktoberfest-2nd-pull-request-42og
 1. https://dev.to/rachit1313/navigating-challenges-in-open-source-my-hacktoberfest-journey-continues-pr-3-4an8
 1. https://dev.to/rachit1313/my-hacktoberfest-journey-my-last-contribution-33d1
+1. https://dev.to/rachit1313/hacktoberfest-bonus-pr-5-2hm1
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
