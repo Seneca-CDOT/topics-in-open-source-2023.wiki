@@ -349,23 +349,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/eduardconstantin/storybook-gpt/issues/8
 * https://github.com/samratghosh291/Musicia/issues/43
-* https://github.com/example3/issues/3
+* https://github.com/movesthatmatter/movex/issues/162
 * https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/eduardconstantin/storybook-gpt/pull/9
-1. https://github.com/samratghosh291/Musicia/pull/45
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+2. https://github.com/samratghosh291/Musicia/pull/45
+3. https://github.com/movesthatmatter/movex/pull/170
+4. https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/seogjun/2023-hacktoberfest-1-3gnb
-1. https://dev.to/seogjun/2023-hacktoberfest-2-53ei
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+2. https://dev.to/seogjun/2023-hacktoberfest-2-53ei
+3. https://dev.to/seogjun/2023-hacktoberfest-3-4ion
+4. https://student.blog.com/hacktoberfest-week-four
+5. https://student.blog.com/hacktoberfest-recap
 
 ***
 
