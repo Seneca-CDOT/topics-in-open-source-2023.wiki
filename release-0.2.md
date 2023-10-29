@@ -417,7 +417,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/rjwignar/hacktoberfest-2-primedkeys-imgui-bugfix-3d2p
 1. https://dev.to/rjwignar/hacktoberfest-3-timeloom-typescript-h10
 1. https://dev.to/rjwignar/hacktoberfest-4-viewpy-linting-and-static-type-checking-5f9g
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/rjwignar/my-first-hacktoberfest-hacktoberfest-2023-recap-pd4
 
 ***
 
