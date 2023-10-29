@@ -482,21 +482,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/rcallaby/Learn-Git/issues/136
 * https://github.com/Pranavnk15/Todo-List/issues/16
 * https://github.com/Pranavnk15/Todo-List/issues/16
-* https://github.com/example4/issues/4
+* https://github.com/corners2wall/Skyscraper/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/rcallaby/Learn-Git/pull/155
 1. https://github.com/Pranavnk15/Todo-List/pull/24
 1. https://github.com/Pranavnk15/Todo-List/pull/27
-1. https://github.com/example4/pull/4
+1. https://github.com/corners2wall/Skyscraper/pull/5
 
 ##### Blog Posts
 
 1. https://dev.to/rachit1313/my-first-pr-to-hacktoberfest-3ifi
 1. https://dev.to/rachit1313/my-halfway-to-hacktoberfest-2nd-pull-request-42og
 1. https://dev.to/rachit1313/navigating-challenges-in-open-source-my-hacktoberfest-journey-continues-pr-3-4an8
-1. https://student.blog.com/hacktoberfest-week-four
+1. https://dev.to/rachit1313/my-hacktoberfest-journey-my-last-contribution-33d1
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
