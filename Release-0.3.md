@@ -60,3 +60,22 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
+
+#### [rjwignar](https://github.com/rjwignar) - Roy J. Wignarajah
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+
+***
