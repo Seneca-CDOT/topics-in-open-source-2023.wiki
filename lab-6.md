@@ -110,6 +110,8 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: https://dev.to/{your-name}/announcing-my-new-feature
 1. GitHub Commit https://github.com/{your-username}/{your-repo}/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca
 
+***
+
 ### Soham Thaker
 
 1. Docusaurus GitHub Repo: https://github.com/sdthaker/docusauce
