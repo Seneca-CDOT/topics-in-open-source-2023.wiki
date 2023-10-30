@@ -143,8 +143,7 @@ When you have completed all the requirements above, please add your details belo
 
 ***
 
-### Hyunjeong Choi
-
+### Amnish Singh Arora
 1. Docusaurus GitHub Repo: https://github.com/Amnish04/Docusaurus-Sample-Website
 1. Docusaurus GitHub Pages hosted Site: https://amnish04.github.io/Docusaurus-Sample-Website/
 1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/amnish04/docusaurus-rocks-30jk
