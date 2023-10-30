@@ -178,3 +178,11 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit https://github.com/kliu57/go-go-web/commit/7ffee0f0c989799b1722290a2554a44d761cfa63
 
 ***
+
+### Yousef Majidi
+
+1. [Docusaurus GitHub Repo](https://github.com/Yousef-Majidi/Docusaurus-Sample)
+2. [Docusaurus GitHub Pages](https://yousef-majidi.github.io/Docusaurus-Sample/)
+3. Will not submit
+4. Will not submit
+5. Will not submit
