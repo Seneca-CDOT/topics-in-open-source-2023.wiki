@@ -365,7 +365,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/seogjun/2023-hacktoberfest-2-53ei
 3. https://dev.to/seogjun/2023-hacktoberfest-3-4ion
 4. https://dev.to/seogjun/2023-hacktoberfest-4-126e
-5. https://student.blog.com/hacktoberfest-recap
+5. https://dev.to/seogjun/2023-hacktoberfest-recap-4i93
 
 ***
 
