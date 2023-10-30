@@ -645,18 +645,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/SarthakKeshari/calc_for_everything/issues/346
 3. https://github.com/SarthakKeshari/calc_for_everything/issues/461 (Repo Owner Denied The Issue)
    - https://github.com/seths10/Quotes-Generator/issues/188 (Actual Third Issue)
-4. https://github.com/SarthakKeshari/calc_for_everything/issues/531 (Awaiting Approval)
+4. https://github.com/SarthakKeshari/calc_for_everything/issues/531
 
 ##### Pull Requests
 1. https://github.com/theritikchoure/headx/pull/11
 2. https://github.com/SarthakKeshari/calc_for_everything/pull/369
 3. https://github.com/seths10/Quotes-Generator/pull/191
+4. https://github.com/SarthakKeshari/calc_for_everything/pull/535
 
 ##### Blog Posts
 1. https://dev.to/pasqua101/first-pull-request-of-hacktoberfest-1c1j
 2. https://dev.to/pasqua101/second-issue-of-hacktoberfest-17j7 
     - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929 (Follow up post)
 3. https://dev.to/pasqua101/third-hacktoberfest-pr-3978
+4. https://dev.to/pasqua101/last-pr-of-hacktoberfest-5dce
 
 ***
 
