@@ -132,3 +132,13 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit: [8dc6bcf](https://github.com/mnajibi/tml/commit/8dc6bcf4d1a93adcf4435a391c965ea12cb2d210)
 
 ***
+
+### Hyunjeong Choi
+
+1. Docusaurus GitHub Repo: https://github.com/avelynhc/docu-app
+1. Docusaurus GitHub Pages hosted Site: https://avelynhc.github.io/docu-app/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/avelynhc/reading-docusaurus-code-ggm
+1. Blog Post about Prototype Feature in your Project: https://dev.to/avelynhc/new-feature-full-file-conversion-support-for-md-files-using-showdown-3g25
+1. GitHub Commit https://github.com/avelynhc/til_tracker/commit/ef61dda2ed7c3244da895d1628f9fabe17cf75b6
+
+***
