@@ -168,3 +168,13 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit https://github.com/paulkim26/til-to-html/commit/c4c8da5268380afd5133be2c6a392e35054abc79
 
 ***
+
+### Katie Liu
+
+1. Docusaurus GitHub Repo: https://github.com/kliu57/my-website/
+1. Docusaurus GitHub Pages hosted Site: https://kliu57.github.io/my-website/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/katiel/exploring-the-code-behind-docusaurus-pbk
+1. Blog Post about Prototype Feature in your Project: https://dev.to/katiel/go-go-web-new-front-matter-parsing-feature-2nf3
+1. GitHub Commit https://github.com/kliu57/go-go-web/commit/7ffee0f0c989799b1722290a2554a44d761cfa63
+
+***
