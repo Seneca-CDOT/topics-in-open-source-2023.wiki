@@ -150,3 +150,11 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: https://dev.to/amnish04/docusaurus-takeaways-in-action-2m41
 1. GitHub Commit: https://github.com/Amnish04/til-page-builder/commit/f07bffeec72c1db7220bf44a6e1f89485472a690
 ***
+
+### Yumei Wang
+1. Docusaurus GitHub Repo: https://github.com/WangGithub0/MyDocusaurusSample
+1. Docusaurus GitHub Pages hosted Site:  https://wanggithub0.github.io/MyDocusaurusSample/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/wanggithub0/learn-about-docusaurus-2jdc
+1. Blog Post about Prototype Feature in your Project: https://dev.to/wanggithub0/add-parsing-code-block-after-learning-docusaurus-5bhf
+1. GitHub Commit https://github.com/WangGithub0/ConvertTxtToHtml/commit/3a75211db55b421240bc7df9e51524105d4ca20a
+***
