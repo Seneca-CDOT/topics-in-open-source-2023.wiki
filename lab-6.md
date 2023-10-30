@@ -158,3 +158,13 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: https://dev.to/wanggithub0/add-parsing-code-block-after-learning-docusaurus-5bhf
 1. GitHub Commit https://github.com/WangGithub0/ConvertTxtToHtml/commit/3a75211db55b421240bc7df9e51524105d4ca20a
 ***
+
+### Paul Kim
+
+1. Docusaurus GitHub Repo: https://github.com/paulkim26/docusaurus-sample-repo
+1. Docusaurus GitHub Pages hosted Site: https://paulkim26.github.io/docusaurus-sample-repo/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/paulkim26/performing-a-code-reading-of-docusaurus-o1j
+1. Blog Post about Prototype Feature in your Project: https://dev.to/paulkim26/adding-a-search-feature-to-my-app-12g4
+1. GitHub Commit https://github.com/paulkim26/til-to-html/commit/c4c8da5268380afd5133be2c6a392e35054abc79
+
+***
