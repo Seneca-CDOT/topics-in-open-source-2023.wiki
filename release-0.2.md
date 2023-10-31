@@ -703,16 +703,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/bratergit/webSiteCreation/issues/11
 2. https://github.com/miljkovicjovan/minimalist-task-tracker/issues/16
 3. https://github.com/mermaid-js/mermaid/issues/4987
+4. https://github.com/artisticLogicMK/timelydiff/issues/5
 
 #### Pull Requests
 
 1. https://github.com/bratergit/webSiteCreation/pull/12
 2. https://github.com/mermaid-js/mermaid/pull/4988
+3. https://github.com/artisticLogicMK/timelydiff/pull/6
 
 #### Blog Post
 
 1. https://dev.to/sshah135/adding-more-code-to-websitecreation-296j
 2. https://dev.to/sshah135/enhancing-the-minimalist-tracker-readme-2l6m
 3. https://dev.to/sshah135/contributing-to-mermaid-github-4p2d 
-
+4. https://dev.to/sshah135/contributing-to-timelydiff-5hbb
+5. https://dev.to/sshah135/summing-it-all-up-for-release-20-2kk
 
