@@ -236,3 +236,12 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: https://dev.to/mingming-ma/attempting-to-add-static-assets-support-to-my-tool-txt2html-1b01
 1. GitHub Commit: https://github.com/mingming-ma/txt2html/commit/b4ebaf96f7bb4457815333948b62e0a28d44403f
 ***
+
+### Roy J. Wignarajah
+
+1. Docusaurus GitHub Repo: https://github.com/[rjwignar/docusaurus-test.github.io](https://github.com/rjwignar/docusaurus-test.github.io)
+1. Docusaurus GitHub Pages hosted Site: https://rjwignar.github.io/docusaurus-test.github.io/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: 
+1. Blog Post about Prototype Feature in your Project: 
+1. GitHub Commit: 
+***
