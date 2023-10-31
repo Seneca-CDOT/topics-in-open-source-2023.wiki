@@ -217,15 +217,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/bhargavnova/python-helper-modules/issues/21
 * https://github.com/KriteshTimsina/Wassupbroo-Chat-App/issues/2
-* https://github.com/example3/issues/3
-* https://github.com/example4/issues/4
+* https://github.com/TheShiveshNetwork/Pokedex/issues/9
+* https://github.com/TheShiveshNetwork/Pokedex/issues/15
 
 ##### Pull Requests
 
 1. https://github.com/bhargavnova/python-helper-modules/pull/22
 1. https://github.com/KriteshTimsina/Wassupbroo-Chat-App/pull/3
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+1. https://github.com/TheShiveshNetwork/Pokedex/pull/13
+1. https://github.com/TheShiveshNetwork/Pokedex/pull/17
 
 ##### Blog Posts
 
