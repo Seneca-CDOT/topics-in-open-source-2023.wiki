@@ -230,10 +230,10 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. https://dev.to/namatuzio/contributing-to-the-community-hacktoberfest-pr-1-2f96
-1. https://student.blog.com/hacktoberfest-week-two
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/namatuzio/contributing-to-the-community-hacktoberfest-pr-2-48j6
+1. https://dev.to/namatuzio/contributing-to-the-community-hacktoberfest-pr-3-5a61
+1. https://dev.to/namatuzio/contributing-to-the-community-hacktoberfest-pr-4-450k
+1. https://dev.to/namatuzio/post-hacktoberfest-recap-3dfn
 
 ***
 
