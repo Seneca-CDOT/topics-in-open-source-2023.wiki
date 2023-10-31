@@ -667,13 +667,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 1. https://github.com/nodejs/node/issues/50368
+2. https://github.com/hammadsaedi/regex-pro/issues/6
 
 ##### Pull Requests
 
 1. https://github.com/nodejs/node/pull/50372
+2. https://github.com/hammadsaedi/regex-pro/pull/32
 
 ##### Blog Posts
 
 1. https://dev.to/bseefieldt/hacktobers-very-own-491m
+2. https://dev.to/bseefieldt/hacktoberfest-progress-50jf
 
 ***
