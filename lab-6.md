@@ -245,3 +245,12 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: 
 1. GitHub Commit: 
 ***
+
+### Seog-Jun Hong
+
+1. Docusaurus GitHub Repo: https://github.com/seog-jun/docusaurus
+1. Docusaurus GitHub Pages hosted Site: https://seog-jun.github.io/docusaurus/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: 
+1. Blog Post about Prototype Feature in your Project: 
+1. GitHub Commit: 
+***
