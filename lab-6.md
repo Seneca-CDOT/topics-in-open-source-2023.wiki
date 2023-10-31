@@ -201,8 +201,8 @@ When you have completed all the requirements above, please add your details belo
 
 ### Marco Pasqua
 
-1. Docusaurus GitHub Repo: https://pasqua101.github.io/
-2. Docusaurus GitHub Pages hosted Site: https://pasqua101.github.io/my-website/build/
+1. Docusaurus GitHub Repo: https://github.com/Pasqua101/Docusaurus-Website
+2. Docusaurus GitHub Pages hosted Site: https://pasqua101.github.io/Docusaurus-Website/
 3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/pasqua101/learning-about-docusaurus-2fmo
 4. Blog Post about Prototype Feature in your Project: https://dev.to/pasqua101/adding-a-table-of-contents-feature-to-my-project-2973
 5. GitHub Commit https://github.com/Pasqua101/txt-to-HTML-converter/commit/07718079a0daa49790d63aa9a79a739c74737a0c
