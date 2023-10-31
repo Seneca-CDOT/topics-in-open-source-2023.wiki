@@ -219,7 +219,7 @@ When you have completed all the requirements above, please add your details belo
 
 ***
 
-### Student Name
+### Pavel Belokon
 
 1. Docusaurus GitHub Repo: https://github.com/pbelokon/docusaurus
 1. Docusaurus GitHub Pages hosted Site: https://pbelokon.github.io/docusaurus/
