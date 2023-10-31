@@ -659,6 +659,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
     - https://dev.to/pasqua101/second-pr-of-hacktoberfest-5929 (Follow up post)
 3. https://dev.to/pasqua101/third-hacktoberfest-pr-3978
 4. https://dev.to/pasqua101/last-pr-of-hacktoberfest-5dce
+5. https://dev.to/pasqua101/summary-of-hacktoberfest-45ke
 
 ***
 
