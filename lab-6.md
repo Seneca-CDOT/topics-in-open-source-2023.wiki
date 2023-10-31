@@ -227,3 +227,12 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Prototype Feature in your Project: https://dev.to/pbelokon/new-feature-in-bukurain-1pc6
 1. GitHub Commit: https://github.com/pbelokon/BukuRain/commit/62c95ead1c67d5399c522722f3d31b91da5d647f
 ***
+
+### Mingming Ma
+
+1. Docusaurus GitHub Repo: https://github.com/mingming-ma/docusaurus-sample
+1. Docusaurus GitHub Pages hosted Site: https://mingming-ma.github.io/docusaurus-sample/
+1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/mingming-ma/study-docusaurus-code-static-assets-1amg
+1. Blog Post about Prototype Feature in your Project: https://dev.to/mingming-ma/attempting-to-add-static-assets-support-to-my-tool-txt2html-1b01
+1. GitHub Commit: https://github.com/mingming-ma/txt2html/commit/b4ebaf96f7bb4457815333948b62e0a28d44403f
+***
