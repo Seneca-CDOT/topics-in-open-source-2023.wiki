@@ -246,11 +246,11 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit: 
 ***
 
-### Seog-Jun Hong
+### Vishnu Das Puthukudi
 
-1. Docusaurus GitHub Repo: https://github.com/seog-jun/docusaurus
-1. Docusaurus GitHub Pages hosted Site: https://seog-jun.github.io/docusaurus/
-1. Blog Post about Code Reading Analysis of Docusaurus Feature: 
-1. Blog Post about Prototype Feature in your Project: 
-1. GitHub Commit: 
+1. Docusaurus GitHub Repo: https://github.com/Vishnudas2003/vishnudas2003-docusaurus-site
+2. Docusaurus GitHub Pages hosted Site: https://vishnudas2003.github.io/vishnudas2003-docusaurus-site/
+3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/vishnudas2003/enlightening-syntax-highlighting-in-docusaurus-2cj7 
+4. Blog Post about Prototype Feature in your Project: https://dev.to/vishnudas2003/syntax-highlighting-feature-in-text2page-project-3bd6
+5. GitHub Commit: https://github.com/Vishnudas2003/Text2Page/commit/5cde1e3cd25f5e2d2686f5c69cef0bd9ce863f87
 ***
