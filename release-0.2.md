@@ -554,7 +554,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. [My Hacktoberfest Journey - Adding Quotes to QuoteVerse](https://dev.to/vishnudas2003/my-hacktoberfest-journey-adding-quotes-to-quoteverse-539a)
 1. [Implementing Rate Limiting in PyFuzz](https://dev.to/vishnudas2003/implementing-rate-limiting-in-pyfuzz-responsible-web-fuzzing-of9)
 1. [Enhancing the Weather App with Weekly Forecasts](https://dev.to/vishnudas2003/enhancing-the-weather-app-with-weekly-forecasts-4hh0)
-1. https://student.blog.com/hacktoberfest-recap
+1. [Hacktober-fest recap4](https://dev.to/vishnudas2003/hacktoberfest-2023-my-journey-in-open-source-2lh5)
 
 ***
 
