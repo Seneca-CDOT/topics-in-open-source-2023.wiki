@@ -239,7 +239,7 @@ When you have completed all the requirements above, please add your details belo
 
 ### Roy J. Wignarajah
 
-1. Docusaurus GitHub Repo: https://github.com/[rjwignar/docusaurus-test.github.io](https://github.com/rjwignar/docusaurus-test.github.io)
+1. Docusaurus GitHub Repo: https://github.com/rjwignar/docusaurus-test.github.io
 1. Docusaurus GitHub Pages hosted Site: https://rjwignar.github.io/docusaurus-test.github.io/
 1. Blog Post about Code Reading Analysis of Docusaurus Feature: 
 1. Blog Post about Prototype Feature in your Project: 
