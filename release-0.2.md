@@ -680,3 +680,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/bseefieldt/hacktoberfest-progress-50jf
 
 ***
+#### [jilesh980](https://github.com/Jilesh980) - Jilesh Patel
+
+#### Issues
+
+1. https://github.com/devjainofficial/React-Portfolio/issues/10
+2. https://github.com/ashish2675/100DaysOfCode/issues/3
+3. https://github.com/IshaanAdarsh/ezmail/issues/20
+
+#### Pull Requests
+
+1. https://github.com/devjainofficial/React-Portfolio/pull/12
+2. https://github.com/ashish2675/100DaysOfCode/pull/11
+3. https://github.com/IshaanAdarsh/ezmail/pull/115
