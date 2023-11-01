@@ -671,15 +671,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/hammadsaedi/regex-pro/issues/6
 3. https://github.com/pccoe-acm-hacktoberfest-2023/GDSC_tic-tac-toe/issues/2
 4. a. https://github.com/neokd/NeoGPT/issues/67
-4. b. https://github.com/neokd/NeoGPT/issues/43
+   b. https://github.com/neokd/NeoGPT/issues/43
 
 ##### Pull Requests
 
 1. https://github.com/nodejs/node/pull/50372
 2. https://github.com/hammadsaedi/regex-pro/pull/32
 3. https://github.com/pccoe-acm-hacktoberfest-2023/GDSC_tic-tac-toe/pull/8
-4. a. Closed as a duplicate issues my work landed at(8d9a73d)[https://github.com/neokd/NeoGPT/commit/8d9a73d361b03fae71e4894823c60cdc36cd2541]
-4. b. https://github.com/neokd/NeoGPT/pull/88
+4. a. Closed as a duplicate issues; my work landed at [8d9a73d](https://github.com/neokd/NeoGPT/commit/8d9a73d361b03fae71e4894823c60cdc36cd2541). Closed with [PR69](https://github.com/neokd/NeoGPT/pull/69)
+   b. https://github.com/neokd/NeoGPT/pull/88
 
 ##### Blog Posts
 
