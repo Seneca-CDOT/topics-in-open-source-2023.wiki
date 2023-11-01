@@ -246,6 +246,15 @@ When you have completed all the requirements above, please add your details belo
 1. GitHub Commit: 
 ***
 
+### Seog-Jun Hong
+
+1. Docusaurus GitHub Repo: https://github.com/seog-jun/docusaurus
+2. Docusaurus GitHub Pages hosted Site: https://seog-jun.github.io/docusaurus/
+3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/seogjun/code-reading-docusaurus-4h57
+4. Blog Post about Prototype Feature in your Project: 
+5. GitHub Commit: 
+***
+
 ### Vishnu Das Puthukudi
 
 1. Docusaurus GitHub Repo: https://github.com/Vishnudas2003/vishnudas2003-docusaurus-site
