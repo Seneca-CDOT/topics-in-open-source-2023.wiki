@@ -251,8 +251,8 @@ When you have completed all the requirements above, please add your details belo
 1. Docusaurus GitHub Repo: https://github.com/seog-jun/docusaurus
 2. Docusaurus GitHub Pages hosted Site: https://seog-jun.github.io/docusaurus/
 3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/seogjun/code-reading-docusaurus-4h57
-4. Blog Post about Prototype Feature in your Project: 
-5. GitHub Commit: 
+4. Blog Post about Prototype Feature in your Project: https://dev.to/seogjun/new-feature-syntax-highlighting-2539
+5. GitHub Commit: https://github.com/seog-jun/til-tool/commit/1b29ffc81d6e86cdba8d7f7239a1bd69c8bc02d9
 ***
 
 ### Vishnu Das Puthukudi
