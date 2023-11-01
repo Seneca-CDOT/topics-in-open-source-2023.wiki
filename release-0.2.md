@@ -727,3 +727,24 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 4. https://dev.to/sshah135/contributing-to-timelydiff-5hbb
 5. https://dev.to/sshah135/summing-it-all-up-for-release-20-2kk
 
+#### [alikhan1998](https://github.com/alikhan1998) - Sher Ali Khan
+
+### Issues
+
+1. https://github.com/yala/Mirai/pull/9
+2. https://github.com/alikhan1998/image-to-sound-python-/pull/1
+3. https://github.com/alikhan1998/BABLU-The-Smart-Calculator-Assistant/pull/1
+4. https://github.com/hassaanahmed04/Drowsiness-Detection-System/issues/1
+
+### Pull Request
+
+1. https://github.com/alikhan1998/image-to-sound-python-/pull/1
+2. https://github.com/alikhan1998/BABLU-The-Smart-Calculator-Assistant/pull/1
+3. https://github.com/yala/Mirai/pull/9
+
+### Blog Post
+
+1. https://dev.to/alikhan1998/refactoring-onconet-script-2fho
+2. https://dev.to/alikhan1998/multilingual-support-in-imagetosound-5bma
+3. https://dev.to/alikhan1998/adding-calculation-history-feature-187d
+4. https://dev.to/alikhan1998/refactoring-drowsiness-detection-system-479d
