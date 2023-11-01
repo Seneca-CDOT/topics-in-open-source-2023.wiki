@@ -681,6 +681,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
    b. https://github.com/neokd/NeoGPT/pull/88
 
+   c. https://github.com/neokd/NeoGPT/pull/86
+
 ##### Blog Posts
 
 1. https://dev.to/bseefieldt/hacktobers-very-own-491m
