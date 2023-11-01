@@ -263,3 +263,12 @@ When you have completed all the requirements above, please add your details belo
 4. Blog Post about Prototype Feature in your Project: https://dev.to/vishnudas2003/syntax-highlighting-feature-in-text2page-project-3bd6
 5. GitHub Commit: https://github.com/Vishnudas2003/Text2Page/commit/5cde1e3cd25f5e2d2686f5c69cef0bd9ce863f87
 ***
+
+### Rachit Chawla
+
+1. Docusaurus GitHub Repo: https://github.com/Rachit1313/docusaurus-website
+2. Docusaurus GitHub Pages hosted Site: https://rachit1313.github.io/docusaurus-website/
+3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/rachit1313/an-in-depth-look-at-generating-a-sidebar-from-code-docusaurus-1iio
+4. Blog Post about Prototype Feature in your Project: https://dev.to/rachit1313/introducing-search-highlighting-in-txttoweb-4bk
+5. GitHub Commit: https://github.com/Rachit1313/txtToWeb/commit/46be0386e1c590a5d2fc41af66cd1e212e3397b4
+***
