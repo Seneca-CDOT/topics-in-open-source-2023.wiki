@@ -131,5 +131,6 @@ When you have completed the required steps above, please write a detailed blog p
 When you have completed all the requirements above, please add your details to the table below.
 
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
-|---------------|-------------------------|--------------------------------------------------------------------
-| Soham Thaker | [Adding code formatting, linting, pre commit hooks and beyond...](https://dev.to/sdthaker/adding-code-formatting-linting-pre-commit-hooks-and-beyond-4mkh) | [7bf78de7](https://github.com/sdthaker/Node-TILify/commit/7bf78de7d36fcad63987551ae3d7097035876955)
+|---------------|-------------------------|--------------------------------------------------------------------|
+| Soham Thaker | [Adding code formatting, linting, pre commit hooks and beyond...](https://dev.to/sdthaker/adding-code-formatting-linting-pre-commit-hooks-and-beyond-4mkh) | [7bf78de7](https://github.com/sdthaker/Node-TILify/commit/7bf78de7d36fcad63987551ae3d7097035876955) |
+| Hyunjeong Choi | https://dev.to/avelynhc/use-of-static-analysis-tooling-214f | https://github.com/avelynhc/til_tracker/commit/abb9bed9f4eb97f559e7ef8fce480cb6b2db2c7a |
