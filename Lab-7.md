@@ -132,4 +132,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------
-| Soham Thaker | https://dev.to/sdthaker/adding-code-formatting-linting-pre-commit-hooks-and-beyond-4mkh | [7bf78de7](https://github.com/sdthaker/Node-TILify/commit/7bf78de7d36fcad63987551ae3d7097035876955)
+| Soham Thaker | [Adding code formatting, linting, pre commit hooks and beyond...](https://dev.to/sdthaker/adding-code-formatting-linting-pre-commit-hooks-and-beyond-4mkh) | [7bf78de7](https://github.com/sdthaker/Node-TILify/commit/7bf78de7d36fcad63987551ae3d7097035876955)
