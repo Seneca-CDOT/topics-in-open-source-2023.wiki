@@ -617,24 +617,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/movesthatmatter/movex/issues/135
 * https://github.com/avikantz/ikea-word-games/issues/37
 * https://github.com/avikantz/ikea-word-games/issues/41
-* https://github.com/example3/issues/3
-* https://github.com/example4/issues/4
+* https://github.com/Yureien/YABin/issues/19
 
 ##### Pull Requests
 
 1. https://github.com/movesthatmatter/movex/pull/148
 1. https://github.com/avikantz/ikea-word-games/pull/40
 1. https://github.com/avikantz/ikea-word-games/pull/42
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+1. https://github.com/Yureien/YABin/pull/29
 
 ##### Blog Posts
 
 1. https://dev.to/paulkim26/hacktoberfest-week-1-33hh
 1. https://dev.to/paulkim26/hacktoberfest-week-2-4648
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/paulkim26/hacktoberfest-week-3-49id
+1. https://dev.to/paulkim26/hacktoberfest-week-4-ad2
+1. https://dev.to/paulkim26/hacktoberfest-recap-1i9m
 
 ***
 
