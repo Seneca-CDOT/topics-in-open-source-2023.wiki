@@ -564,23 +564,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/mohiwalla/dtquick/issues/3
 * https://github.com/mazipan/tanyaaja/issues/54
-* https://github.com/example3/issues/3
-* https://github.com/example4/issues/4
+* https://github.com/UjjwalSharma01/checklist/issues/24
+* https://github.com/mazipan/tanyaaja/issues/88
 
 ##### Pull Requests
 
 1. https://github.com/mohiwalla/dtquick/pull/5
 1. https://github.com/mazipan/tanyaaja/pull/67
-1. https://github.com/example3/pull/3
-1. https://github.com/example4/pull/4
+1. https://github.com/UjjwalSharma01/checklist/pull/48
+1. https://github.com/mazipan/tanyaaja/pull/123
 
 ##### Blog Posts
 
 1. https://dev.to/katiel/hacktoberfest-week-1-pr-423
 1. https://dev.to/katiel/hacktoberfest-week-2-pr-3b0f
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/katiel/hacktoberfest-week-3-pr-jjj
+1. https://dev.to/katiel/hacktoberfest-week-4-pr-15dm
+1. https://dev.to/katiel/hacktoberfest-recap-10kl
 
 ***
 
