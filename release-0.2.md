@@ -687,7 +687,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://dev.to/bseefieldt/hacktobers-very-own-491m
 2. https://dev.to/bseefieldt/hacktoberfest-progress-50jf
-3. [WIP](https://dev.to/bseefieldt/hacktober-the-3rd-3l1e)
+3. https://dev.to/bseefieldt/hacktober-the-3rd-3l1e
 4. WIP 
 
 ***
