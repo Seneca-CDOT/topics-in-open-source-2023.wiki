@@ -243,7 +243,7 @@ When you have completed all the requirements above, please add your details belo
 1. Docusaurus GitHub Pages hosted Site: https://rjwignar.github.io/docusaurus-test.github.io/
 1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/rjwignar/code-reading-i7h
 1. Blog Post about Prototype Feature in your Project: 
-1. GitHub Commit: 
+1. GitHub Commit: https://github.com/rjwignar/ctil/commit/c597f05724b60731e129aead33f1c3017a99ec17
 ***
 
 ### Seog-Jun Hong
