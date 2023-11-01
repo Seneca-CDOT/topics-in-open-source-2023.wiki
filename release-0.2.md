@@ -606,7 +606,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/mingming-ma/my-prs-to-ant-design-pr2-l6
 1. https://dev.to/mingming-ma/my-pr-to-firefox-ios-4eji
 1. https://dev.to/mingming-ma/my-pr-to-chatcraftorg-4kc8
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/mingming-ma/october-recap-my-contributions-and-learnings-480o
 
 ***
 
