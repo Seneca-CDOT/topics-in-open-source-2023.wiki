@@ -705,6 +705,11 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/ashish2675/100DaysOfCode/pull/11
 3. https://github.com/IshaanAdarsh/ezmail/pull/115
 
+
+#### BLog Post
+
+1. https://dev.to/jilesh980/adding-dark-mode-button-4i5j
+
 ***
 #### [sshah135](https://github.com/sshah135) - Shaily Shah
 
