@@ -272,3 +272,12 @@ When you have completed all the requirements above, please add your details belo
 4. Blog Post about Prototype Feature in your Project: https://dev.to/rachit1313/introducing-search-highlighting-in-txttoweb-4bk
 5. GitHub Commit: https://github.com/Rachit1313/txtToWeb/commit/46be0386e1c590a5d2fc41af66cd1e212e3397b4
 ***
+
+### Shaily Shah
+
+1. Docusaurus GitHub Repo: https://github.com/sshah135/my-docusaurus-site
+2. Docusaurus GitHub Pages hosted Site: https://sshah135.github.io/my-docusaurus-site/
+3. Blog Post about Code Reading Analysis of Docusaurus Feature: 
+4. Blog Post about Prototype Feature in your Project: https://dev.to/sshah135/implementing-features-like-docusaurus-42c5
+5. GitHub Commit: https://github.com/sshah135/Converter-txtToHtml/commit/b8b08004059815f533d44c0eb121e4dca05251f9
+***
