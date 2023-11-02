@@ -194,7 +194,7 @@ When you have completed all the requirements above, please add your details belo
 1. Docusaurus GitHub Repo: https://github.com/bhavik001/MyDocusaurus.git
 1. Docusaurus GitHub Pages hosted Site: https://bhavik001.github.io/MyDocusaurus/
 1. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/bhmistry/exploring-docusaurus-seo-feature-implementation-4lg9
-1. Blog Post about Prototype Feature in your Project: 
+1. Blog Post about Prototype Feature in your Project: https://dev.to/bhmistry/enhancing-seo-in-txttohtml-57gp
 1. GitHub Commit: https://github.com/bhavik001/TxtToHTML/commit/20e97d70eb1252d5f7f1602e212d808bcccd7fe3
 
 ***
