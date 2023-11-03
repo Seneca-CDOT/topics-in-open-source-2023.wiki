@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 | Soham Thaker | [Adding code formatting, linting, pre commit hooks and beyond...](https://dev.to/sdthaker/adding-code-formatting-linting-pre-commit-hooks-and-beyond-4mkh) | [7bf78de7](https://github.com/sdthaker/Node-TILify/commit/7bf78de7d36fcad63987551ae3d7097035876955) |
 | Hyunjeong Choi | https://dev.to/avelynhc/use-of-static-analysis-tooling-214f | https://github.com/avelynhc/til_tracker/commit/abb9bed9f4eb97f559e7ef8fce480cb6b2db2c7a |
 | Shaily Shah | https://dev.to/sshah135/my-journey-with-prettier-eslint-and-vscode-4fk9 | [20cd647b](https://github.com/sshah135/Converter-txtToHtml/commit/20cd647b1f4d711525e734ce13f7da0e1ede7c60) |
+| Marco Pasqua | https://dev.to/pasqua101/picking-out-a-formatter-and-linter-for-my-open-source-project-1gj2 | [93995ff](https://github.com/Pasqua101/txt-to-HTML-converter/commit/93995ffad02261d7a407e5141b8f646d5244a802)
