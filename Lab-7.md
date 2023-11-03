@@ -142,4 +142,5 @@ When you have completed all the requirements above, please add your details to t
 | JILESH PATEL | https://dev.to/jilesh980/improving-code-through-linters-formatters-and-editor-integration-1a19 | [7683f58](https://github.com/Jilesh980/Text-To-HTML/commit/7683f5864e13b67456ded5654cdabf068def3c3d)
 | Yumei Wang | https://dev.to/wanggithub0/adding-static-analysis-tools-3m7o | [f911c9b](https://github.com/WangGithub0/ConvertTxtToHtml/commit/f911c9b08cdc5c8651f5a86c58df6ac237d52fea)
 | Yousef Majidi | [Enhancing Your Open-Source Project with Static Analysis Tools](https://dev.to/yousefmajidi/enhancing-your-open-source-project-with-static-analysis-tools-1hj2) | [6db4b28](https://github.com/Yousef-Majidi/Learn2Blog/commit/6db4b28c21df360171cc6d2e018450b25f725055)
-| Pavel Belokon | [Blog Post](https://dev.to/pbelokon/static-analysis-tooling-53a2) | [7e3c12d](https://github.com/pbelokon/BukuRain/commit/7e3c12d42a0e1a11973730eb27368ecec0f43aa8)                                                   |
+| Pavel Belokon | [Blog Post](https://dev.to/pbelokon/static-analysis-tooling-53a2) | [7e3c12d](https://github.com/pbelokon/BukuRain/commit/7e3c12d42a0e1a11973730eb27368ecec0f43aa8)
+| Katie Liu | Blog URL | [c474ad1](https://github.com/kliu57/go-go-web/commit/c474ad12f027ee2116ac881672c70a1f7fa8d405)                                                 |
