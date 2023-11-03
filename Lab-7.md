@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 | Marco Pasqua | https://dev.to/pasqua101/picking-out-a-formatter-and-linter-for-my-open-source-project-1gj2 | [93995ff](https://github.com/Pasqua101/txt-to-HTML-converter/commit/93995ffad02261d7a407e5141b8f646d5244a802) |
 | Bhavikkumar Mistry | https://dev.to/bhmistry/streamlining-code-quality-with-linters-formatters-and-editor-integration-1i38 | [620c143](https://github.com/bhavik001/TxtToHTML/commit/620c1436599e33881c6328932ccc76d071e16a46) |
 | Nicolas Amatuzio | https://dev.to/namatuzio/code-standards-and-consistency-with-ruff-linter-and-formatter-333m | [fe26e2a](https://github.com/Namatuzio/tiller/commit/fe26e2a659d41b2881cf6a871d9f8d28ccf4db54) |
+|Ronald Roldan| [We need Cheese! Gromit!](https://dev.to/rabroldan/we-need-cheese-gromit-562m)| [Lab 7 squashed commit and merged #20](https://github.com/rabroldan/Waypoint/pull/20/commits/00ccda1bc4854d25c85a4d3d22f61ab35a7db4d7)|
