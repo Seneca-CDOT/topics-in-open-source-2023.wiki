@@ -281,3 +281,12 @@ When you have completed all the requirements above, please add your details belo
 4. Blog Post about Prototype Feature in your Project: https://dev.to/sshah135/implementing-features-like-docusaurus-42c5
 5. GitHub Commit: https://github.com/sshah135/Converter-txtToHtml/commit/b8b08004059815f533d44c0eb121e4dca05251f9
 ***
+
+### Omar Hussein
+
+1. Docusaurus GitHub Repo: https://github.com/omalk98/docusaurus-demo
+2. Docusaurus GitHub Pages hosted Site: https://omalk98.github.io/docusaurus-demo/
+3. Blog Post about Code Reading Analysis of Docusaurus Feature: https://dev.to/omalk98/docusaurus-understanding-the-sitemap-feature-2ige
+4. Blog Post about Prototype Feature in your Project: https://dev.to/omalk98/docusaurus-copying-the-sitemap-feature-2hpg
+5. GitHub Commit: https://github.com/omalk98/TILvert/commit/b555162544384941fc3d0fcb2b2473a11be7e181
+***
