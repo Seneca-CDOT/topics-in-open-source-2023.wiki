@@ -140,3 +140,4 @@ When you have completed all the requirements above, please add your details to t
 | Nicolas Amatuzio | https://dev.to/namatuzio/code-standards-and-consistency-with-ruff-linter-and-formatter-333m | [fe26e2a](https://github.com/Namatuzio/tiller/commit/fe26e2a659d41b2881cf6a871d9f8d28ccf4db54) |
 |Ronald Roldan| [We need Cheese! Gromit!](https://dev.to/rabroldan/we-need-cheese-gromit-562m)| [Lab 7 squashed commit and merged #20](https://github.com/rabroldan/Waypoint/pull/20/commits/00ccda1bc4854d25c85a4d3d22f61ab35a7db4d7)|
 | JILESH PATEL | https://dev.to/jilesh980/improving-code-through-linters-formatters-and-editor-integration-1a19 | [7683f58](https://github.com/Jilesh980/Text-To-HTML/commit/7683f5864e13b67456ded5654cdabf068def3c3d)
+| Yumei Wang | https://dev.to/wanggithub0/adding-static-analysis-tools-3m7o | [f911c9b](https://github.com/WangGithub0/ConvertTxtToHtml/commit/f911c9b08cdc5c8651f5a86c58df6ac237d52fea)
