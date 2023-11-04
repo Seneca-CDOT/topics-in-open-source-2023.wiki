@@ -146,3 +146,4 @@ When you have completed all the requirements above, please add your details to t
 | Katie Liu | https://dev.to/katiel/using-formatter-and-linter-on-my-open-source-project-22k9 | [c474ad1](https://github.com/kliu57/go-go-web/commit/c474ad12f027ee2116ac881672c70a1f7fa8d405) 
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/enhancing-code-quality-and-workflow-in-text2page-3cdd | [f57ec99](https://github.com/Vishnudas2003/Text2Page/commit/f57ec9935c2d11a442ffa8f1f05e65834a24bda0)     
 | Rachit Chawla | https://dev.to/rachit1313/enhancing-code-quality-a-journey-with-black-and-pylint-2a85 | [bde673a](https://github.com/Rachit1313/txtToWeb/commit/bde673a1373f22a544fbf297e3b17f6df80fae50)                                            |
+| Mingming Ma | https://dev.to/mingming-ma/python-black-and-flake8-configuration-in-vs-code-as-of-november-3-2023-13ag | [630a21c](https://github.com/mingming-ma/txt2html/commit/630a21c368fee911bc3e1685496d003b14039f04)
