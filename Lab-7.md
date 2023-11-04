@@ -150,4 +150,5 @@ When you have completed all the requirements above, please add your details to t
 | Amnish Singh Arora | https://dev.to/amnish04/static-analysis-tooling-11e3 | [99dc50e50e72c122260de12f5b6b2a0832b93cbe](https://github.com/Amnish04/til-page-builder/commit/99dc50e50e72c122260de12f5b6b2a0832b93cbe)
 | Amirreza Helaliesfahani | https://dev.to/ahelali/static-analysis-with-roslynator-and-dotnet-format-2a7c | [068a4bc](https://github.com/Amir-Helali/Txt2StaticHtml/commit/068a4bc24805ccce9405b3773906354fdffd680a)
 | Omar Hussein | [Preparing Your TypeScript Project for Consistent Contribution](https://dev.to/omalk98/preparing-your-typescript-project-for-consistent-contribution-25g1) | [e24e144](https://github.com/omalk98/TILvert/commit/e24e144a585a3a9bafc5fb8a2ca2391b0f797c04) |
+| Maryam Najibi | https://dev.to/mnajibi/making-coding-easier-my-story-with-cool-coding-tools-4foc | [47b638d](https://github.com/mnajibi/tml/commit/47b638ddded22bfd1503fe75ea8dcb9f86f3da86) |
 | Seog-Jun Hong | https://dev.to/seogjun/add-prettier-and-linter-2cge | [6f97042](https://github.com/seog-jun/til-tool/commit/6f9704246d028d4a0b15bb2a19e6c70dc8bb9df0) |
