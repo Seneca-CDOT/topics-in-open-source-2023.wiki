@@ -755,3 +755,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/alikhan1998/multilingual-support-in-imagetosound-5bma
 3. https://dev.to/alikhan1998/adding-calculation-history-feature-187d
 4. https://dev.to/alikhan1998/refactoring-drowsiness-detection-system-479d
+
+***
+#### [Amir Helali](https://github.com/Amir-Helali) - Amirreza Helaliesfahani
+
+##### Issues
+
+* https://github.com/Webwiznitr/Hacktoberfest-Tulip/issues/9
+
+##### Pull Requests
+
+1. https://github.com/Webwiznitr/Hacktoberfest-Tulip/pull/15
+
+##### Blog Posts
+
+1. https://dev.to/ahelali/late-hacktoberfest-part-l-1dbd
+
+***
