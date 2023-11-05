@@ -153,4 +153,4 @@ When you have completed all the requirements above, please add your details to t
 | Maryam Najibi | https://dev.to/mnajibi/making-coding-easier-my-story-with-cool-coding-tools-4foc | [47b638d](https://github.com/mnajibi/tml/commit/47b638ddded22bfd1503fe75ea8dcb9f86f3da86) |
 | Seog-Jun Hong | https://dev.to/seogjun/add-prettier-and-linter-2cge | [6f97042](https://github.com/seog-jun/til-tool/commit/6f9704246d028d4a0b15bb2a19e6c70dc8bb9df0) |
 | Paul Kim | https://dev.to/paulkim26/adding-static-analysis-tooling-5mg | [7343b26](https://github.com/paulkim26/til-to-html/commit/7343b26f0fb953da3edc30bbb70f28200f64697a) |
-| Roy J. Wignarajah | https://dev.to/rjwignar/static-analysis-tools-and-my-trouble-adding-them-4j4d | [6462120](https://github.com/rjwignar/ctil/commit/6462120b60a01089694db6342e3747a9b55b7403) |
+| Roy J. Wignarajah | [Static Analysis Tools and My Trouble Adding Them](https://dev.to/rjwignar/static-analysis-tools-and-my-trouble-adding-them-4j4d) | [6462120](https://github.com/rjwignar/ctil/commit/6462120b60a01089694db6342e3747a9b55b7403) |
