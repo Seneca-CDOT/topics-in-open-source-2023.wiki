@@ -152,3 +152,4 @@ When you have completed all the requirements above, please add your details to t
 | Omar Hussein | [Preparing Your TypeScript Project for Consistent Contribution](https://dev.to/omalk98/preparing-your-typescript-project-for-consistent-contribution-25g1) | [e24e144](https://github.com/omalk98/TILvert/commit/e24e144a585a3a9bafc5fb8a2ca2391b0f797c04) |
 | Maryam Najibi | https://dev.to/mnajibi/making-coding-easier-my-story-with-cool-coding-tools-4foc | [47b638d](https://github.com/mnajibi/tml/commit/47b638ddded22bfd1503fe75ea8dcb9f86f3da86) |
 | Seog-Jun Hong | https://dev.to/seogjun/add-prettier-and-linter-2cge | [6f97042](https://github.com/seog-jun/til-tool/commit/6f9704246d028d4a0b15bb2a19e6c70dc8bb9df0) |
+| Paul Kim | https://dev.to/paulkim26/adding-static-analysis-tooling-5mg | [7343b26](https://github.com/paulkim26/til-to-html/commit/7343b26f0fb953da3edc30bbb70f28200f64697a) |
