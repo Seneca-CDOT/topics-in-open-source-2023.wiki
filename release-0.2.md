@@ -762,13 +762,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/Webwiznitr/Hacktoberfest-Tulip/issues/9
+* https://github.com/dmitry-ivashenko/StatefulUI/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/Webwiznitr/Hacktoberfest-Tulip/pull/15
+2. https://github.com/dmitry-ivashenko/StatefulUI/pull/9
 
 ##### Blog Posts
 
 1. https://dev.to/ahelali/late-hacktoberfest-part-l-1dbd
+2. https://dev.to/ahelali/late-hacktoberfest-part-ll-5a0o
 
 ***
