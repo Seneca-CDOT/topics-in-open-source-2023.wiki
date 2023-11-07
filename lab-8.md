@@ -124,3 +124,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
+| Soham Thaker | [Adding tests to my project](https://dev.to/sdthaker/adding-tests-to-my-project-1l7k) | [3dfea570](https://github.com/sdthaker/Node-TILify/commit/3dfea570302a5eb2ac7824c9bb4478fff048591d)
