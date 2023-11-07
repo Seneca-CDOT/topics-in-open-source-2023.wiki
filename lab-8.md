@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
 | Soham Thaker | [Adding tests to my project](https://dev.to/sdthaker/adding-tests-to-my-project-1l7k) | [3dfea570](https://github.com/sdthaker/Node-TILify/commit/3dfea570302a5eb2ac7824c9bb4478fff048591d)
+| Hyunjeong Choi | https://dev.to/avelynhc/testing-typescript-with-jest-2j69 |[ec2f6c9](https://github.com/avelynhc/til_tracker/commit/ec2f6c9b2e9b8385ff35dbe06ea86d9077ada41b) |
