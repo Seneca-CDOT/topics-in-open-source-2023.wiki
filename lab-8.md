@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjeong Choi | https://dev.to/avelynhc/testing-typescript-with-jest-2j69 |[ec2f6c9](https://github.com/avelynhc/til_tracker/commit/ec2f6c9b2e9b8385ff35dbe06ea86d9077ada41b) |
 | Omar Hussein | [Enhancing Code Quality](https://dev.to/omalk98/enhancing-code-quality-testing-in-my-typescript-ssg-app-37ph) | [a726cd7](https://github.com/omalk98/TILvert/commit/a726cd7d549c28c83350ad5e0595d90d72d43461) |
 | Maryam Najibi | [Easy Testing in Python with pytest](https://dev.to/mnajibi/easy-testing-in-python-with-pytest-5cji) | [93be484](https://github.com/mnajibi/tml/commit/93be484e62ab77d24132d7d74e9b1da2873c4cc0) |
+| Katie Liu | https://dev.to/katiel/testing-using-pytest-bei | [3125140](https://github.com/kliu57/go-go-web/commit/3125140ab012381a0dea536517e6ad94fcca821f) |
