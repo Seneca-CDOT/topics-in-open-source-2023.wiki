@@ -129,4 +129,4 @@ When you have completed all the requirements above, please add your details to t
 | Omar Hussein | [Enhancing Code Quality](https://dev.to/omalk98/enhancing-code-quality-testing-in-my-typescript-ssg-app-37ph) | [a726cd7](https://github.com/omalk98/TILvert/commit/a726cd7d549c28c83350ad5e0595d90d72d43461) |
 | Maryam Najibi | [Easy Testing in Python with pytest](https://dev.to/mnajibi/easy-testing-in-python-with-pytest-5cji) | [93be484](https://github.com/mnajibi/tml/commit/93be484e62ab77d24132d7d74e9b1da2873c4cc0) |
 | Katie Liu | https://dev.to/katiel/testing-using-pytest-bei | [3125140](https://github.com/kliu57/go-go-web/commit/3125140ab012381a0dea536517e6ad94fcca821f) |
-| Yumei Wang | https://dev.to/wanggithub0/adding-testing-for-my-java-project-2mg6 |[77b5748](https://github.com/WangGithub0/ConvertTxtToHtml/commit/77b5748fb15fcf5fdbed4bf0939e260e4b73afa3)|
+| Yumei Wang |[Adding testing for my java project](https://dev.to/wanggithub0/adding-testing-for-my-java-project-2mg6) |[77b5748](https://github.com/WangGithub0/ConvertTxtToHtml/commit/77b5748fb15fcf5fdbed4bf0939e260e4b73afa3)|
