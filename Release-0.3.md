@@ -65,16 +65,16 @@ Add your information and links below:
 
 ##### Issues
 
-* [1978](https://github.com/google/blockly-samples/issues/1978)
-* [1977](https://github.com/google/blockly-samples/issues/1977)
-* [1979](https://github.com/google/blockly-samples/issues/1979)
-* [1923](https://github.com/google/blockly-samples/issues/1923)
+* [Fix lint warnings in blockly-samples](https://github.com/google/blockly-samples/issues/1978)
+* [Add a GitHub Action that runs the formatter](https://github.com/google/blockly-samples/issues/1977)
+* [Re-enable the jsdoc/tag-lines eslint rule](https://github.com/google/blockly-samples/issues/1979)
+* [Minimap comments can be opened](https://github.com/google/blockly-samples/issues/1923)
 
 ##### Pull Requests
 
-1. [2065](https://github.com/google/blockly-samples/pull/2065)
-1. [2060](https://github.com/google/blockly-samples/pull/2060)
-1. [2066](https://github.com/google/blockly-samples/pull/2066)
+1. [fix: resolved 15 ESLint warnings](https://github.com/google/blockly-samples/pull/2065)
+1. [chore: added new gh action to check for formatting upon every pr](https://github.com/google/blockly-samples/pull/2060)
+1. [chore: re-enabled jsdoc/tag-lines rule, ran lint:fix script to fix linting issues](https://github.com/google/blockly-samples/pull/2066)
 1. N/A
 
 ##### Blog Posts
