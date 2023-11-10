@@ -61,6 +61,31 @@ Add your information and links below:
 
 ***
 
+#### [sdthaker](https://github.com/sdthaker) - Soham Thaker
+
+##### Issues
+
+* [1978](https://github.com/google/blockly-samples/issues/1978)
+* [1977](https://github.com/google/blockly-samples/issues/1977)
+* [1979](https://github.com/google/blockly-samples/issues/1979)
+* [1923](https://github.com/google/blockly-samples/issues/1923)
+
+##### Pull Requests
+
+1. [2065](https://github.com/google/blockly-samples/pull/2065)
+1. [2060](https://github.com/google/blockly-samples/pull/2060)
+1. [2066](https://github.com/google/blockly-samples/pull/2066)
+1. N/A
+
+##### Blog Posts
+
+1. [Delving into open source territory with Google: PR #1](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-1-3gkk)
+1. [Delving into open source territory with Google: PR #2](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-2-863)
+1. [Delving into open source territory with Google: PR #2](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-3-4am7)
+1. [Delving into open source territory with Google: An Investigation](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-an-investigation-1dd5)
+
+***
+
 #### [rjwignar](https://github.com/rjwignar) - Roy J. Wignarajah
 
 ##### Issues
