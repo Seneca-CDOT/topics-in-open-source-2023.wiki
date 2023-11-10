@@ -134,3 +134,4 @@ When you have completed all the requirements above, please add your details to t
 | Amnish Singh Arora | [Testing in Python](https://dev.to/amnish04/testing-in-python-4ne7) | [3f39e90047f34dbb1a464da3bb32b7cafc9fedc3](https://github.com/Amnish04/til-page-builder/commit/3f39e90047f34dbb1a464da3bb32b7cafc9fedc3)
 | Ronald Roldan|[Testing. Testing. 123..](https://dev.to/rabroldan/testing-testing-123-3amd) |[3a68733](https://github.com/rabroldan/Waypoint/commit/3a687331893d422db964062c5f1342b05aa3e4e1)
 | Seog-Jun Hong |https://dev.to/seogjun/unit-test-4jmp |[572a40f](https://github.com/seog-jun/til-tool/commit/572a40f2569183286d336e833eafbd123d6576ee)
+| Pavel Belokon | https://dev.to/pbelokon/integrating-vitest-28kc |[e123047](https://github.com/pbelokon/BukuRain/commit/e123047f54b64d2f3898553b409846d642c8a26b)
