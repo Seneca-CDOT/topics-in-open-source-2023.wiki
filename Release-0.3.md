@@ -81,7 +81,7 @@ Add your information and links below:
 
 1. [Delving into open source territory with Google: PR #1](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-1-3gkk)
 1. [Delving into open source territory with Google: PR #2](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-2-863)
-1. [Delving into open source territory with Google: PR #2](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-3-4am7)
+1. [Delving into open source territory with Google: PR #3](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-pr-3-4am7)
 1. [Delving into open source territory with Google: An Investigation](https://dev.to/sdthaker/delving-into-open-source-territory-with-google-an-investigation-1dd5)
 
 ***
