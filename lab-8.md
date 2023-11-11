@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 | Seog-Jun Hong |https://dev.to/seogjun/unit-test-4jmp |[572a40f](https://github.com/seog-jun/til-tool/commit/572a40f2569183286d336e833eafbd123d6576ee)
 | Pavel Belokon | https://dev.to/pbelokon/integrating-vitest-28kc |[e123047](https://github.com/pbelokon/BukuRain/commit/e123047f54b64d2f3898553b409846d642c8a26b)
 | Nicolas Amatuzio | [CI/CD Part 1: Unit/Integration Testing](https://dev.to/namatuzio/cicd-part-1-unitintegration-testing-3639) |[60f421f](https://github.com/Namatuzio/tiller/commit/60f421fad456cbd29dbe9824ef4d4db788a4d4eb)
+| Yousef Majidi | [Unit Testing](https://dev.to/yousefmajidi/unit-testing-1l1o) | [8e8edac](https://github.com/Yousef-Majidi/Learn2Blog/commit/8e8edac789ab6b1ade79e217b1537f9e1b16d879)
