@@ -140,4 +140,4 @@ When you have completed all the requirements above, please add your details to t
 | Muzzammil Ismathhimam | [Implementing a Testing Framework](https://dev.to/mismathh/implementing-a-testing-framework-2m0p) | [fc128e0](https://github.com/mismathh/TILerator/commit/fc128e073795b80cf1ce7474c14c60aaedb530f2)
 | Vishnu Das Puthukudi | [Testing Journey with Text2page: A Developer's Perspective](https://dev.to/vishnudas2003/testing-journey-with-text2page-a-developers-perspective-4k4a) | [d7436](https://github.com/Vishnudas2003/Text2Page/commit/d74362b8a38f2e544975a64cd25a49490ae)
 | Bryce Seefieldt | https://dev.to/bseefieldt/pytest-unit-testing-now-underway-3ccm | [1f9def3](https://github.com/bryce-seefieldt/ez-txt2html/commit/1f9def37cd66b9fa7ea7d43fcb9dd00a2e27ef20)
-| Mingming Ma | https://dev.to/mingming-ma/pytest-practices-4421 | [54c30fc](https://github.com/mingming-ma/txt2html/commit/54c30fc6cc0059d9eb6dac0cecbabc45fe574ce8)
+| Mingming Ma | https://dev.to/mingming-ma/pytest-practices-4421 | [7cc5db2](https://github.com/mingming-ma/txt2html/commit/7cc5db2356695a17403953c6edc204ea2de9b361)
