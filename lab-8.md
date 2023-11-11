@@ -139,3 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Yousef Majidi | [Unit Testing](https://dev.to/yousefmajidi/unit-testing-1l1o) | [8e8edac](https://github.com/Yousef-Majidi/Learn2Blog/commit/8e8edac789ab6b1ade79e217b1537f9e1b16d879)
 | Muzzammil Ismathhimam | [Implementing a Testing Framework](https://dev.to/mismathh/implementing-a-testing-framework-2m0p) | [fc128e0](https://github.com/mismathh/TILerator/commit/fc128e073795b80cf1ce7474c14c60aaedb530f2)
 | Vishnu Das Puthukudi | [Testing Journey with Text2page: A Developer's Perspective](https://dev.to/vishnudas2003/testing-journey-with-text2page-a-developers-perspective-4k4a) | [d7436](https://github.com/Vishnudas2003/Text2Page/commit/d74362b8a38f2e544975a64cd25a49490ae)
+| Bryce Seefieldt | https://dev.to/bseefieldt/pytest-unit-testing-now-underway-3ccm | [1f9def3](https://github.com/bryce-seefieldt/ez-txt2html/commit/1f9def37cd66b9fa7ea7d43fcb9dd00a2e27ef20)
