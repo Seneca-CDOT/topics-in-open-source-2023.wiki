@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Vishnu Das Puthukudi | [Testing Journey with Text2page: A Developer's Perspective](https://dev.to/vishnudas2003/testing-journey-with-text2page-a-developers-perspective-4k4a) | [d7436](https://github.com/Vishnudas2003/Text2Page/commit/d74362b8a38f2e544975a64cd25a49490ae)
 | Bryce Seefieldt | https://dev.to/bseefieldt/pytest-unit-testing-now-underway-3ccm | [1f9def3](https://github.com/bryce-seefieldt/ez-txt2html/commit/1f9def37cd66b9fa7ea7d43fcb9dd00a2e27ef20)
 | Mingming Ma | https://dev.to/mingming-ma/pytest-practices-4421 | [7cc5db2](https://github.com/mingming-ma/txt2html/commit/7cc5db2356695a17403953c6edc204ea2de9b361)
+| Jilesh Patel | [Adding testing file](https://dev.to/jilesh980/adding-testing-framework-and-tool-c8a) | [8d9ef93](https://github.com/Jilesh980/Text-To-HTML/commit/8d9ef938726f93f735b442de8f9552b6f55d897c)
