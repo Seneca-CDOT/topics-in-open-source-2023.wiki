@@ -15,7 +15,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 7. [[Week 7|week-07]] - Strategies for Reading Large Source Code
 8. [[Week 8|week-08]] - Static Analysis Tooling
 9. [[Week 9|week-09]] - Automated Testing
-10. [[Week 10|week-10]] - Reproducible Development Environments
+10. [[Week 10|week-10]] - CI/CD, Reproducible Dev Environments
 11. [[Week 11|week-11]] - Code Review
 12. [[Week 12|week-12]] - Git Bisect
 13. [[Week 13|week-13]] - Automating Releases
