@@ -764,17 +764,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/Webwiznitr/Hacktoberfest-Tulip/issues/9
 * https://github.com/dmitry-ivashenko/StatefulUI/issues/4
 * https://github.com/NikolaBV/Console-Spendings-Calculator/issues/33
+* https://github.com/TechStarHub/quotes/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/Webwiznitr/Hacktoberfest-Tulip/pull/15
 2. https://github.com/dmitry-ivashenko/StatefulUI/pull/9
 3. https://github.com/NikolaBV/Console-Spendings-Calculator/pull/41
+4. https://github.com/TechStarHub/quotes/pull/4
 
 ##### Blog Posts
 
 1. https://dev.to/ahelali/late-hacktoberfest-part-l-1dbd
 2. https://dev.to/ahelali/late-hacktoberfest-part-ll-5a0o
 3. https://dev.to/ahelali/late-hacktoberfest-part-lll-dhc
+4. https://dev.to/ahelali/late-hacktoberfest-part-lv-cbj
 
 ***
