@@ -107,3 +107,4 @@ When you have completed all the requirements above, please add your details to t
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
 | Soham Thaker | [Integrating CI Workflow in my project](https://dev.to/sdthaker/integrating-ci-workflow-in-my-project-25b3) | https://github.com/sdthaker/Node-TILify/actions/runs/6857717308 | https://github.com/Yousef-Majidi/Learn2Blog/pull/22
+| Hyunjeong Choi | https://dev.to/avelynhc/add-ci-workflow-to-repo-4993 | https://github.com/avelynhc/til_tracker/actions/runs/6818783575 | https://github.com/mingming-ma/txt2html/pull/16 |
