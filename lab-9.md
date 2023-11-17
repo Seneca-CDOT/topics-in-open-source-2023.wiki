@@ -115,3 +115,5 @@ When you have completed all the requirements above, please add your details to t
 | Marco Pasqua | https://dev.to/pasqua101/using-github-actions-with-my-project-434o | https://github.com/Pasqua101/txt-to-HTML-converter/actions/runs/6892145926 | https://github.com/rabroldan/Waypoint/pull/25
 | Maryam Najibi | https://dev.to/mnajibi/a-developers-dive-into-github-actions-ci-4d97 | https://github.com/mnajibi/tml/actions/runs/6899490038 | https://github.com/mnajibi/tml/pull/28
 | Amnish Singh Arora | [Setting up Continuous Integration](https://dev.to/amnish04/setting-up-continuous-integration-1cb5) | https://github.com/Amnish04/til-page-builder/actions/runs/6873581751/job/18693839373 | https://github.com/WangGithub0/ConvertTxtToHtml/pull/16
+| Roy J. Wignarajah | [How I Added Continuous Integration (CI) to a C++ Project
+](https://dev.to/rjwignar/how-i-added-continuous-integration-ci-to-a-c-project-389k) | https://github.com/rjwignar/ctil/actions/runs/6856879135 | https://github.com/kliu57/go-go-web/pull/26
