@@ -106,7 +106,7 @@ When you have completed all the requirements above, please add your details to t
 
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
-| Soham Thaker | [Integrating CI Workflow in my project](https://dev.to/sdthaker/integrating-ci-workflow-in-my-project-25b3) | https://github.com/sdthaker/Node-TILify/actions/runs/6857717308 | https://github.com/Yousef-Majidi/Learn2Blog/pull/22
+| Soham Thaker | [Integrating CI Workflow in my project](https://dev.to/sdthaker/integrating-ci-workflow-in-my-project-25b3) | https://github.com/sdthaker/Node-TILify/actions/runs/6857717308 | https://github.com/Yousef-Majidi/Learn2Blog/pull/33
 | Hyunjeong Choi | https://dev.to/avelynhc/add-ci-workflow-to-repo-4993 | https://github.com/avelynhc/til_tracker/actions/runs/6818783575 | https://github.com/mingming-ma/txt2html/pull/16 |
 | Katie Liu | https://dev.to/katiel/automatically-run-tests-formatters-linters-with-ci-487b | https://github.com/kliu57/go-go-web/actions/runs/6887510438 | https://github.com/rjwignar/ctil/pull/14 |
 | Yumei Wang | https://dev.to/wanggithub0/add-continuous-integrationci-for-my-project-343m | https://github.com/WangGithub0/ConvertTxtToHtml/actions/runs/6891703582 | https://github.com/Amnish04/til-page-builder/pull/28 |
