@@ -110,16 +110,16 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/mkoskim/mawejs/issues/162
-* https://github.com/example2/issues/2
+* https://github.com/JJB9922/MuayThaideas/issues/6
 
 ##### Pull Requests
 
 1. https://github.com/mkoskim/mawejs/pull/169
-1. https://github.com/example2/pull/2
+1. https://github.com/JJB9922/MuayThaideas/pull/9
 
 ##### Blog Posts
 
 1. https://dev.to/mnajibi/my-journey-of-improving-the-mawejs-editors-search-feature-1580
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/mnajibi/tackling-the-button-size-issue-in-an-open-source-fitness-app-4opf
 
 ***
