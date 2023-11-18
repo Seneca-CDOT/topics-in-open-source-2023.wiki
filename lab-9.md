@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 | Yousef Majidi | [GitHub Actions Workflow](https://dev.to/yousefmajidi/github-actions-workflow-5a2l) | [Workflow Run](https://github.com/Yousef-Majidi/Learn2Blog/actions/runs/6898162849) | [Testing PR](https://github.com/sdthaker/Node-TILify/pull/18) 
 | Amirreza Helaliesfahani | https://dev.to/ahelali/github-actions-ci-167f | https://github.com/Amir-Helali/Txt2StaticHtml/actions/runs/6911148826 | https://github.com/Namatuzio/tiller/pull/24
 | Nicolas Amatuzio | [CI/CD Part 2: GitHub Actions](https://dev.to/namatuzio/cicd-part-2-github-actions-2a6n) | https://github.com/Namatuzio/tiller/actions/runs/6909120209 | https://github.com/Amir-Helali/Txt2StaticHtml/pull/13
+| Paul Kim | https://dev.to/paulkim26/adding-a-continuous-integration-workflow-47bj | https://github.com/paulkim26/til-to-html/actions/runs/6911754348 | (TBC) |
