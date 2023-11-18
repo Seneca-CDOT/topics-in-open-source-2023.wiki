@@ -125,4 +125,5 @@ When you have completed all the requirements above, please add your details to t
 | Nicolas Amatuzio | [CI/CD Part 2: GitHub Actions](https://dev.to/namatuzio/cicd-part-2-github-actions-2a6n) | https://github.com/Namatuzio/tiller/actions/runs/6909120209 | https://github.com/Amir-Helali/Txt2StaticHtml/pull/13
 | Paul Kim | https://dev.to/paulkim26/adding-a-continuous-integration-workflow-47bj | https://github.com/paulkim26/til-to-html/actions/runs/6911754348 | (TBC) |
 | Mingming Ma | https://dev.to/mingming-ma/github-actions-workflows-setting-ci-practice-4k90 | https://github.com/mingming-ma/txt2html/actions/runs/6911918635 | https://github.com/pbelokon/BukuRain/pull/21
-| Vishnu Das Puthukudi | https://dev.to/vishnudas2003/setting-up-github-actions-ci-workflow-for-text2page-project-18h2 | https://github.com/Vishnudas2003/Text2Page/actions/runs/6910395970 | https://github.com/Jilesh980/Text-To-HTML/pull/14
+| Vishnu Das Puthukudi | https://dev.to/vishnudas2003/setting-up-github-actions-ci-workflow-for-text2page-project-18h2 | https://github.com/Vishnudas2003/Text2Page/actions/runs/6910395970 | https://github.com/Jilesh980/Text-To-HTML/pull/14 |
+| Shaily Shah | https://dev.to/sshah135/adding-ci-for-testing-the-code-4plo | https://github.com/sshah135/Converter-txtToHtml/actions | 
