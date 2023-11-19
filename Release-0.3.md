@@ -123,3 +123,21 @@ Add your information and links below:
 1. https://dev.to/mnajibi/tackling-the-button-size-issue-in-an-open-source-fitness-app-4opf
 
 ***
+
+[rabroldan](https://github.com/rabroldan) -Ronald Roldan
+
+##### Issues
+
+* https://github.com/DagsHub/client/issues/366
+* https://github.com/intel/cve-bin-tool/issues/3378
+
+##### Pull Requests
+
+1. https://github.com/DagsHub/client/pull/371#event-10541156255
+1. https://github.com/intel/cve-bin-tool/pull/3429
+
+##### Blog Posts
+
+1. [Are you sure? Feature Enhancement.](https://dev.to/rabroldan/are-you-sure-feature-enhancement-b45)
+1. [CVE-BIN-TOOL](https://dev.to/rabroldan/intel-cve-bin-tool-2om7)
+1. [I Tried](https://dev.to/rabroldan/i-tried-3m4l)
