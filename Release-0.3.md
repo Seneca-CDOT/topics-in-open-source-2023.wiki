@@ -143,3 +143,27 @@ Add your information and links below:
 1. [Are you sure? Feature Enhancement.](https://dev.to/rabroldan/are-you-sure-feature-enhancement-b45)
 1. [CVE-BIN-TOOL](https://dev.to/rabroldan/intel-cve-bin-tool-2om7)
 1. [I Tried](https://dev.to/rabroldan/i-tried-3m4l)
+
+***
+
+#### [avelynhc](https://github.com/avelynhc) - Hyunjeong Choi
+
+##### Issues
+
+* https://github.com/IshaanAdarsh/ezmail/issues/112
+* https://github.com/swapnilsparsh/30DaysOfJavaScript/issues/1137
+* https://github.com/MattIPv4/workers-discord/issues/2
+
+##### Pull Requests
+
+1. https://github.com/IshaanAdarsh/ezmail/pull/116
+1. https://github.com/swapnilsparsh/30DaysOfJavaScript/pull/1138
+1. https://github.com/MattIPv4/workers-discord/pull/4
+
+##### Blog Posts
+
+1. https://dev.to/avelynhc/contribute-to-ui-enhancement-4a9o
+1. https://dev.to/avelynhc/fix-bug-where-error-message-is-not-displaying-properly-b0c
+1. https://dev.to/avelynhc/add-github-actions-ci-workflows-3kbo
+
+***
