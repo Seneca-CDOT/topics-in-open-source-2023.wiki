@@ -130,11 +130,13 @@ Add your information and links below:
 
 * https://github.com/DagsHub/client/issues/366
 * https://github.com/intel/cve-bin-tool/issues/3378
+* https://github.com/gradio-app/gradio/issues/5523
 
 ##### Pull Requests
 
-1. https://github.com/DagsHub/client/pull/371#event-10541156255
+1. https://github.com/DagsHub/client/pull/371
 1. https://github.com/intel/cve-bin-tool/pull/3429
+1. https://github.com/gradio-app/gradio/pull/5855
 
 ##### Blog Posts
 
