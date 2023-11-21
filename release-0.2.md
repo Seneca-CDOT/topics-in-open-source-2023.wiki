@@ -787,13 +787,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/Curio-org/Curio/issues/79
+* https://github.com/godkingjay/turbo-nextui-starter/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/Curio-org/Curio/pull/85
+2. https://github.com/godkingjay/turbo-nextui-starter/pull/3
 
 ##### Blog Posts
 
 1. https://dev.to/bhmistry/my-journey-into-open-source-a-hactoberfest-contribution-to-curio-1e3o
+2. https://dev.to/bhmistry/navigating-the-open-source-seas-my-second-hactoberfest-contribution-to-turbo-nextui-starter-3em3
 
 ***
