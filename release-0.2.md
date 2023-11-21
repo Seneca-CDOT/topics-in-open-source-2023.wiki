@@ -782,3 +782,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 5. https://dev.to/ahelali/late-hacktoberfest-part-v-3e64
 
 ***
+#### [bhavik001](https://github.com/bhavik001) - Bhavikkumar Hemantbhai Mistry
+
+##### Issues
+
+* https://github.com/Curio-org/Curio/issues/79
+
+##### Pull Requests
+
+1. https://github.com/Curio-org/Curio/pull/85
+
+##### Blog Posts
+
+1. https://dev.to/bhmistry/my-journey-into-open-source-a-hactoberfest-contribution-to-curio-1e3o
+
+***
