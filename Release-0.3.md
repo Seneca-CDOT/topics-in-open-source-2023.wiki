@@ -167,3 +167,25 @@ Add your information and links below:
 1. https://dev.to/avelynhc/add-github-actions-ci-workflows-3kbo
 
 ***
+
+#### [WangGithub0](https://github.com/WangGithub0) - Yumei Wang
+
+##### Issues
+
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/38
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/40
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/37
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/41
+
+##### Pull Requests
+
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/39
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/42
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/43
+
+##### Blog Posts
+
+1. https://dev.to/wanggithub0/try-to-find-an-open-source-spring-boot-project-suitable-for-beginners-1pdo
+1. https://dev.to/wanggithub0/keep-on-working-on-open-source-spring-boot-project-1p2o
+
+***
