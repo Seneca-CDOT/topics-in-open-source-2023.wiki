@@ -112,3 +112,6 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|-----------------------------------------------------|
 | Soham Thaker | [Publishing package to npm registry, tagging and doing a release, and beyond...](https://dev.to/sdthaker/publishing-package-to-npm-registry-tagging-and-doing-a-release-and-beyond-1321) | [node-tilify](https://www.npmjs.com/package/node-tilify)
 | Hyunjeong Choi | https://dev.to/avelynhc/release-project-with-npm-37aa | https://www.npmjs.com/package/til_tracker |
+| Seog-Jun Hong | https://dev.to/seogjun/how-to-release-a-projectw-npm-1hc7 | https://www.npmjs.com/package/til-tool |
+
+
