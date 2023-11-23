@@ -189,3 +189,19 @@ Add your information and links below:
 1. https://dev.to/wanggithub0/keep-on-working-on-open-source-spring-boot-project-1p2o
 
 ***
+
+#### [Vishnudas2003](https://github.com/Vishnudas2003) - Vishnu Das Puthukudi
+
+##### Issues
+
+* https://github.com/MathMatowicki/HouseAR/issues/8
+
+##### Pull Requests
+
+1. https://github.com/MathMatowicki/HouseAR/pull/10
+
+##### Blog Posts
+
+1. https://dev.to/vishnudas2003/title-enhancing-user-authentication-a-deep-dive-into-the-login-page-51a8
+
+***
