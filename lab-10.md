@@ -113,7 +113,8 @@ When you have completed all the requirements above, please add your details to t
 | Soham Thaker | [Publishing package to npm registry, tagging and doing a release, and beyond...](https://dev.to/sdthaker/publishing-package-to-npm-registry-tagging-and-doing-a-release-and-beyond-1321) | [node-tilify](https://www.npmjs.com/package/node-tilify)
 | Hyunjeong Choi | https://dev.to/avelynhc/release-project-with-npm-37aa | https://www.npmjs.com/package/til_tracker |
 | Seog-Jun Hong | https://dev.to/seogjun/how-to-release-a-projectw-npm-1hc7 | https://www.npmjs.com/package/til-tool |
-|Ronald Roldan| https://dev.to/rabroldan/packaged-and-released-237b| https://test.pypi.org/project/Waypoint-Package/2.0.0/|
+| Ronald Roldan | https://dev.to/rabroldan/packaged-and-released-237b| https://test.pypi.org/project/Waypoint-Package/2.0.0/|
+| Maryam Najibi | https://dev.to/mnajibi/journey-to-the-first-release-of-tml-a-markdown-to-html-converter-385p | https://pypi.org/project/tml-mnajibi/0.1.0/ |
 
 
 
