@@ -221,3 +221,20 @@ Add your information and links below:
 1. https://dev.to/seogjun/open-source-contributionw-codu-if2
 
 ***
+
+#### [Pasqua101](https://github.com/Pasqua101) - Marco Pasqua
+
+##### Issues
+
+* https://github.com/SarthakKeshari/calc_for_everything/issues/645
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/SarthakKeshari/calc_for_everything/pull/646#issuecomment-1823784666
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
