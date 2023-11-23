@@ -90,17 +90,17 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/example/issues/1
+* https://github.com/doodlum/skyrim-community-shaders/pull/119#pullrequestreview-1663151669 (work discussed in previous PR instead)
 * https://github.com/example2/issues/2
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
+1. https://github.com/doodlum/skyrim-community-shaders/pull/143
 1. https://github.com/example2/pull/2
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
+1. https://dev.to/rjwignar/delving-deeper-in-a-project-1-more-refactoring-with-git-grep-g1
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
