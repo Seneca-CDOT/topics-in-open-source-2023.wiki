@@ -205,3 +205,19 @@ Add your information and links below:
 1. https://dev.to/vishnudas2003/title-enhancing-user-authentication-a-deep-dive-into-the-login-page-51a8
 
 ***
+
+#### [seog-jun](https://github.com/seog-jun) - Seog-Jun Hong
+
+##### Issues
+
+* https://github.com/codu-code/codu/issues/594
+
+##### Pull Requests
+
+1. https://github.com/codu-code/codu/pull/615
+
+##### Blog Posts
+
+1. https://dev.to/seogjun/open-source-contributionw-codu-if2
+
+***
