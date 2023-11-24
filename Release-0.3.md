@@ -238,3 +238,24 @@ Add your information and links below:
 
 1. https://student.blog.com/release-0.3-pr-1
 1. https://student.blog.com/release-0.3-pr-2
+
+#### [Amnish04](https://github.com/Amnish04) - Amnish Singh Arora
+
+##### Issues
+
+* https://github.com/danielmarv/ChatRoom/issues/3
+* https://github.com/leodube/PenaltyBias/issues/36
+* https://github.com/tarasglek/chatcraft.org/issues/299
+
+##### Pull Requests
+
+1. https://github.com/danielmarv/ChatRoom/pull/5
+1. https://github.com/leodube/PenaltyBias/pull/44
+1. https://github.com/tarasglek/chatcraft.org/pull/300
+
+##### Blog Posts
+
+1. https://dev.to/amnish04/adding-dockerfiles-to-open-source-projects-2cip
+1. 
+
+***
