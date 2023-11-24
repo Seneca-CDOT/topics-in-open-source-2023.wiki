@@ -117,4 +117,5 @@ When you have completed all the requirements above, please add your details to t
 | Maryam Najibi | https://dev.to/mnajibi/journey-to-the-first-release-of-tml-a-markdown-to-html-converter-385p | https://pypi.org/project/tml-mnajibi/0.1.0/ |
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/simplifying-releases-a-journey-with-text2page-3dl8 | https://test.pypi.org/project/text2page/0.1.0/ |
 | Roy J. Wignarajah | https://dev.to/rjwignar/my-first-software-release-using-github-release-2iam | https://github.com/rjwignar/ctil/releases/tag/v1.0.0|
+| Muzzammil Ismathhimam | https://dev.to/mismathh/creating-a-release-for-my-project-agj | https://www.npmjs.com/package/@mismathh/tilerator |
 
