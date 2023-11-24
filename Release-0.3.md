@@ -259,3 +259,21 @@ Add your information and links below:
 1. 
 
 ***
+
+#### [Yousef-Majidi](https://github.com/Yousef-Majidi) - Yousef Majidi
+
+##### Issues
+
+* [Issue #6](https://github.com/SmartBear-DevRel/explore-cli/issues/6)
+* [Issue #4](https://github.com/SmartBear-DevRel/explore-cli/issues/4)
+
+##### Pull Requests
+
+1. [PR #14](https://github.com/SmartBear-DevRel/explore-cli/pull/14): merged
+2. [PR #13](https://github.com/SmartBear-DevRel/explore-cli/pull/13): not merged; work included in #14, explained in the blog
+
+##### Blog Posts
+
+1. [Enhancing Explore.Cli](https://dev.to/yousefmajidi/enhancing-explorecli-mn1)
+
+***
