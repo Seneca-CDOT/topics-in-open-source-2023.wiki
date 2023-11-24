@@ -788,15 +788,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/Curio-org/Curio/issues/79
 * https://github.com/godkingjay/turbo-nextui-starter/issues/1
+* https://github.com/Isaiah-Hamilton/live-atc/issues/9
 
 ##### Pull Requests
 
 1. https://github.com/Curio-org/Curio/pull/85
 2. https://github.com/godkingjay/turbo-nextui-starter/pull/3
+3. https://github.com/Isaiah-Hamilton/live-atc/pull/11
 
 ##### Blog Posts
 
 1. https://dev.to/bhmistry/my-journey-into-open-source-a-hactoberfest-contribution-to-curio-1e3o
 2. https://dev.to/bhmistry/navigating-the-open-source-seas-my-second-hactoberfest-contribution-to-turbo-nextui-starter-3em3
+3. https://dev.to/bhmistry/contributing-to-open-source-adding-prettier-feature-to-live-atc-cl
 
 ***
