@@ -115,6 +115,6 @@ When you have completed all the requirements above, please add your details to t
 | Seog-Jun Hong | https://dev.to/seogjun/how-to-release-a-projectw-npm-1hc7 | https://www.npmjs.com/package/til-tool |
 | Ronald Roldan | https://dev.to/rabroldan/packaged-and-released-237b| https://test.pypi.org/project/Waypoint-Package/2.0.0/|
 | Maryam Najibi | https://dev.to/mnajibi/journey-to-the-first-release-of-tml-a-markdown-to-html-converter-385p | https://pypi.org/project/tml-mnajibi/0.1.0/ |
-
+| Vishnu Das Puthukudi | https://dev.to/vishnudas2003/simplifying-releases-a-journey-with-text2page-3dl8 | https://test.pypi.org/project/text2page/0.1.0/ |
 
 
