@@ -231,7 +231,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/SarthakKeshari/calc_for_everything/pull/646#issuecomment-1823784666
+1. https://github.com/SarthakKeshari/calc_for_everything/pull/646
 1. https://github.com/SarthakKeshari/calc_for_everything/pull/649
 
 ##### Blog Posts
