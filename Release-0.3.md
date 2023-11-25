@@ -302,10 +302,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Imadnajam/-React-Learning-Project-open-source-project-s-/issues/12
+* https://github.com/lovasoa/whitebophir/issues/291
 
 ##### Pull Requests
 
 1. https://github.com/Imadnajam/-React-Learning-Project-open-source-project-s-/pull/14
+1. https://github.com/lovasoa/whitebophir/pull/292
 
 ##### Blog Posts
 
