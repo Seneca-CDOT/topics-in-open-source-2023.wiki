@@ -312,3 +312,4 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Resolving React Hook Error and Building a Simple Todo List Page](https://dev.to/bhmistry/resolving-react-hook-error-and-building-a-simple-todo-list-page-3bde)
+1. [Adding Code Formatting to Whitebophir Project: A Journey of Contribution](https://dev.to/bhmistry/adding-code-formatting-to-whitebophir-project-a-journey-of-contribution-1o42)
