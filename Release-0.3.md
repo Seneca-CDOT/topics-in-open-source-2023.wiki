@@ -227,17 +227,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/SarthakKeshari/calc_for_everything/issues/645
-* https://github.com/example2/issues/2
+* https://github.com/SarthakKeshari/calc_for_everything/issues/647
 
 ##### Pull Requests
 
 1. https://github.com/SarthakKeshari/calc_for_everything/pull/646#issuecomment-1823784666
-1. https://github.com/example2/pull/2
+1. https://github.com/SarthakKeshari/calc_for_everything/pull/649
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/pasqua101/expanding-on-my-reactjs-knowledge-1bli
+1. https://dev.to/pasqua101/reinforcing-my-reactjs-knowledge-5b03
 
 #### [Amnish04](https://github.com/Amnish04) - Amnish Singh Arora
 
