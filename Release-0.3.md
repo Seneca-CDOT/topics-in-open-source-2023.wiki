@@ -313,3 +313,21 @@ Add your information and links below:
 
 1. [Resolving React Hook Error and Building a Simple Todo List Page](https://dev.to/bhmistry/resolving-react-hook-error-and-building-a-simple-todo-list-page-3bde)
 1. [Adding Code Formatting to Whitebophir Project: A Journey of Contribution](https://dev.to/bhmistry/adding-code-formatting-to-whitebophir-project-a-journey-of-contribution-1o42)
+
+***
+
+[Rachit1313](https://github.com/Rachit1313) -Rachit Chawla
+
+##### Issues
+
+* https://github.com/toeverything/blocksuite/issues/5408
+* 
+
+##### Pull Requests
+
+1. https://github.com/toeverything/blocksuite/pull/5412
+1. 
+
+##### Blog Posts
+
+1. https://dev.to/rachit1313/my-first-dive-into-big-open-source-tackling-blocksuite-2ngm
