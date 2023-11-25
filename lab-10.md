@@ -15,7 +15,7 @@ This lab will help you learn to work with and set up the following:
 - package managers
 - user testing
 
-For this lab you will are asked to work on your own TIL project, but you're welcome to help each other as needed.
+For this lab you are asked to work on your own TIL project, but you're welcome to help each other as needed.
 
 **NOTE: this final lab provides fewer defined steps and requires more research on your part. This is partly due to the fact that different languages and platforms have different approaches and technologies (i.e., there isn't a simple answer to "how do I release my code?"), and partly as a way for me to test your skills as we wrap up our time together in the course.  Remember that open source is fundamentally about community, and you can and should collaborate with your peers on a solution.** 
 
