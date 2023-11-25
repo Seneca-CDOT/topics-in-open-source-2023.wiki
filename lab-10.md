@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Amirreza Helaliesfahani | https://dev.to/ahelali/release-time-53bl | https://www.nuget.org/packages/Amir.Text2StaticHtml |
 | Nicolas Amatuzio | [Building and Releasing a Python CLI](https://dev.to/namatuzio/building-and-releasing-a-python-cli-4728) | https://test.pypi.org/project/namatuzio-tiller/ |
 | Omar Hussein | https://dev.to/omalk98/automating-releases-with-github-actions-50kn | https://www.npmjs.com/package/tilvert |
+| Mingming Ma | https://dev.to/mingming-ma/python-package-development-practice-with-poetry-3p25 | https://test.pypi.org/project/txt2html/ |
