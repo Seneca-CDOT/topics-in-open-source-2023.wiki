@@ -121,3 +121,4 @@ When you have completed all the requirements above, please add your details to t
 | Yousef Majidi | [The NuGet Publishing Puzzle](https://dev.to/yousefmajidi/the-nuget-publishing-puzzle-o08) | Not able to publish; explained in the blog |
 | Yumei Wang | https://dev.to/wanggithub0/tried-to-release-my-java-package-use-maven-central-3g0m | https://github.com/WangGithub0/ConvertTxtToHtml/releases/tag/v1.0.0, [issue](https://issues.sonatype.org/browse/OSSRH-96969) |
 | Pavel Belokon | Blog Post ([URL](https://dev.to/pbelokon/bukurain-on-npm-4oem)) | https://www.npmjs.com/package/bukurain |
+| Katie Liu | https://dev.to/katiel/software-release-using-pypi-1ddi | https://pypi.org/project/gogoweb/ |
