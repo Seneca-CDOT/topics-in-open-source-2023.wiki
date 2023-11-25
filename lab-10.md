@@ -124,3 +124,4 @@ When you have completed all the requirements above, please add your details to t
 | Katie Liu | https://dev.to/katiel/software-release-using-pypi-1ddi | https://pypi.org/project/gogoweb/ |
 | Amirreza Helaliesfahani | https://dev.to/ahelali/release-time-53bl | https://www.nuget.org/packages/Amir.Text2StaticHtml |
 | Nicolas Amatuzio | [Building and Releasing a Python CLI](https://dev.to/namatuzio/building-and-releasing-a-python-cli-4728) | https://test.pypi.org/project/namatuzio-tiller/ |
+| Omar Hussein | https://dev.to/omalk98/automating-releases-with-github-actions-50kn | https://www.npmjs.com/package/tilvert |
