@@ -295,3 +295,18 @@ Add your information and links below:
 1. https://dev.to/pbelokon/writing-my-first-pr-for-release-02-2pai
 1. https://student.blog.com/release-0.3-pr-2
 
+***
+
+[bhavik001](https://github.com/bhavik001) -Bhavikkumar Mistry
+
+##### Issues
+
+* https://github.com/Imadnajam/-React-Learning-Project-open-source-project-s-/issues/12
+
+##### Pull Requests
+
+1. https://github.com/Imadnajam/-React-Learning-Project-open-source-project-s-/pull/14
+
+##### Blog Posts
+
+1. [Resolving React Hook Error and Building a Simple Todo List Page](https://dev.to/bhmistry/resolving-react-hook-error-and-building-a-simple-todo-list-page-3bde)
