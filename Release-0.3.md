@@ -211,14 +211,19 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/codu-code/codu/issues/594
+* https://github.com/movesthatmatter/movex/issues/179
+* https://github.com/movesthatmatter/movex/issues/164
 
 ##### Pull Requests
 
 1. https://github.com/codu-code/codu/pull/615
+2. https://github.com/movesthatmatter/movex/pull/191
+3. https://github.com/movesthatmatter/movex/pull/192
 
 ##### Blog Posts
 
 1. https://dev.to/seogjun/open-source-contributionw-codu-if2
+2. https://dev.to/seogjun/open-source-contributionw-movex-4ia5
 
 ***
 
