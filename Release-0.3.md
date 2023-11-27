@@ -96,7 +96,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/doodlum/skyrim-community-shaders/pull/143
-2. No PR (explanation provided in the [Issue](https://github.com/doodlum/skyrim-community-shaders/issues/128#issuecomment-1826528344) and [blog post](https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n)
+2. No PR (explanation provided in the [Issue](https://github.com/doodlum/skyrim-community-shaders/issues/128#issuecomment-1826229278) and [blog post](https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n)
 
 ##### Blog Posts
 
