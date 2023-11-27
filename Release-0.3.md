@@ -91,17 +91,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/doodlum/skyrim-community-shaders/pull/119#pullrequestreview-1663151669 (work discussed in previous PR instead)
-* https://github.com/example2/issues/2
+* https://github.com/doodlum/skyrim-community-shaders/issues/128
 
 ##### Pull Requests
 
 1. https://github.com/doodlum/skyrim-community-shaders/pull/143
-1. https://github.com/example2/pull/2
+2. No PR (explanation provided in the [Issue](https://github.com/doodlum/skyrim-community-shaders/issues/128#issuecomment-1826528344) and [blog post](https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n)
 
 ##### Blog Posts
 
 1. https://dev.to/rjwignar/delving-deeper-in-a-project-1-more-refactoring-with-git-grep-g1
-1. https://student.blog.com/release-0.3-pr-2
+2. https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n
 
 ***
 
