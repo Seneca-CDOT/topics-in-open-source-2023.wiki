@@ -801,5 +801,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/bhmistry/my-journey-into-open-source-a-hactoberfest-contribution-to-curio-1e3o
 2. https://dev.to/bhmistry/navigating-the-open-source-seas-my-second-hactoberfest-contribution-to-turbo-nextui-starter-3em3
 3. https://dev.to/bhmistry/contributing-to-open-source-adding-prettier-feature-to-live-atc-cl
+4. https://dev.to/bhmistry/my-hacktoberfest-journey-a-recap-of-contributions-and-learnings-4k07
 
 ***
