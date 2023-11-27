@@ -347,3 +347,25 @@ Add your information and links below:
 #### Pull Request
 
 1. https://github.com/techwithtim/Hangman/pull/15
+
+
+***
+
+[omalk98](https://github.com/omalk98) - Omar Hussein
+
+##### Issues
+
+1. https://github.com/excalidraw/excalidraw/issues/7169
+1. https://github.com/caddyserver/caddy/issues/5909
+
+##### Pull Requests
+
+1. https://github.com/excalidraw/excalidraw/pull/7187
+1. https://github.com/caddyserver/caddy/pull/5919
+1. https://github.com/filebrowser/filebrowser/pull/2823
+
+##### Blog Posts
+
+1. [Optimizing Excalidraw](https://dev.to/omalk98/optimizing-excalidraw-simple-file-size-reduction-tactics-n4e)
+1. [Empowering Caddy](https://dev.to/omalk98/empowering-caddy-user-friendliness-with-case-insensitive-caddyfiles-4hil)
+1. [Breaking Language Barriers](https://dev.to/omalk98/breaking-language-barriers-contributing-to-filebrowsers-arabic-localization-45j6)
