@@ -290,17 +290,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/meilisearch/meilisearch-python/issues/884
-* https://github.com/example2/issues/2
+* https://github.com/OhmSpectator/track-your-regions/issues/86
 
 ##### Pull Requests
 
 1. https://github.com/meilisearch/meilisearch-python/pull/885
-1. https://github.com/example2/pull/2
+1. https://github.com/OhmSpectator/track-your-regions/pull/88
 
 ##### Blog Posts
 
 1. https://dev.to/pbelokon/writing-my-first-pr-for-release-02-2pai
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/pbelokon/my-second-pr-of-release-02-5di
 
 ***
 
