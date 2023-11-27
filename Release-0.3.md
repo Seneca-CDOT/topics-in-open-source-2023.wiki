@@ -338,3 +338,12 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/rachit1313/my-first-dive-into-big-open-source-tackling-blocksuite-2ngm
+
+#### [jilesh980](https://github.com/Jilesh980)- Jilesh Patel
+
+#### Issue:
+* https://github.com/techwithtim/Hangman/issues/13
+
+#### Pull Request
+
+1. https://github.com/techwithtim/Hangman/pull/15
