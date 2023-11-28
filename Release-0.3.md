@@ -330,16 +330,19 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/toeverything/blocksuite/issues/5408
-* 
+* https://github.com/adobe/create-aio-lib/issues/103
 
 ##### Pull Requests
 
 1. https://github.com/toeverything/blocksuite/pull/5412
-1. 
+1. https://github.com/adobe/create-aio-lib/pull/104
 
 ##### Blog Posts
 
 1. https://dev.to/rachit1313/my-first-dive-into-big-open-source-tackling-blocksuite-2ngm
+1. https://dev.to/rachit1313/a-dive-into-contributing-to-adobes-open-source-adding-tests-to-adobecreate-aio-lib-23im
+
+***
 
 #### [jilesh980](https://github.com/Jilesh980)- Jilesh Patel
 
