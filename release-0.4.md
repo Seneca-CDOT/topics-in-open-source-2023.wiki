@@ -72,3 +72,22 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [sdthaker](https://github.com/sdthaker) - Soham Thaker
+
+##### Issues
+
+* https://github.com/google/blockly-samples/issues/2030
+* https://github.com/google/blockly-samples/issues/2032
+
+##### Pull Requests
+
+1. https://github.com/google/blockly-samples/pull/2080
+1. https://github.com/google/blockly-samples/pull/2079
+
+##### Blog Posts
+
+1. Planning: [Planning a deeper penetration into Google's open-source project](https://dev.to/sdthaker/planning-a-deeper-penetration-into-googles-open-source-project-313l)
+1. Execution: [Executing a deeper penetration into Google's open-source project](https://dev.to/sdthaker/executing-a-deeper-penetration-into-googles-open-source-project-4nje)
+1. Evaluation: [Evaluating a deeper penetration into Google's open-source project](https://dev.to/sdthaker/evaluating-a-deeper-penetration-into-googles-open-source-project-41pa)
+
