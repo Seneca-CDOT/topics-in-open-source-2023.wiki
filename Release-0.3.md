@@ -412,3 +412,22 @@ Add your information and links below:
 1. https://dev.to/mismathh/contributing-to-lumix-pt-2-483l
 
 ***
+
+#### [mingming-ma](https://github.com/mingming-ma) - Mingming Ma
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/285
+* https://github.com/tarasglek/chatcraft.org/issues/282
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/286
+1. https://github.com/tarasglek/chatcraft.org/pull/302
+
+##### Blog Posts
+
+1. https://dev.to/mingming-ma/november-pr1-2dhm
+1. https://dev.to/mingming-ma/november-pr2-1ecl
+
+***
