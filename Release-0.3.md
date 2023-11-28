@@ -92,17 +92,19 @@ Add your information and links below:
 
 * https://github.com/doodlum/skyrim-community-shaders/pull/119#pullrequestreview-1663151669 (work discussed in previous PR instead)
 * https://github.com/doodlum/skyrim-community-shaders/issues/128
+* https://github.com/OpenTimelineIO/raven/issues/19
 
 ##### Pull Requests
 
 1. https://github.com/doodlum/skyrim-community-shaders/pull/143
 2. No PR (explanation provided in the [Issue](https://github.com/doodlum/skyrim-community-shaders/issues/128#issuecomment-1826229278) and [blog post](https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n))
+3. https://github.com/OpenTimelineIO/raven/pull/27
 
 ##### Blog Posts
 
 1. https://dev.to/rjwignar/delving-deeper-in-a-project-1-more-refactoring-with-git-grep-g1
 2. https://dev.to/rjwignar/delving-deeper-in-a-project-2-modifying-a-ci-workflow-2j9n
-
+3. https://dev.to/rjwignar/stretching-myself-thin-with-imgui-projects-blk
 ***
 
 #### [mnajibi](https://github.com/mnajibi) - Maryam Najibi
