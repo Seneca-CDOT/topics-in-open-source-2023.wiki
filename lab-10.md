@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Omar Hussein | https://dev.to/omalk98/automating-releases-with-github-actions-50kn | https://www.npmjs.com/package/tilvert |
 | Mingming Ma | https://dev.to/mingming-ma/python-package-development-practice-with-poetry-3p25 | https://test.pypi.org/project/txt2html/ |
 | Amnish Singh Arora | https://dev.to/amnish04/releasing-my-python-project-2569 | https://test.pypi.org/project/til-page-builder/ |
+| Rachit Chawla | https://dev.to/rachit1313/navigating-the-release-journey-of-txttoweb-mlc | https://test.pypi.org/project/txtToWeb/1.0.0/ |
