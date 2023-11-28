@@ -372,7 +372,7 @@ Add your information and links below:
 
 ***
 
-[nnamatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
+[namatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
 ##### Issues
 
 1. https://github.com/google/blockly-samples/issues/2031
