@@ -389,3 +389,26 @@ Add your information and links below:
 
 1. [Type-strict coding with TypeScripts "strict" mode](https://dev.to/namatuzio/type-strict-coding-with-typescripts-strict-mode-5h41)
 1. [Digging Deeper with TypeScript: ESlint](https://dev.to/namatuzio/digging-deeper-with-typescript-eslint-31dn)
+
+***
+
+#### [mismathh](https://github.com/mismathh) - Muzzammil Ismathhimam
+
+##### Issues
+
+* https://github.com/Keerat666/Lumix/issues/26
+* https://github.com/Keerat666/Lumix/issues/43
+* https://github.com/Keerat666/Lumix/issues/42
+
+##### Pull Requests
+
+1. https://github.com/Keerat666/Lumix/pull/68
+1. https://github.com/Keerat666/Lumix/pull/69
+1. https://github.com/Keerat666/Lumix/pull/70
+
+##### Blog Posts
+
+1. https://dev.to/mismathh/contributing-to-lumix-pt1-c0h
+1. https://dev.to/mismathh/contributing-to-lumix-pt-2-483l
+
+***
