@@ -369,3 +369,21 @@ Add your information and links below:
 1. [Optimizing Excalidraw](https://dev.to/omalk98/optimizing-excalidraw-simple-file-size-reduction-tactics-n4e)
 1. [Empowering Caddy](https://dev.to/omalk98/empowering-caddy-user-friendliness-with-case-insensitive-caddyfiles-4hil)
 1. [Breaking Language Barriers](https://dev.to/omalk98/breaking-language-barriers-contributing-to-filebrowsers-arabic-localization-45j6)
+
+***
+
+[nnamatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
+##### Issues
+
+1. https://github.com/google/blockly-samples/issues/2031
+1. https://github.com/MattIPv4/workers-discord/issues/3
+
+##### Pull Requests
+
+1. https://github.com/google/blockly-samples/pull/2078
+1. https://github.com/MattIPv4/workers-discord/pull/8
+
+##### Blog Posts
+
+1. [Type-strict coding with TypeScripts "strict" mode](https://dev.to/namatuzio/type-strict-coding-with-typescripts-strict-mode-5h41)
+1. [Digging Deeper with TypeScript: ESlint](https://dev.to/namatuzio/digging-deeper-with-typescript-eslint-31dn)
