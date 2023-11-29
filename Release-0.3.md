@@ -434,3 +434,27 @@ Add your information and links below:
 1. https://dev.to/mingming-ma/november-pr2-1ecl
 
 ***
+
+#### [kliu57](https://github.com/kliu57) - Katie Liu
+
+##### Issues
+
+* https://github.com/markdown-it/markdown-it/issues/970
+* https://github.com/markdown-it/markdown-it/issues/951
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/44
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/45
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/48
+
+##### Pull Requests
+
+1. https://github.com/markdown-it/markdown-it/pull/971
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/46
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/49
+
+##### Blog Posts
+
+1. https://dev.to/katiel/unsuccessful-pull-requests-why-and-how-to-avoid-4ogb
+1. in progress
+1. in progress
+
+***
