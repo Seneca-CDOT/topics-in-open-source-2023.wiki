@@ -455,6 +455,6 @@ Add your information and links below:
 
 1. https://dev.to/katiel/unsuccessful-pull-requests-why-and-how-to-avoid-4ogb
 1. https://dev.to/katiel/contributing-to-a-larger-open-source-project-2618
-1. in progress
+1. https://dev.to/katiel/fixing-more-bugs-in-java-spring-boot-project-52g7
 
 ***
