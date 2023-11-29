@@ -197,14 +197,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/MathMatowicki/HouseAR/issues/8
+* https://github.com/SAGARSINGH-1/Quiz-App/issues/20
 
 ##### Pull Requests
 
 1. https://github.com/MathMatowicki/HouseAR/pull/10
+2. https://github.com/SAGARSINGH-1/Quiz-App/pull/21
 
 ##### Blog Posts
 
 1. https://dev.to/vishnudas2003/title-enhancing-user-authentication-a-deep-dive-into-the-login-page-51a8
+2. https://dev.to/vishnudas2003/project-blog-building-a-quiz-app-with-react-hnb
 
 ***
 
