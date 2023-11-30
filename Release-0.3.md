@@ -350,11 +350,15 @@ Add your information and links below:
 #### [jilesh980](https://github.com/Jilesh980)- Jilesh Patel
 
 #### Issue:
-* https://github.com/techwithtim/Hangman/issues/13
+1. https://github.com/techwithtim/Hangman/issues/13
+2. https://github.com/yashpatel1492/Task-tracker/issues/1
+3. https://github.com/yashpatel1492/Ecommerce/issues/1
 
 #### Pull Request
 
 1. https://github.com/techwithtim/Hangman/pull/15
+2. https://github.com/yashpatel1492/Task-tracker/pull/2
+3. https://github.com/yashpatel1492/Ecommerce/pull/2
 
 
 ***
