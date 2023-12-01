@@ -91,3 +91,23 @@ Add your information and links below:
 1. Execution: [Executing a deeper penetration into Google's open-source project](https://dev.to/sdthaker/executing-a-deeper-penetration-into-googles-open-source-project-4nje)
 1. Evaluation: [Evaluating a deeper penetration into Google's open-source project](https://dev.to/sdthaker/evaluating-a-deeper-penetration-into-googles-open-source-project-41pa)
 
+***
+
+#### [Yousef-Majidi](https://github.com/yousef-majidi) - Yousef Majidi
+
+##### Issues
+
+* https://github.com/SmartBear-DevRel/explore-cli/issues/18
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+
+##### Blog Posts
+
+1. Planning: https://dev.to/yousefmajidi/planning-more-enhancements-for-explorecli-5do9
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
+
