@@ -19,7 +19,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 11. [[Week 11|week-11]] - Automating Releases
 12. [[Week 12|week-12]] - Git Bisect
 13. [[Week 13|week-13]] - Code Review
-14. [[Week 14|week-14]] - Course Conclusion
+14. Week 14 - Course Conclusion
 
 ## Releases
 
