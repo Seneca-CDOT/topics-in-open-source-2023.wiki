@@ -110,4 +110,23 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+#### [rabroldan](https://github.com/rabroldan)- Ronald Roldan
+
+##### Issues
+
+* https://github.com/pytorch/pytorch/issues/114179#issuecomment-1834425055
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+
+
+##### Blog Posts
+
+1. Planning:https://dev.to/rabroldan/the-plan-04-11an
+1. Progress: https://dev.to/rabroldan/progress-report-04-2jm7
+1. Release: https://student.blog.com/0.4-release
+
+***
+
 
