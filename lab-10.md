@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Mingming Ma | https://dev.to/mingming-ma/python-package-development-practice-with-poetry-3p25 | https://test.pypi.org/project/txt2html/ |
 | Amnish Singh Arora | https://dev.to/amnish04/releasing-my-python-project-2569 | https://test.pypi.org/project/til-page-builder/ |
 | Rachit Chawla | https://dev.to/rachit1313/navigating-the-release-journey-of-txttoweb-mlc | https://test.pypi.org/project/txtToWeb/1.0.0/ |
+| Marco Pasqua | https://dev.to/pasqua101/releasing-my-first-open-source-project-bj6 | https://pypi.org/project/text-to-html-converter/
