@@ -465,3 +465,20 @@ Add your information and links below:
 1. https://dev.to/katiel/fixing-more-bugs-in-java-spring-boot-project-52g7
 
 ***
+#### [Amir-Helali](https://github.com/Amir-Helali) - Amirreza Helaliesfahani
+
+##### Issues
+
+* https://github.com/markjamesm/Sprocket/issues/5
+* https://github.com/mattermost/mattermost/issues/25600
+
+##### Pull Requests
+
+* https://github.com/markjamesm/Sprocket/pull/6
+* https://github.com/mattermost/mattermost/pull/25614
+
+##### Blog Posts
+
+* https://dev.to/ahelali/server-side-pagination-2pa
+* https://dev.to/ahelali/class-component-vs-functional-component-p44
+***
