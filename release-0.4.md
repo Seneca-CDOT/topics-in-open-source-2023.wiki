@@ -129,4 +129,34 @@ Add your information and links below:
 
 ***
 
+#### [omalk98](https://github.com/omalk98)- Omar Hussein
+
+##### Issues
+
+* https://github.com/filebrowser/filebrowser/discussions/1031
+
+* https://github.com/filebrowser/filebrowser/issues/512
+
+* https://github.com/filebrowser/filebrowser/issues/752
+
+* https://github.com/filebrowser/filebrowser/issues/1276
+
+* https://github.com/filebrowser/filebrowser/issues/1782
+
+* https://github.com/filebrowser/filebrowser/issues/2609
+
+
+##### Pull Requests
+
+1. 
+
+
+##### Blog Posts
+
+1. Planning: https://dev.to/omalk98/implementing-a-custom-context-menu-in-vuejs-43ib
+1. Progress: 
+1. Release: 
+
+***
+
 
