@@ -159,4 +159,20 @@ Add your information and links below:
 
 ***
 
+#### [Amir-Helali](https://github.com/Amir-Helali)- Amirreza Helaliesfahani
 
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/227
+
+##### Pull Requests
+
+1.
+
+##### Blog Posts
+
+1. Planning: https://dev.to/ahelali/chatcraft-enhancement-4mjm
+2. Progress: 
+3. Release:
+
+***
