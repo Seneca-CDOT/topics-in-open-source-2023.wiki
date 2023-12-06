@@ -176,3 +176,27 @@ Add your information and links below:
 3. Release:
 
 ***
+
+#### [avelynhc](https://github.com/avelynhc) - Hyunjeong Choi
+
+##### Issues
+
+* https://github.com/PolicyEngine/policyengine-app/issues/852
+* https://github.com/PolicyEngine/policyengine-app/issues/865
+* https://github.com/PolicyEngine/policyengine-app/issues/874
+* https://github.com/atb-brown/austin/issues/39
+
+##### Pull Requests
+
+1. https://github.com/PolicyEngine/policyengine-app/pull/863
+1. https://github.com/PolicyEngine/policyengine-app/pull/871
+1. https://github.com/PolicyEngine/policyengine-app/pull/902
+1. https://github.com/atb-brown/austin/pull/55
+
+##### Blog Posts
+
+1. Planning: https://dev.to/avelynhc/step-1-let-me-plan-first-3fp0
+1. Progress: https://dev.to/avelynhc/step-2-progress-report-4ja4
+1. Release: https://dev.to/avelynhc/step-3-final-result-1hdk
+
+***
