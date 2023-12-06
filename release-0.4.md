@@ -200,3 +200,25 @@ Add your information and links below:
 1. Release: https://dev.to/avelynhc/step-3-final-result-1hdk
 
 ***
+
+#### [Rachit1313](https://github.com/Rachit1313) - Rachit Chawla
+
+##### Issues
+
+* https://github.com/prasenjeet-symon/intellectia/issues/241
+* https://github.com/pnp/cli-microsoft365/issues/5705
+* https://github.com/pnp/cli-microsoft365/issues/5706
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/rachit1313/navigating-the-open-source-seas-my-journey-with-github-issues-3h7c
+1. Progress: 
+1. Release: 
+
+***
