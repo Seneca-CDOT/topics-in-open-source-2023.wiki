@@ -223,7 +223,7 @@ Add your information and links below:
 
 ***
 
-#### [sdthaker](https://github.com/sdthaker) - Soham Thaker
+#### [bhavik001](https://github.com/bhavik001) - Bhavikkumar Mistry
 
 ##### Issues
 
