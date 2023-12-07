@@ -222,3 +222,23 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [sdthaker](https://github.com/sdthaker) - Soham Thaker
+
+##### Issues
+
+* https://github.com/WordPress/openverse/issues/3386 
+* 
+
+##### Pull Requests
+
+1. https://github.com/WordPress/openverse/pull/3474
+1. 
+
+##### Blog Posts
+
+1. 
+1. 
+1. 
+
+***
