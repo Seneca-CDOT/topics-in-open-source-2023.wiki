@@ -271,3 +271,21 @@ Add your information and links below:
 1. Release: https://dev.to/seogjun/release-open-source-projectw-movex--35mp
 
 ***
+
+#### [pbelokon](https://github.com/pbelokon) - Pavel Belokon
+
+##### Issues
+
+* https://github.com/OhmSpectator/track-your-regions/issues/51
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/pbelokon/planning-for-my-last-issue-for-osd-518p
+1. Progress:
+1. Release: 
+
+***
