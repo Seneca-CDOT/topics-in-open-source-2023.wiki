@@ -101,7 +101,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
+1. https://github.com/pytorch/pytorch/pull/115372#pullrequestreview-1773086824
 
 ##### Blog Posts
 
@@ -125,7 +125,7 @@ Add your information and links below:
 
 1. Planning:https://dev.to/rabroldan/the-plan-04-11an
 1. Progress: https://dev.to/rabroldan/progress-report-04-2jm7
-1. Release: https://student.blog.com/0.4-release
+1. Release: https://dev.to/rabroldan/the-pr-end-13j5
 
 ***
 
