@@ -242,3 +242,12 @@ Add your information and links below:
 1. 
 
 ***
+#### [jilesh980](https://github.com/Jilesh980) - Jilesh Patel
+
+#### Issues
+
+1. https://github.com/facebook/stylex/issues/71
+
+#### Blog Post
+
+1. 
