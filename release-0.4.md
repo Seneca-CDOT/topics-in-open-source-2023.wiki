@@ -251,3 +251,23 @@ Add your information and links below:
 #### Blog Post
 
 1. 
+
+#### [seog-jun](https://github.com/seog-jun) - Seog-Jun Hong
+
+##### Issues
+
+* https://github.com/codu-code/codu/issues/528
+* https://github.com/movesthatmatter/movex/issues/194
+
+
+##### Pull Requests
+
+1. https://github.com/movesthatmatter/movex/pull/195
+
+##### Blog Posts
+
+1. Planning: https://dev.to/seogjun/planning-open-source-projectw-codu-1i2f
+1. Progress: https://dev.to/seogjun/progress-open-source-projectw-codu-4g08
+1. Release: https://dev.to/seogjun/release-open-source-projectw-movex--35mp
+
+***
