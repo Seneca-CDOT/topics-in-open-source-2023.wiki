@@ -321,7 +321,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning:
+1. Planning: https://dev.to/sshah135/planning-to-enhance-and-add-new-feature-to-game-portal-website-5f2d
 1. Progress:
 1. Release: 
 
