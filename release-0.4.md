@@ -322,7 +322,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/sshah135/planning-to-enhance-and-add-new-feature-to-game-portal-website-5f2d
-1. Progress:
+1. Progress: https://dev.to/sshah135/progress-on-the-website-that-i-am-working-on-h6p
 1. Release: 
 
 ***
