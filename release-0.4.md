@@ -101,12 +101,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/pytorch/pytorch/pull/115372#pullrequestreview-1773086824
+1. https://github.com/SmartBear-DevRel/explore-cli/pull/19
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/yousefmajidi/planning-more-enhancements-for-explorecli-5do9
-1. Progress: https://student.blog.com/0.4-progress
+1. Progress: https://dev.to/yousefmajidi/explorecli-progress-51ce
 1. Release: https://student.blog.com/0.4-release
 
 ***
