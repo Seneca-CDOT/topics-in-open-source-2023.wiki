@@ -289,3 +289,21 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [mismathh](https://github.com/mismathh) - Muzzammil Ismathhimam
+
+##### Issues
+
+* https://github.com/ShivamMadlani/chatApp/issues/5
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/mismathh/implementing-alternative-authenticate-feature-3eh8
+1. Progress:
+1. Release: 
+
+***
