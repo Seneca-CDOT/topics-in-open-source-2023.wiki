@@ -482,3 +482,25 @@ Add your information and links below:
 * https://dev.to/ahelali/server-side-pagination-2pa
 * https://dev.to/ahelali/class-component-vs-functional-component-p44
 ***
+
+#### [bryce-seefieldt](https://github.com/bryce-seefieldt) - Bryce Seefieldt
+
+##### Issues
+
+1. [Issue-33](https://github.com/hammadsaedi/regex-pro/issues/33)
+2. 
+
+
+##### Pull Requests
+
+1. [PR45](https://github.com/hammadsaedi/regex-pro/pull/45)
+2. 
+
+
+##### Blog Posts
+
+1. [Frontend testing JSDOM web apps](https://dev.to/bseefieldt/frontend-testing-jsdom-web-apps-pee)
+2.
+
+***
+
