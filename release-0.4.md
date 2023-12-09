@@ -326,3 +326,26 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+
+#### [Vishnudas2003](https://github.com/Vishnudas2003) - Vishnu Das Puthukudi
+
+##### Issues
+
+* https://github.com/Dino-Kupinic/UntisPlanner/issues/2
+* https://github.com/example2/issues/2
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/Dino-Kupinic/UntisPlanner/pull/13
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. Planning: https://student.blog.com/0.4-planning
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
