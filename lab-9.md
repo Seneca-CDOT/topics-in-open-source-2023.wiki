@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Vishnu Das Puthukudi | https://dev.to/vishnudas2003/setting-up-github-actions-ci-workflow-for-text2page-project-18h2 | https://github.com/Vishnudas2003/Text2Page/actions/runs/6910395970 | https://github.com/Jilesh980/Text-To-HTML/pull/14 |
 | Shaily Shah | https://dev.to/sshah135/adding-ci-for-testing-the-code-4plo | https://github.com/sshah135/Converter-txtToHtml/actions/runs/6916682525 | 
 | Jilesh Patel | https://dev.to/jilesh980/adding-ci-for-testing-3fk0 | https://github.com/Jilesh980/Text-To-HTML/actions/workflows/node.js.yml |
+| Bryce Seefieldt |[CI Using GitHub Actions](https://dev.to/bseefieldt/ci-using-github-actions-5oj) | [Testing CI #4](https://github.com/bryce-seefieldt/ez-txt2html/actions/runs/7123829661) | [PR31](https://github.com/paulkim26/til-to-html/pull/31) |
