@@ -307,3 +307,22 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [sshah135](https://github.com/sshah135) - Shaily Shah
+
+##### Issues
+
+* https://github.com/bratergit/webSiteCreation/issues/15
+* https://github.com/bratergit/webSiteCreation/issues/19 
+
+##### Pull Requests
+
+1. https://github.com/bratergit/webSiteCreation/pull/20
+
+##### Blog Posts
+
+1. Planning:
+1. Progress:
+1. Release: 
+
+***
