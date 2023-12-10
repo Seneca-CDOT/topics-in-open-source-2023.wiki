@@ -285,7 +285,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/pbelokon/planning-for-my-last-issue-for-osd-518p
-1. Progress:
+1. Progress: https://dev.to/pbelokon/my-progress-with-the-final-release-59ni
 1. Release: 
 
 ***
