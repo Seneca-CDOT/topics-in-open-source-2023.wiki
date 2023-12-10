@@ -379,8 +379,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
-1. Progress: 
-1. Release:
+1. Planning: https://dev.to/mnajibi/my-adventure-in-testing-a-genetic-algorithm-1gh5
+1. Progress: https://dev.to/mnajibi/making-strides-progress-update-on-the-pcga-project-40eh
+1. Release: https://dev.to/mnajibi/triumph-in-testing-enhancing-pcgas-reliability-579p
 
 ***
