@@ -349,3 +349,21 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [Amnish04](https://github.com/Amnish04) - Amnish Singh Arora
+
+##### Issues
+
+* https://github.com/danielmarv/ChatRoom/issues/2
+
+##### Pull Requests
+
+1. https://github.com/danielmarv/ChatRoom/pull/8
+
+##### Blog Posts
+
+1. Planning: https://student.blog.com/0.4-planning
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
