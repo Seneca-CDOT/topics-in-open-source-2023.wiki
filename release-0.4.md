@@ -367,3 +367,20 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+#### [mnajibi](https://github.com/mnajibi) - Maryam Najibi
+
+##### Issues
+
+* https://github.com/wadieskaf/PCGA/issues/1
+
+##### Pull Requests
+
+1. https://github.com/wadieskaf/PCGA/pull/2
+
+##### Blog Posts
+
+1. Planning: 
+1. Progress: 
+1. Release:
+
+***
