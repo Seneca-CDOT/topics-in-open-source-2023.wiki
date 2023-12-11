@@ -247,6 +247,7 @@ Add your information and links below:
 #### Issues
 
 1. https://github.com/facebook/stylex/issues/71
+2. https://github.com/tldraw/tldraw/issues/2300
 
 #### Blog Post
 
