@@ -324,7 +324,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/sshah135/planning-to-enhance-and-add-new-feature-to-game-portal-website-5f2d
 1. Progress: https://dev.to/sshah135/progress-on-the-website-that-i-am-working-on-h6p
-1. Release: 
+1. Release: https://dev.to/sshah135/release-40-1kk9
 
 ***
 
