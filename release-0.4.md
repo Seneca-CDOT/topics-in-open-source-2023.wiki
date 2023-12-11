@@ -403,3 +403,23 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [WangGithub0](https://github.com/WangGithub0) - Yumei Wang
+
+##### Issues
+
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/53
+* https://github.com/jaygajera17/E-commerce-project-springBoot/issues/55
+
+##### Pull Requests
+
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/54
+1. https://github.com/jaygajera17/E-commerce-project-springBoot/pull/56
+
+##### Blog Posts
+
+1. Planning: https://dev.to/wanggithub0/try-a-bigger-project-4le9
+1. Progress: https://dev.to/wanggithub0/try-to-add-new-feather-to-a-java-spring-boot-project-lge
+1. Release: https://dev.to/wanggithub0/challenge-myself-do-more-features-in-a-java-spring-boot-project-222a
+
+***
