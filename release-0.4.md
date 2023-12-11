@@ -172,7 +172,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/ahelali/chatcraft-enhancement-4mjm
-2. Progress: 
+2. Progress: https://dev.to/ahelali/chatcraft-runtime-response-handling-progress-295i
 3. Release:
 
 ***
