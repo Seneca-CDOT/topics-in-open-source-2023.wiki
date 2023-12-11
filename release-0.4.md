@@ -154,8 +154,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/omalk98/implementing-a-custom-context-menu-in-vuejs-43ib
-1. Progress: 
-1. Release: 
+1. Progress: https://dev.to/omalk98/enhancing-my-vuejs-context-menu-component-jcb
+1. Release: https://dev.to/omalk98/finalizing-my-vuejs-context-menu-pmp
 
 ***
 
