@@ -251,7 +251,7 @@ Add your information and links below:
 
 #### Blog Post
 
-1. 
+1. Planning: https://dev.to/jilesh980/planning-blog-compilation-error-with-stylex-5ol
 
 #### [seog-jun](https://github.com/seog-jun) - Seog-Jun Hong
 
