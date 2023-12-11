@@ -299,12 +299,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/ShivamMadlani/chatApp/pull/7
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/mismathh/implementing-alternative-authenticate-feature-3eh8
-1. Progress:
+1. Progress: https://dev.to/mismathh/integrating-google-authentication-to-chat-application-progress-54o8
 1. Release: 
 
 ***
