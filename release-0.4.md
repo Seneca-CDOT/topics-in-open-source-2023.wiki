@@ -385,3 +385,21 @@ Add your information and links below:
 1. Release: https://dev.to/mnajibi/triumph-in-testing-enhancing-pcgas-reliability-579p
 
 ***
+
+#### [rjwignar](https://github.com/rjwignar) - Roy J. Wignarajah
+
+##### Issues
+
+* https://github.com/DoozyX/clang-format-lint-action/issues/62
+
+##### Pull Requests
+
+1. https://github.com/DoozyX/clang-format-lint-action/pull/63
+
+##### Blog Posts
+
+1. Planning: https://dev.to/rjwignar/attempting-a-larger-bug-fix-i-planning-326m
+1. Progress: https://dev.to/rjwignar/attempting-a-larger-bug-fix-ii-execution-hi3
+1. Release: https://student.blog.com/0.4-release
+
+***
