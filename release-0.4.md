@@ -107,7 +107,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/yousefmajidi/planning-more-enhancements-for-explorecli-5do9
 1. Progress: https://dev.to/yousefmajidi/explorecli-progress-51ce
-1. Release: https://student.blog.com/0.4-release
+1. Release: https://dev.to/yousefmajidi/reflecting-on-the-journey-with-explorecli-1g8h
 
 ***
 #### [rabroldan](https://github.com/rabroldan)- Ronald Roldan
