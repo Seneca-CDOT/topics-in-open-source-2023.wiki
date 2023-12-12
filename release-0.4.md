@@ -217,7 +217,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/rachit1313/navigating-the-open-source-seas-my-journey-with-github-issues-3h7c
 1. Progress: https://dev.to/rachit1313/progress-update-navigating-the-open-source-seas-44b5
-1. Release: 
+1. Release: https://dev.to/rachit1313/final-post-navigating-the-open-source-seas-294
 
 ***
 
