@@ -242,7 +242,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/bhmistry/release-04-planning-10no
 1. Progress: https://dev.to/bhmistry/release-04-progress-4b96
-1. Release: 
+1. Release: https://dev.to/bhmistry/release-04-final-release-18fb
 
 ***
 #### [jilesh980](https://github.com/Jilesh980) - Jilesh Patel
