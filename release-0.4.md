@@ -211,8 +211,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
-1. 
+1. https://github.com/prasenjeet-symon/intellectia/pull/244
+1. https://github.com/pnp/cli-microsoft365/pull/5716
 1. 
 
 ##### Blog Posts
