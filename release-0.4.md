@@ -443,3 +443,25 @@ Add your information and links below:
 1. Release: https://dev.to/namatuzio/custom-themes-and-dark-mode-release-3h5l
 
 ***
+
+***
+
+#### [mingming-ma](https://github.com/mingming-ma) - Mingming Ma
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/285
+* https://github.com/tarasglek/chatcraft.org/issues/282
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/286
+1. https://github.com/tarasglek/chatcraft.org/pull/302
+
+##### Blog Posts
+
+1. Planning: https://dev.to/mingming-ma/planning-for-release-04-5a4o
+1. Progress: https://dev.to/mingming-ma/progress-for-release-04-3ldl
+1. Release: https://dev.to/mingming-ma/release-04-456l
+
+***
