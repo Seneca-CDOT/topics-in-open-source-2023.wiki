@@ -442,7 +442,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/TheShiveshNetwork/Pokedex/pull/23
-1. https://github.com/TheShiveshNetwork/Pokedex/pull/26
+1. https://github.com/TheShiveshNetwork/Pokedex/pull/28
 
 ##### Blog Posts
 
