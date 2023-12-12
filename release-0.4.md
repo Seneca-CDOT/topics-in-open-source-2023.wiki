@@ -423,3 +423,23 @@ Add your information and links below:
 1. Release: https://dev.to/wanggithub0/challenge-myself-do-more-features-in-a-java-spring-boot-project-222a
 
 ***
+
+#### [namatuzio](https://github.com/Namatuzio) - Nicolas Amatuzio
+
+##### Issues
+
+* https://github.com/TheShiveshNetwork/Pokedex/issues/12
+* https://github.com/TheShiveshNetwork/Pokedex/issues/22
+
+##### Pull Requests
+
+1. https://github.com/TheShiveshNetwork/Pokedex/pull/23
+1. https://github.com/TheShiveshNetwork/Pokedex/pull/26
+
+##### Blog Posts
+
+1. Planning: https://dev.to/namatuzio/custom-themes-and-dark-mode-3n47
+1. Progress: https://dev.to/namatuzio/custom-themes-dark-mode-progress-34jm
+1. Release: https://dev.to/namatuzio/custom-themes-and-dark-mode-release-3h5l
+
+***
