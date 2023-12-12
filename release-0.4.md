@@ -227,12 +227,12 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/WordPress/openverse/issues/3386 
+* https://github.com/ShivamMadlani/chatApp/issues/6
 * https://github.com/lovasoa/whitebophir/issues/293
 
 ##### Pull Requests
 
-1. https://github.com/WordPress/openverse/pull/3474
+1. https://github.com/ShivamMadlani/chatApp/pull/8
 1. https://github.com/lovasoa/whitebophir/pull/297
 
 ##### Blog Posts
