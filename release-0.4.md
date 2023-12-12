@@ -237,10 +237,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: https://dev.to/bhmistry/release-04-planning-10no
-1. Progress: 
-      * https://dev.to/bhmistry/release-04-progress-on-issue-1-k8c
-      * https://dev.to/bhmistry/release-04-progress-on-issue-2-42ff
+1. 
 1. 
 
 ***
