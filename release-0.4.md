@@ -251,6 +251,7 @@ Add your information and links below:
 #### Blog Post
 
 1. Planning: https://dev.to/jilesh980/planning-blog-compilation-error-with-stylex-5ol
+2. Progress: https://dev.to/jilesh980/progress-blog-resolving-stylex-compilation-error-in-nextjs-project-1plb
 
 #### [seog-jun](https://github.com/seog-jun) - Seog-Jun Hong
 
