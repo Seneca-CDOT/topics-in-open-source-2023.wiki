@@ -207,13 +207,11 @@ Add your information and links below:
 
 * https://github.com/prasenjeet-symon/intellectia/issues/241
 * https://github.com/pnp/cli-microsoft365/issues/5705
-* https://github.com/pnp/cli-microsoft365/issues/5706
 
 ##### Pull Requests
 
 1. https://github.com/prasenjeet-symon/intellectia/pull/244
 1. https://github.com/pnp/cli-microsoft365/pull/5716
-1. 
 
 ##### Blog Posts
 
