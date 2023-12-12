@@ -228,11 +228,14 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/ShivamMadlani/chatApp/issues/6
+* https://github.com/hamitsehjal/CampusCart/issues/40
 * https://github.com/lovasoa/whitebophir/issues/293
 
 ##### Pull Requests
 
 1. https://github.com/ShivamMadlani/chatApp/pull/8
+1. https://github.com/hamitsehjal/CampusCart-FRONTEND/pull/41
+1. https://github.com/hamitsehjal/CampusCart-FRONTEND/pull/47
 1. https://github.com/lovasoa/whitebophir/pull/297
 
 ##### Blog Posts
