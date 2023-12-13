@@ -372,7 +372,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/amnish04/planning-for-a-contribution-55i9
-1. Progress: https://student.blog.com/0.4-progress
+1. Progress: https://dev.to/amnish04/progress-with-cloudinary-5pp
 1. Release: https://student.blog.com/0.4-release
 
 ***
