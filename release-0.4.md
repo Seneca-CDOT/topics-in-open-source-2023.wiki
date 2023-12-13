@@ -373,7 +373,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/amnish04/planning-for-a-contribution-55i9
 1. Progress: https://dev.to/amnish04/progress-with-cloudinary-5pp
-1. Release: https://student.blog.com/0.4-release
+1. Release:  https://dev.to/amnish04/integrating-cloud-storage-for-image-uploads-4164
 
 ***
 #### [mnajibi](https://github.com/mnajibi) - Maryam Najibi
