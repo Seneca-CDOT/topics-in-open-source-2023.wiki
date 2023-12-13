@@ -488,19 +488,17 @@ Add your information and links below:
 ##### Issues
 
 1. [Issue-33](https://github.com/hammadsaedi/regex-pro/issues/33)
-2. 
-
+2. [Issue-111](https://github.com/neokd/NeoGPT/issues/111)
 
 ##### Pull Requests
 
 1. [PR45](https://github.com/hammadsaedi/regex-pro/pull/45)
-2. 
-
+2. [PR122](https://github.com/neokd/NeoGPT/pull/122)
 
 ##### Blog Posts
 
 1. [Frontend testing JSDOM web apps](https://dev.to/bseefieldt/frontend-testing-jsdom-web-apps-pee)
-2.
+2. [Digging deeper into NeoGPT](https://dev.to/bseefieldt/digging-deeper-into-neogpt-3fn4)
 
 ***
 
