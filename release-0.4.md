@@ -355,7 +355,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/vishnudas2003/planning-creating-navbar-2-330e
 1. Progress: https://dev.to/vishnudas2003/progress-implementation-and-challenges-1o26
-1. Release: https://student.blog.com/0.4-release
+1. Release: https://dev.to/vishnudas2003/conclusion-navigating-development-challenges-4nk
 
 ***
 
