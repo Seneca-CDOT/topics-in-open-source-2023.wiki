@@ -353,7 +353,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: https://student.blog.com/0.4-planning
+1. Planning: https://dev.to/vishnudas2003/planning-creating-navbar-2-330e
 1. Progress: https://student.blog.com/0.4-progress
 1. Release: https://student.blog.com/0.4-release
 
