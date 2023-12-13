@@ -289,13 +289,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/OhmSpectator/track-your-regions/pull/141
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/pbelokon/planning-for-my-last-issue-for-osd-518p
 1. Progress: https://dev.to/pbelokon/my-progress-with-the-final-release-59ni
-1. Release: 
+1. Release: https://dev.to/pbelokon/final-post-2543
 
 ***
 
