@@ -489,7 +489,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/katiel/contributing-to-a-javascript-project-6n
-1. Progress: Coming soon
-1. Release: Coming soon
+1. Progress: https://dev.to/katiel/contributing-to-chatcraft-2l7e
+1. Release: https://dev.to/katiel/react-typescript-and-follow-up-contributions-1f6d
 
 ***
