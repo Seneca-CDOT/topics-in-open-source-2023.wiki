@@ -473,3 +473,23 @@ Add your information and links below:
 1. Release: https://dev.to/mingming-ma/release-04-456l
 
 ***
+
+#### [kliu57](https://github.com/kliu57) - Katie Liu
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/230
+* https://github.com/tarasglek/chatcraft.org/issues/307
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/306
+1. https://github.com/tarasglek/chatcraft.org/pull/308
+
+##### Blog Posts
+
+1. Planning: https://dev.to/katiel/contributing-to-a-javascript-project-6n
+1. Progress: Coming soon
+1. Release: Coming soon
+
+***
