@@ -130,3 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Rachit Chawla | https://dev.to/rachit1313/navigating-the-release-journey-of-txttoweb-mlc | https://test.pypi.org/project/txtToWeb/1.0.0/ |
 | Marco Pasqua | https://dev.to/pasqua101/releasing-my-first-open-source-project-bj6 | https://pypi.org/project/text-to-html-converter/ |
 | Bryce Seefieldt | [Packaging with PyPI](https://dev.to/bseefieldt/pypi-packaging-3m17) | [ez-txt2html-bryce-seefieldt 1.0.2](https://pypi.org/project/ez-txt2html-bryce-seefieldt/) |
+| Shaily Shah | [Blog Post](https://dev.to/sshah135/lab-10-releasing-the-app-3hg0) | [Package v 1.0.0](https://www.npmjs.com/package/osdproject) |
