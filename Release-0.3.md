@@ -505,13 +505,13 @@ Add your information and links below:
 
 ##### Issues
 
-1. [Issue-3](https://github.com/GDSC-CEC/Big-Clock/issues/3)
-2. 
+1. https://github.com/GDSC-CEC/Big-Clock/issues/3
+2.  https://github.com/gn009/mariobaby/issues/10
 
 ##### Pull Requests
 
-1. [PR5](https://github.com/GDSC-CEC/Big-Clock/pull/5)
-2. 
+1. https://github.com/GDSC-CEC/Big-Clock/pull/5
+2. https://github.com/gn009/mariobaby/pull/11
 
 ##### Blog Posts
 
