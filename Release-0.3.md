@@ -515,8 +515,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
-2. 
+1. https://dev.to/sshah135/big-clock-20-4im5
+2. https://dev.to/sshah135/elevate-your-mario-game-new-features-unleashed-3827
 
 ***
 
