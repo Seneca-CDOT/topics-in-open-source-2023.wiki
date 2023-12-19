@@ -501,4 +501,23 @@ Add your information and links below:
 2. [Digging deeper into NeoGPT](https://dev.to/bseefieldt/digging-deeper-into-neogpt-3fn4)
 
 ***
+#### [sshah135](https://github.com/sshah135) - Shaily Shah
+
+##### Issues
+
+1. [Issue-3](https://github.com/GDSC-CEC/Big-Clock/issues/3)
+2. 
+
+##### Pull Requests
+
+1. [PR5](https://github.com/GDSC-CEC/Big-Clock/pull/5)
+2. 
+
+##### Blog Posts
+
+1. 
+2. 
+
+***
+
 
