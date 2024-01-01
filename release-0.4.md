@@ -493,3 +493,21 @@ Add your information and links below:
 1. Release: https://dev.to/katiel/react-typescript-and-follow-up-contributions-1f6d
 
 ***
+
+#### [bryce-seefieldt](https://github.com/bryce-seefieldt) - Bryce Seefieldt
+
+##### Issues
+
+1. https://github.com/neokd/NeoGPT/issues/112
+
+##### Pull Requests
+
+1.
+
+##### Blog Posts
+
+1. Planning: https://dev.to/bseefieldt/escalating-neogpt-contribution-o14
+1. Progress: 
+1. Release: 
+
+***
