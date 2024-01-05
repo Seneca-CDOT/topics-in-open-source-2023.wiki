@@ -517,6 +517,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/tachiyomiorg/website/issues/1093
+* https://github.com/tachiyomiorg/tachiyomi/issues/9154 (Issue for the Android App that I was unable to finish)
 
 ##### Pull Requests
 
