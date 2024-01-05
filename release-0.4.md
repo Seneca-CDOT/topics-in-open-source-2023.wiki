@@ -511,3 +511,19 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [Pasqua101](https://github.com/Pasqua101) - Marco Pasqua
+
+##### Issues
+
+* https://github.com/tachiyomiorg/website/issues/1093
+
+##### Pull Requests
+
+1. https://github.com/tachiyomiorg/website/pull/1099
+
+##### Blog Posts
+
+1. Planning: https://dev.to/pasqua101/planning-my-first-tachiyomi-contribution-4d57
+1. Progress: https://dev.to/pasqua101/working-on-my-first-tachiyomi-contribution-1p6
+1. Release: https://dev.to/pasqua101/releasing-my-first-tachiyomi-contribution-2b6j
