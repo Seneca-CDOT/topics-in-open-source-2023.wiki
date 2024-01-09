@@ -498,16 +498,17 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/neokd/NeoGPT/issues/112
+1. [Issue-111] https://github.com/neokd/NeoGPT/issues/111
+1. [Issue-112] https://github.com/neokd/NeoGPT/issues/112
 
 ##### Pull Requests
 
-1.
+1. [PR-122](https://github.com/neokd/NeoGPT/pull/122)
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/bseefieldt/escalating-neogpt-contribution-o14
-1. Progress: 
+1. Progress: https://dev.to/bseefieldt/neogpt-contributions-continued-2h61
 1. Release: 
 
 ***
