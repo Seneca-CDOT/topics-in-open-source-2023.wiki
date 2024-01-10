@@ -504,6 +504,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. [PR-122](https://github.com/neokd/NeoGPT/pull/122)
+1. [Pr-123](https://github.com/neokd/NeoGPT/pull/123)
 
 ##### Blog Posts
 
