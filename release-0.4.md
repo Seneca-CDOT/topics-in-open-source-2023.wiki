@@ -498,19 +498,20 @@ Add your information and links below:
 
 ##### Issues
 
-1. [Issue-111] https://github.com/neokd/NeoGPT/issues/111
-1. [Issue-112] https://github.com/neokd/NeoGPT/issues/112
+1. [Issue-111](https://github.com/neokd/NeoGPT/issues/111)
+1. [Issue-112](https://github.com/neokd/NeoGPT/issues/112)
+1. [Issue-124](https://github.com/neokd/NeoGPT/issues/124)
 
 ##### Pull Requests
 
 1. [PR-122](https://github.com/neokd/NeoGPT/pull/122)
-1. [Pr-123](https://github.com/neokd/NeoGPT/pull/123)
+1. [PR-123](https://github.com/neokd/NeoGPT/pull/123)
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/bseefieldt/escalating-neogpt-contribution-o14
 1. Progress: https://dev.to/bseefieldt/neogpt-contributions-continued-2h61
-1. Release: 
+1. Release: https://dev.to/bseefieldt/neogpt-pr-merge-achieved-4dfb
 
 ***
 
